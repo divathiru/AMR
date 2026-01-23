@@ -1723,3 +1723,26 @@ ros2 run amr_bringup pose
 ros2 launch amr_bringup bringup_main.launch.py
 ros2 launch amr_bringup bringup_main2.launch.py
 ros2 launch amr_bringup bringup_main.launch.py
+git status
+git remote -v
+git add arduino_code/
+git commit -m "Add Arduino code for robot control with encoders, IMU, and motor control"
+git config --global user.name "amr"
+ls
+git init
+git commit -m "Add Arduino code for robot control with encoders, IMU, and motor control"
+git config --global user.email "vengatesanjothik@gmail.com"
+git config --global user.name "
+git config --global user.name "JothikrishnaaVengatesan"
+git config --global user.email "jothikrishnaa@example.com"
+git add .
+git commit -m "Initial commit: add all project files"
+git remote add origin https://github.com/JothikrishnaaVengatesan/armsec.git
+git push -u origin master
+git push -u origin https://github.com/JothikrishnaaVengatesan/armsec.git
+git remote add origin https://github.com/JothikrishnaaVengatesan/armsec.git
+git push -u origin master
+git config --global user.email "vengatesanjothik@gmail.com"
+git config --global user.name "JothikrishnaaVengatesan"
+git push -u origin master
+git init
