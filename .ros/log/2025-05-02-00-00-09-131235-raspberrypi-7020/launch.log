@@ -1,0 +1,54 @@
+1746124209.1392806 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-05-02-00-00-09-131235-raspberrypi-7020
+1746124209.1406274 [INFO] [launch]: Default logging verbosity is set to INFO
+1746124210.2159843 [INFO] [robot_state_publisher-1]: process started with pid [7033]
+1746124210.2175829 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [7035]
+1746124210.2188509 [INFO] [joint_state_publisher-3]: process started with pid [7037]
+1746124210.2250335 [INFO] [diff-4]: process started with pid [7039]
+1746124210.2265224 [INFO] [imucontrol-5]: process started with pid [7041]
+1746124215.0581474 [joint_state_publisher-3] [INFO] [1746124215.056709521] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1746124216.3480330 [diff-4] [INFO] [1746124216.346678900] [diff_tf]: -I- diff_tf started
+1746124216.4222066 [imucontrol-5] [ERROR] [1746124216.420840079] [robot_controller_node]: Failed to connect to serial port: [Errno 2] could not open port /dev/ttyUSB0: [Errno 2] No such file or directory: '/dev/ttyUSB0'
+1746124216.8338990 [imucontrol-5] Traceback (most recent call last):
+1746124216.8386555 [imucontrol-5]   File "/usr/lib/python3/dist-packages/serial/serialposix.py", line 322, in open
+1746124216.8517792 [imucontrol-5]     self.fd = os.open(self.portstr, os.O_RDWR | os.O_NOCTTY | os.O_NONBLOCK)
+1746124216.8632412 [imucontrol-5] FileNotFoundError: [Errno 2] No such file or directory: '/dev/ttyUSB0'
+1746124216.8670986 [imucontrol-5] 
+1746124216.8751731 [imucontrol-5] During handling of the above exception, another exception occurred:
+1746124216.8791237 [imucontrol-5] 
+1746124216.8882823 [imucontrol-5] Traceback (most recent call last):
+1746124216.8917844 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1746124216.9019604 [imucontrol-5]     sys.exit(load_entry_point('amr-bringup==0.0.0', 'console_scripts', 'imucontrol')())
+1746124216.9080479 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 381, in main
+1746124216.9185634 [imucontrol-5]     robot_controller_node = RobotControllerNode()
+1746124216.9336503 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 87, in __init__
+1746124216.9408207 [imucontrol-5]     raise e
+1746124216.9449236 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 78, in __init__
+1746124216.9560442 [imucontrol-5]     self.serial_conn = serial.Serial(
+1746124216.9585345 [imucontrol-5]   File "/usr/lib/python3/dist-packages/serial/serialutil.py", line 244, in __init__
+1746124216.9600537 [imucontrol-5]     self.open()
+1746124216.9615211 [imucontrol-5]   File "/usr/lib/python3/dist-packages/serial/serialposix.py", line 325, in open
+1746124216.9810581 [imucontrol-5]     raise SerialException(msg.errno, "could not open port {}: {}".format(self._port, msg))
+1746124216.9936500 [imucontrol-5] serial.serialutil.SerialException: [Errno 2] could not open port /dev/ttyUSB0: [Errno 2] No such file or directory: '/dev/ttyUSB0'
+1746124217.0085511 [diff-4] [INFO] [1746124216.978482179] [diff_tf]: Subscribed to /left_encoder_ticks and /right_encoder_ticks topics
+1746124217.6625867 [ERROR] [imucontrol-5]: process has died [pid 7041, exit code 1, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].
+1746124227.3497510 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1746124227.4106021 [diff-4] Traceback (most recent call last):
+1746124227.4165094 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1746124227.4201581 [diff-4]     sys.exit(load_entry_point('amr-bringup==0.0.0', 'console_scripts', 'diff')())
+1746124227.4256861 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/diff.py", line 179, in main
+1746124227.4294436 [diff-4]     rclpy.spin(diff_tf)
+1746124227.4352369 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1746124227.4390149 [diff-4]     executor.spin_once()
+1746124227.4440267 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1746124227.4476602 [diff-4]     self._spin_once_impl(timeout_sec)
+1746124227.4518030 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 728, in _spin_once_impl
+1746124227.4559896 [diff-4]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+1746124227.4611471 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 711, in wait_for_ready_callbacks
+1746124227.4653845 [diff-4]     return next(self._cb_iter)
+1746124227.4713206 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 608, in _wait_for_ready_callbacks
+1746124227.4751043 [diff-4]     wait_set.wait(timeout_nsec)
+1746124227.4801393 [diff-4] KeyboardInterrupt
+1746124227.6720328 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 7033]
+1746124227.8589404 [ERROR] [diff-4]: process has died [pid 7039, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1746124227.9838080 [INFO] [joint_state_publisher-3]: process has finished cleanly [pid 7037]
+1746124228.5909631 [INFO] [ydlidar_ros2_driver_node-2]: process has finished cleanly [pid 7035]

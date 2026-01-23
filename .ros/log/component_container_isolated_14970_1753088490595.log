@@ -1,0 +1,644 @@
+[INFO] [1753088498.201161962] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1753088498.519748454] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1753088498.520008768] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1753088500.067021563] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088500.462375805] [controller_server]: Creating controller server
+[INFO] [1753088501.614605425] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088501.675285183] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1753088501.751385422] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1753088502.212359379] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1753088502.217444137] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1753088502.234919942] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1753088502.235070905] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1753088503.602087106] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088503.625771720] [map_server]: Creating
+[INFO] [1753088503.711955946] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1753088503.938380377] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1753088503.965043997] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1753088504.807871310] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088504.919792448] [smoother_server]: Creating smoother server
+[INFO] [1753088505.040980714] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1753088505.123439257] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1753088505.129356549] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1753088506.958943167] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088507.066907004] [amcl]: Creating
+[INFO] [1753088507.705698822] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1753088507.711716612] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1753088507.711974593] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1753088509.686530326] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088509.751703493] [planner_server]: Creating
+[INFO] [1753088511.038557443] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088511.046500168] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1753088511.083674097] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1753088511.092270689] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1753088511.092510484] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1753088511.844051366] [lifecycle_manager_localization]: Creating
+[INFO] [1753088512.494437918] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1753088512.495118359] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1753088512.645324707] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1753088512.651503327] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1753088513.361375244] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1753088513.367694196] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1753088513.377629633] [map_server]: Configuring
+[INFO] [1753088513.378261185] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1753088513.380103177] [map_io]: resolution: 0.05
+[INFO] [1753088513.380287639] [map_io]: origin[0]: -5.72
+[INFO] [1753088513.380364139] [map_io]: origin[1]: -8.08
+[INFO] [1753088513.380429231] [map_io]: origin[2]: 0
+[INFO] [1753088513.380495101] [map_io]: free_thresh: 0.25
+[INFO] [1753088513.380561027] [map_io]: occupied_thresh: 0.65
+[INFO] [1753088513.380632064] [map_io]: mode: trinary
+[INFO] [1753088513.380697878] [map_io]: negate: 0
+[INFO] [1753088513.383525902] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1753088514.669350728] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088514.703934939] [map_io]: Read map /home/amr/amr_map.pgm: 775 X 349 map @ 0.05 m/cell
+[INFO] [1753088515.127449924] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1753088515.128742085] [amcl]: Configuring
+[INFO] [1753088515.129342786] [amcl]: initTransforms
+[INFO] [1753088515.192810841] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1753088515.354577177] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1753088515.359275859] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1753088516.011312903] [amcl]: initPubSub
+[INFO] [1753088516.666092796] [amcl]: Subscribed to map topic.
+[INFO] [1753088517.040469740] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1753088517.042403342] [map_server]: Activating
+[INFO] [1753088517.062992317] [amcl]: Received a 775 X 349 map @ 0.050 m/pix
+[INFO] [1753088517.113948146] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1753088517.502693923] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088517.503618066] [bt_navigator]: Creating
+[INFO] [1753088517.624914001] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1753088517.625207314] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1753088517.634204753] [amcl]: Activating
+[INFO] [1753088517.634507196] [amcl]: initialPoseReceived
+[INFO] [1753088517.635141304] [amcl]: Setting pose (1753088517.635136): 0.003 0.001 0.000
+[INFO] [1753088517.637191146] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1753088517.659820481] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1753088517.666652096] [amcl]: createLaserObject
+[INFO] [1753088517.693892651] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1753088517.694150279] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1753088517.991142887] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1753088517.991431700] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1753088517.991588829] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1753088519.590132022] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088519.602091445] [waypoint_follower]: Creating
+[INFO] [1753088519.710797907] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1753088519.716867858] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1753088519.717068376] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1753088530.558348054] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088529.579 for reason 'discarding message because the queue is full'
+[INFO] [1753088530.704024207] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088529.745 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.209051747] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.167 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.209897020] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.252 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.397853439] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.421 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.437868561] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.505 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.918266946] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.675 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088531.919003238] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.759 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.919671753] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.844 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.920278546] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088530.928 for reason 'discarding message because the queue is full'
+[INFO] [1753088531.945780603] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.013 for reason 'discarding message because the queue is full'
+[INFO] [1753088532.032177289] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.097 for reason 'discarding message because the queue is full'
+[INFO] [1753088532.124420771] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.182 for reason 'discarding message because the queue is full'
+[INFO] [1753088532.208790003] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.266 for reason 'discarding message because the queue is full'
+[INFO] [1753088532.283095033] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.351 for reason 'discarding message because the queue is full'
+[INFO] [1753088532.367883725] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.436 for reason 'discarding message because the queue is full'
+[INFO] [1753088532.461131220] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.520 for reason 'discarding message because the queue is full'
+[INFO] [1753088532.537146685] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088531.604 for reason 'discarding message because the queue is full'
+[INFO] [1753088533.072524511] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088532.122 for reason 'discarding message because the queue is full'
+[INFO] [1753088533.727202457] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088532.365 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088533.728198951] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088532.534 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088533.729446333] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088532.620 for reason 'discarding message because the queue is full'
+[INFO] [1753088533.747989779] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088532.715 for reason 'discarding message because the queue is full'
+[INFO] [1753088533.808303128] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088532.792 for reason 'discarding message because the queue is full'
+[INFO] [1753088534.107845397] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088532.956 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088534.108790169] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088533.042 for reason 'discarding message because the queue is full'
+[INFO] [1753088534.400010400] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088533.294 for reason 'discarding message because the queue is full'
+[INFO] [1753088534.931032669] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088533.548 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088534.931605313] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088533.717 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088534.933261007] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088533.801 for reason 'discarding message because the queue is full'
+[INFO] [1753088535.182968029] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.009 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088535.187973944] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.065 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088535.436266988] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.224 for reason 'discarding message because the queue is full'
+[INFO] [1753088535.436986947] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.479 for reason 'discarding message because the queue is full'
+[INFO] [1753088535.494618823] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.562 for reason 'discarding message because the queue is full'
+[INFO] [1753088535.856089095] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.731 for reason 'discarding message because the queue is full'
+[INFO] [1753088535.899386261] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.816 for reason 'discarding message because the queue is full'
+[INFO] [1753088535.900249626] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.900 for reason 'discarding message because the queue is full'
+[INFO] [1753088535.916780989] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088534.985 for reason 'discarding message because the queue is full'
+[INFO] [1753088536.001549535] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.070 for reason 'discarding message because the queue is full'
+[INFO] [1753088536.211844795] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.238 for reason 'discarding message because the queue is full'
+[INFO] [1753088536.561289635] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.408 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088536.562172463] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.492 for reason 'discarding message because the queue is full'
+[INFO] [1753088536.562725053] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.576 for reason 'discarding message because the queue is full'
+[INFO] [1753088536.604135431] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.661 for reason 'discarding message because the queue is full'
+[INFO] [1753088536.689443320] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.745 for reason 'discarding message because the queue is full'
+[INFO] [1753088536.762191989] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088535.830 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.037006595] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088536.083 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.238204971] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088536.168 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.467483194] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088536.421 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.468299726] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088536.506 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.522690614] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088536.602 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.745237433] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088536.759 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.994047073] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088536.928 for reason 'discarding message because the queue is full'
+[INFO] [1753088537.994819124] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.013 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.029844573] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.097 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.117119773] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.182 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.667041029] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.520 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.678781253] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.605 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.679561118] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.691 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.718598561] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.774 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.790691651] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.858 for reason 'discarding message because the queue is full'
+[INFO] [1753088538.881499440] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088537.943 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.054063144] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.112 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.140151883] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1753088539.171052763] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1753088539.171675352] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1753088539.457809948] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.365 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.462376549] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.450 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.473094815] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.535 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.560748988] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.619 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.673795113] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.703 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.721496185] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.787 for reason 'discarding message because the queue is full'
+[INFO] [1753088539.992147471] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088538.957 for reason 'discarding message because the queue is full'
+[INFO] [1753088540.720892860] [lifecycle_manager_navigation]: Creating
+[INFO] [1753088540.844666558] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088539.295 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088540.845298776] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088539.379 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088540.852086085] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088539.464 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088540.852617359] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088539.548 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088540.852926691] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088539.633 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088540.903424519] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1753088541.496324792] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088539.887 for reason 'discarding message because the queue is full'
+[INFO] [1753088541.917620192] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1753088541.917980912] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1753088541.933458572] [controller_server]: Configuring controller interface
+[INFO] [1753088541.939289850] [controller_server]: getting goal checker plugins..
+[INFO] [1753088541.945319108] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1753088541.946090973] [local_costmap.local_costmap]: Configuring
+[INFO] [1753088542.008431463] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088540.819 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.009824399] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088540.901 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.011001965] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088540.985 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.011733886] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088541.070 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.342873249] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088541.238 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.343544171] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088541.323 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.344061279] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088541.408 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.625191316] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1753088542.787222845] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088541.830 for reason 'discarding message because the queue is full'
+[INFO] [1753088542.840257188] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1753088542.850620028] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088541.915 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.282309539] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.084 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.283321274] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.169 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.284057435] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.253 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.284758449] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.338 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.309664658] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1753088543.309917415] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1753088543.353873999] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.422 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.438581299] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.506 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.522859157] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.591 for reason 'discarding message because the queue is full'
+[INFO] [1753088543.556483105] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1753088543.775475567] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088542.844 for reason 'discarding message because the queue is full'
+[INFO] [1753088544.359048298] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.013 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088544.359601664] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.267 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088544.373299630] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.436 for reason 'discarding message because the queue is full'
+[INFO] [1753088544.373972070] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1753088544.395434521] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1753088544.412540279] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1753088544.443521816] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1753088544.460713759] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1753088544.462750153] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.520 for reason 'discarding message because the queue is full'
+[INFO] [1753088544.981336501] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.691 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088544.981842942] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.773 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088544.982177440] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.858 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088545.059130208] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088543.943 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088545.074489791] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.027 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.162278578] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.112 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.205203089] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.196 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.341770998] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.365 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.474567579] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.449 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.695499408] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.703 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.724693659] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.787 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.803857855] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.872 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.888426553] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088544.956 for reason 'discarding message because the queue is full'
+[INFO] [1753088545.972780882] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088545.041 for reason 'discarding message because the queue is full'
+[INFO] [1753088546.243560384] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1753088546.314251799] [controller_server]: Critic plugin initialized
+[INFO] [1753088546.335061882] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1753088546.458698961] [controller_server]: Critic plugin initialized
+[INFO] [1753088546.504594172] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1753088546.543238468] [controller_server]: Critic plugin initialized
+[INFO] [1753088546.555093518] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1753088546.608669585] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088545.464 for reason 'discarding message because the queue is full'
+[INFO] [1753088546.609350451] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088545.566 for reason 'discarding message because the queue is full'
+[INFO] [1753088546.610297130] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088545.634 for reason 'discarding message because the queue is full'
+[INFO] [1753088546.654460260] [controller_server]: Critic plugin initialized
+[INFO] [1753088546.667726375] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1753088546.812989383] [controller_server]: Critic plugin initialized
+[INFO] [1753088546.847062617] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1753088546.921979226] [controller_server]: Critic plugin initialized
+[INFO] [1753088546.952682946] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1753088547.004294397] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088546.055 for reason 'discarding message because the queue is full'
+[INFO] [1753088547.021222671] [controller_server]: Critic plugin initialized
+[INFO] [1753088547.021508484] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1753088548.105237630] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1753088548.106945081] [smoother_server]: Configuring smoother server
+[INFO] [1753088548.407863824] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088547.408 for reason 'discarding message because the queue is full'
+[INFO] [1753088548.436626813] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088547.492 for reason 'discarding message because the queue is full'
+[INFO] [1753088548.671194176] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088547.661 for reason 'discarding message because the queue is full'
+[INFO] [1753088548.677323189] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088547.746 for reason 'discarding message because the queue is full'
+[INFO] [1753088548.761166562] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088547.832 for reason 'discarding message because the queue is full'
+[INFO] [1753088548.861088880] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1753088548.953176622] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1753088549.295243695] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088547.999 for reason 'discarding message because the queue is full'
+[INFO] [1753088549.303307640] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088548.084 for reason 'discarding message because the queue is full'
+[INFO] [1753088549.306102102] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088548.168 for reason 'discarding message because the queue is full'
+[INFO] [1753088549.318561998] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088548.252 for reason 'discarding message because the queue is full'
+[INFO] [1753088549.443592730] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088548.336 for reason 'discarding message because the queue is full'
+[INFO] [1753088549.565634871] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1753088549.570046711] [planner_server]: Configuring
+[INFO] [1753088549.570556559] [global_costmap.global_costmap]: Configuring
+[INFO] [1753088549.684816921] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088548.506 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088549.908792916] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088548.675 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088550.541334861] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1753088550.603316190] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1753088550.702074208] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1753088550.702325002] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1753088550.894251281] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1753088551.284928124] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088549.097 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088551.295271626] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1753088549.267 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1753088551.499868285] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1753088551.500141302] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1753088551.636883603] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1753088552.164982041] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1753088552.165339020] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1753088552.179604660] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1753088552.279358474] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1753088553.584512124] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1753088553.586250426] [behavior_server]: Configuring
+[INFO] [1753088554.352793462] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1753088554.389228737] [behavior_server]: Configuring spin
+[INFO] [1753088555.137503852] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1753088555.144829743] [behavior_server]: Configuring backup
+[INFO] [1753088556.270735329] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1753088556.277351744] [behavior_server]: Configuring drive_on_heading
+[INFO] [1753088557.285859027] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1753088557.322290722] [behavior_server]: Configuring assisted_teleop
+[INFO] [1753088558.669830871] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1753088558.687402463] [behavior_server]: Configuring wait
+[INFO] [1753088559.415582626] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1753088559.419064786] [bt_navigator]: Configuring
+[INFO] [1753088567.672705890] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1753088567.678770379] [waypoint_follower]: Configuring
+[INFO] [1753088569.391618251] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1753088569.488031974] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1753088569.489709924] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1753088570.106836281] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1753088570.113714669] [controller_server]: Activating
+[INFO] [1753088570.114086148] [local_costmap.local_costmap]: Activating
+[INFO] [1753088570.114272554] [local_costmap.local_costmap]: Checking transform
+[INFO] [1753088570.114893234] [local_costmap.local_costmap]: start
+[WARN] [1753088570.467320783] [local_costmap.local_costmap]: Sensor origin at (0.54, 7.30 0.10) is out of map bounds (3.50, 3.80, 0.00) to (6.45, 6.75, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088570.473254661] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1753088571.003093345] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1753088571.003427954] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1753088571.006731834] [smoother_server]: Activating
+[INFO] [1753088571.007097072] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[WARN] [1753088571.133222635] [local_costmap.local_costmap]: Sensor origin at (2.18, 6.56 0.10) is out of map bounds (3.50, 3.80, 0.00) to (6.45, 6.75, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088571.466734707] [local_costmap.local_costmap]: Sensor origin at (2.52, 6.41 0.10) is out of map bounds (-2.10, 6.40, 0.00) to (0.85, 9.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088571.800007282] [local_costmap.local_costmap]: Sensor origin at (-6.15, 2.52 0.10) is out of map bounds (-9.20, -0.70, 0.00) to (-6.25, 2.25, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088571.878256310] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1753088571.878595122] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1753088571.880904566] [planner_server]: Activating
+[INFO] [1753088571.881675282] [global_costmap.global_costmap]: Activating
+[INFO] [1753088571.881876614] [global_costmap.global_costmap]: Checking transform
+[INFO] [1753088571.882460627] [global_costmap.global_costmap]: start
+[WARN] [1753088572.133276442] [local_costmap.local_costmap]: Sensor origin at (-5.76, 1.51 0.10) is out of map bounds (-2.20, 6.40, 0.00) to (0.75, 9.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088572.466622554] [local_costmap.local_costmap]: Sensor origin at (-0.50, 3.39 0.10) is out of map bounds (-9.20, -0.70, 0.00) to (-6.25, 2.25, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088572.799860906] [local_costmap.local_costmap]: Sensor origin at (-2.65, 6.07 0.10) is out of map bounds (-2.20, 6.40, 0.00) to (0.75, 9.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088573.134102910] [local_costmap.local_costmap]: Sensor origin at (1.50, 6.87 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088573.466575325] [local_costmap.local_costmap]: Sensor origin at (-6.22, 2.45 0.10) is out of map bounds (-2.10, 6.40, 0.00) to (0.85, 9.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088573.800377711] [local_costmap.local_costmap]: Sensor origin at (-6.84, 1.83 0.10) is out of map bounds (-2.10, 6.40, 0.00) to (0.85, 9.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088573.895678477] [global_costmap.global_costmap]: Sensor origin at (10.32, -21.62) is out of map bounds (-5.72, -8.08) to (33.01, 9.35). The costmap cannot raytrace for it.
+[INFO] [1753088574.120370333] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[WARN] [1753088574.133326244] [local_costmap.local_costmap]: Sensor origin at (3.40, 6.01 0.10) is out of map bounds (-9.20, -0.70, 0.00) to (-6.25, 2.25, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088574.466638096] [local_costmap.local_costmap]: Sensor origin at (2.19, 4.36 0.10) is out of map bounds (-9.20, -0.70, 0.00) to (-6.25, 2.25, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088574.558575534] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[WARN] [1753088574.800039189] [local_costmap.local_costmap]: Sensor origin at (-2.59, 2.64 0.10) is out of map bounds (3.50, 3.80, 0.00) to (6.45, 6.75, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088575.268359605] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1753088575.268737843] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1753088575.275289269] [behavior_server]: Activating
+[INFO] [1753088575.275659970] [behavior_server]: Activating spin
+[INFO] [1753088575.275841876] [behavior_server]: Activating backup
+[INFO] [1753088575.275998504] [behavior_server]: Activating drive_on_heading
+[INFO] [1753088575.276197428] [behavior_server]: Activating assisted_teleop
+[INFO] [1753088575.276373723] [behavior_server]: Activating wait
+[INFO] [1753088575.276805905] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[WARN] [1753088575.799870684] [local_costmap.local_costmap]: Sensor origin at (-6.16, 2.51 0.10) is out of map bounds (-9.20, -0.70, 0.00) to (-6.25, 2.25, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088575.894950035] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1753088576.133242825] [local_costmap.local_costmap]: Sensor origin at (-4.40, 1.99 0.10) is out of map bounds (-9.20, -0.70, 0.00) to (-6.25, 2.25, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088576.409022757] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1753088576.409291754] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1753088576.411455180] [bt_navigator]: Activating
+[WARN] [1753088576.466704177] [local_costmap.local_costmap]: Sensor origin at (1.95, 6.66 0.10) is out of map bounds (-9.20, -0.70, 0.00) to (-6.25, 2.25, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088576.799828087] [local_costmap.local_costmap]: Sensor origin at (4.18, 5.07 0.10) is out of map bounds (-2.20, 6.40, 0.00) to (0.75, 9.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088577.232602514] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088577.236118132] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[WARN] [1753088577.466761635] [local_costmap.local_costmap]: Sensor origin at (2.59, 6.37 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088577.697232232] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088577.715449541] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088577.723734396] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088577.799881823] [local_costmap.local_costmap]: Sensor origin at (2.59, 6.37 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088577.894811109] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1753088577.894996348] [global_costmap.global_costmap]: Sensor origin at (3.69, -9.87) is out of map bounds (-5.72, -8.08) to (33.01, 9.35). The costmap cannot raytrace for it.
+[INFO] [1753088577.949484145] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088577.975123668] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088577.981479225] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.098079377] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.104166677] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.116620274] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088578.133259206] [local_costmap.local_costmap]: Sensor origin at (2.59, 6.37 0.10) is out of map bounds (-2.10, 6.40, 0.00) to (0.85, 9.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088578.168807476] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.249085401] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.254390485] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.331970507] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.399551984] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.420365158] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.459404565] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.464044859] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088578.466528004] [local_costmap.local_costmap]: Sensor origin at (-0.83, 7.91 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088578.470398341] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.593714250] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.610744512] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.780775373] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.790899564] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.791311579] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.794045463] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.791829704] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088578.800066782] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088578.811464758] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.812969079] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.813870608] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.816234255] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.881342568] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.883265070] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.964361173] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.983254382] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.983790729] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088578.984244577] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.085959036] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.093138567] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088579.134191418] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (-2.10, 6.40, 0.00) to (0.85, 9.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088579.194126143] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.213547549] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.289499600] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.363690239] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.401636042] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.403089659] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.404559332] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088579.466566372] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088579.485558598] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.493918581] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.498758891] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.569221470] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.576772850] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.580184339] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.584642134] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088579.799941726] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088579.847741814] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.856287204] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.860794665] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.864819964] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.870781320] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.871193853] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.876996174] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.878173516] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.878740677] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088579.894857113] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1753088579.895029593] [global_costmap.global_costmap]: Sensor origin at (27.87, 17.37) is out of map bounds (-5.72, -8.08) to (33.01, 9.35). The costmap cannot raytrace for it.
+[INFO] [1753088579.939596691] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088579.940179426] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088580.031145549] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088580.031929802] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088580.134438581] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088580.467293662] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088580.800017651] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088581.133307425] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088581.467348125] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088581.592431165] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088581.800340132] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088581.894830382] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1753088581.895026603] [global_costmap.global_costmap]: Sensor origin at (27.87, 17.37) is out of map bounds (-5.72, -8.08) to (33.01, 9.35). The costmap cannot raytrace for it.
+[INFO] [1753088581.996049000] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088582.133374075] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088582.182484700] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088582.372255740] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088582.467617941] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088582.662584306] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088582.799964861] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088582.848087328] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088582.944182930] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088583.133439542] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1753088583.466674325] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088583.543174780] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.548607065] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.563736728] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.637045082] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.637711539] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.641443524] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.728947623] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.733044402] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.742019841] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088583.800082514] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088583.829220961] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.835684626] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088583.894847160] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1753088583.895042251] [global_costmap.global_costmap]: Sensor origin at (27.87, 17.37) is out of map bounds (-5.72, -8.08) to (33.01, 9.35). The costmap cannot raytrace for it.
+[INFO] [1753088583.928730953] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.931855833] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.933869964] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088583.935174378] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.026471201] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.035020033] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.039074849] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.083494936] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1753088584.113795630] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.119065732] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088584.133517326] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088584.214168832] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.216325165] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.222647090] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.337943197] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.339073317] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.339762144] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.429677142] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1753088584.430183841] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1753088584.433060372] [waypoint_follower]: Activating
+[INFO] [1753088584.433438164] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1753088584.436909652] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.440327807] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.442757989] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.443347854] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088584.466640185] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088584.786294997] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1753088584.786557087] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1753088584.791537987] [velocity_smoother]: Activating
+[INFO] [1753088584.792065075] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[WARN] [1753088584.800171633] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088584.807141830] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.809817955] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.818311213] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.823510278] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.837492931] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.838637366] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.839021973] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.839472877] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.906051564] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.906645781] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.991072587] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088584.998027100] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.083539151] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.085965833] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.090425090] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.092687329] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088585.133319633] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088585.190695121] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.195670428] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.202946937] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.259819022] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1753088585.261067641] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1753088585.261226417] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1753088585.280520060] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.282826576] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.284257971] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.374578961] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.378482556] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.388337857] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088585.466783305] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088585.517741942] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.519397520] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.601752026] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.606074728] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.611402681] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.611983972] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.689240097] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.691953869] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.699282304] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.785813920] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.791222816] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088585.799996664] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088585.877537620] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.891123962] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.892623671] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088585.894855151] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1753088585.895031131] [global_costmap.global_costmap]: Sensor origin at (27.87, 17.37) is out of map bounds (-5.72, -8.08) to (33.01, 9.35). The costmap cannot raytrace for it.
+[INFO] [1753088585.975086786] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088585.975793780] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.065146109] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.069983565] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088586.133359719] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088586.152519306] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.166163961] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.173962669] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.259564993] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.267244813] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.350920617] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.360653604] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.363322321] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.408884337] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.424602400] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088586.466676689] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088586.506230093] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.511039031] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.526021601] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.549915590] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.590576632] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.596612874] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.617231485] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.697328211] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.697956038] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.722856945] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.768290037] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.784455484] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088586.799992289] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088586.858811316] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.869421240] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.896630607] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.898842068] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.999041909] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088586.999642737] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.000142640] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.084863134] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.092699119] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088587.133313993] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088587.179671963] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.190149498] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.192577791] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.203553951] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088587.466772223] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088587.499265744] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.499871701] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.507189672] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.507783686] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.512828677] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.514256183] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.515329340] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.515686151] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.520337517] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.527074826] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.760994529] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.762879604] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.767282787] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.770682848] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.771618118] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.773020401] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.779199438] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.780450223] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088587.800011121] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088587.859315585] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.863089847] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.867755768] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.951070942] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.952619298] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088587.965883826] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.049237571] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.049791177] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.050220247] [rclcpp]: signal_handler(signum=2)
+[WARN] [1753088588.133488213] [local_costmap.local_costmap]: Sensor origin at (-3.89, 2.18 0.10) is out of map bounds (3.50, 3.90, 0.00) to (6.45, 6.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1753088588.151960360] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.153430699] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.154405116] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.155743085] [rclcpp]: signal_handler(signum=2)
+[ERROR] [1753088588.200092182] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1753088577.042034 but the earliest data is at time 1753088578.085845, when looking up transform from frame [base_footprint] to frame [map]
+
+[INFO] [1753088588.243624843] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.244218522] [rclcpp]: signal_handler(signum=2)
+[INFO] [1753088588.2

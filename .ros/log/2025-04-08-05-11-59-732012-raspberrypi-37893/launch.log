@@ -1,0 +1,112 @@
+1744089119.7353570 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-08-05-11-59-732012-raspberrypi-37893
+1744089119.7361205 [INFO] [launch]: Default logging verbosity is set to INFO
+1744089120.6632566 [INFO] [robot_state_publisher-1]: process started with pid [37904]
+1744089120.6653011 [INFO] [ros2_control_node-2]: process started with pid [37906]
+1744089120.6671805 [INFO] [spawner-3]: process started with pid [37908]
+1744089120.6701527 [INFO] [spawner-4]: process started with pid [37910]
+1744089120.6728160 [INFO] [noisy_controller.py-5]: process started with pid [37912]
+1744089120.6844060 [INFO] [joy_teleop-6]: process started with pid [37915]
+1744089120.6946247 [INFO] [joy_node-7]: process started with pid [37924]
+1744089120.7054210 [INFO] [mpu6050_driver.py-8]: process started with pid [37927]
+1744089120.9683049 [robot_state_publisher-1] [INFO] [1744089120.967305376] [robot_state_publisher]: got segment base_footprint
+1744089120.9856248 [robot_state_publisher-1] [INFO] [1744089120.984507407] [robot_state_publisher]: got segment base_link
+1744089120.9881630 [robot_state_publisher-1] [INFO] [1744089120.984743654] [robot_state_publisher]: got segment front_left_caster
+1744089120.9902081 [robot_state_publisher-1] [INFO] [1744089120.984814335] [robot_state_publisher]: got segment front_right_caster
+1744089120.9917538 [robot_state_publisher-1] [INFO] [1744089120.984848389] [robot_state_publisher]: got segment lidar_link
+1744089120.9975665 [robot_state_publisher-1] [INFO] [1744089120.984876109] [robot_state_publisher]: got segment wheel_left_link
+1744089121.0013137 [robot_state_publisher-1] [INFO] [1744089120.984905126] [robot_state_publisher]: got segment wheel_right_link
+1744089121.0200980 [ros2_control_node-2] [WARN] [1744089121.019098811] [controller_manager]: [Deprecated] Passing the robot description parameter directly to the control_manager node is deprecated. Use '~/robot_description' topic from 'robot_state_publisher' instead.
+1744089121.0232685 [ros2_control_node-2] [INFO] [1744089121.020290359] [resource_manager]: Loading hardware 'RobotSystem' 
+1744089121.0297093 [ros2_control_node-2] [INFO] [1744089121.024923150] [resource_manager]: Initialize hardware 'RobotSystem' 
+1744089121.0375319 [ros2_control_node-2] [INFO] [1744089121.025889358] [resource_manager]: Successful initialization of hardware 'RobotSystem'
+1744089121.0407209 [ros2_control_node-2] [INFO] [1744089121.026556008] [resource_manager]: 'configure' hardware 'RobotSystem' 
+1744089121.0435607 [ros2_control_node-2] [INFO] [1744089121.026641911] [resource_manager]: Successful 'configure' of hardware 'RobotSystem'
+1744089121.0460544 [ros2_control_node-2] [INFO] [1744089121.026671076] [resource_manager]: 'activate' hardware 'RobotSystem' 
+1744089121.0512242 [ros2_control_node-2] [INFO] [1744089121.026764182] [BumperbotInterface]: Starting robot hardware ...
+1744089121.0541382 [ros2_control_node-2] [INFO] [1744089121.031122284] [BumperbotInterface]: Hardware started, ready to take commands
+1744089121.0591636 [ros2_control_node-2] [INFO] [1744089121.031230260] [resource_manager]: Successful 'activate' of hardware 'RobotSystem'
+1744089121.1467116 [ros2_control_node-2] [INFO] [1744089121.145040940] [controller_manager]: update rate is 100 Hz
+1744089121.1634765 [ros2_control_node-2] [INFO] [1744089121.162454849] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+1744089121.1700490 [ros2_control_node-2] [WARN] [1744089121.168279429] [controller_manager]: No real-time kernel detected on this system. See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+1744089121.7365313 [joy_node-7] [INFO] [1744089121.735372954] [joystick]: Opened joystick: Xbox 360 Controller.  deadzone: 0.500000
+1744089121.9813833 [mpu6050_driver.py-8] Traceback (most recent call last):
+1744089121.9845488 [mpu6050_driver.py-8]   File "/home/amr/kkr/install/bumperbot_firmware/lib/bumperbot_firmware/mpu6050_driver.py", line 3, in <module>
+1744089121.9919188 [mpu6050_driver.py-8]     import smbus
+1744089122.0004916 [mpu6050_driver.py-8] ModuleNotFoundError: No module named 'smbus'
+1744089122.2047920 [ERROR] [mpu6050_driver.py-8]: process has died [pid 37927, exit code 1, cmd '/home/amr/kkr/install/bumperbot_firmware/lib/bumperbot_firmware/mpu6050_driver.py --ros-args'].
+1744089123.0857615 [spawner-4] [INFO] [1744089123.084707879] [spawner_bumperbot_controller]: waiting for service /controller_manager/list_controllers to become available...
+1744089123.6992612 [ros2_control_node-2] [INFO] [1744089123.697715522] [controller_manager]: Loading controller 'bumperbot_controller'
+1744089123.8535941 [spawner-4] [INFO] [1744089123.852858535] [spawner_bumperbot_controller]: [94mLoaded [1mbumperbot_controller[0m
+1744089123.8660717 [ros2_control_node-2] [INFO] [1744089123.865174426] [controller_manager]: Configuring controller 'bumperbot_controller'
+1744089123.9244661 [spawner-4] [INFO] [1744089123.923557393] [spawner_bumperbot_controller]: [92mConfigured and activated [1mbumperbot_controller[0m
+1744089124.3069031 [ros2_control_node-2] [INFO] [1744089124.306117191] [controller_manager]: Loading controller 'joint_state_broadcaster'
+1744089124.4096012 [INFO] [spawner-4]: process has finished cleanly [pid 37910]
+1744089124.4168630 [noisy_controller.py-5] [INFO] [1744089124.414991434] [noisy_controller]: Using wheel radius 0
+1744089124.4278657 [noisy_controller.py-5] [INFO] [1744089124.420447643] [noisy_controller]: Using wheel separation 0
+1744089124.4554493 [noisy_controller.py-5] [INFO] [1744089124.454819740] [noisy_controller]: The conversion matrix is [[ 0.019  0.019]
+1744089124.4561403 [noisy_controller.py-5]  [ 0.2   -0.2  ]]
+1744089124.5293186 [spawner-3] [INFO] [1744089124.528283790] [spawner_joint_state_broadcaster]: [94mLoaded [1mjoint_state_broadcaster[0m
+1744089124.5362463 [ros2_control_node-2] [INFO] [1744089124.535212722] [controller_manager]: Configuring controller 'joint_state_broadcaster'
+1744089124.5380399 [ros2_control_node-2] [INFO] [1744089124.535487782] [joint_state_broadcaster]: 'joints' or 'interfaces' parameter is empty. All available state interfaces will be published
+1744089124.5846794 [spawner-3] [INFO] [1744089124.583305688] [spawner_joint_state_broadcaster]: [92mConfigured and activated [1mjoint_state_broadcaster[0m
+1744089124.9826784 [INFO] [spawner-3]: process has finished cleanly [pid 37908]
+1744089126.8330405 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1744089126.9439895 [noisy_controller.py-5] Traceback (most recent call last):
+1744089126.9506884 [noisy_controller.py-5]   File "/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py", line 128, in <module>
+1744089126.9559970 [noisy_controller.py-5]     main()
+1744089126.9640424 [noisy_controller.py-5]   File "/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py", line 121, in main
+1744089126.9693809 [noisy_controller.py-5]     rclpy.spin(noisy_controller)
+1744089126.9799855 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1744089126.9868569 [noisy_controller.py-5]     executor.spin_once()
+1744089126.9939797 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1744089127.0027957 [noisy_controller.py-5]     self._spin_once_impl(timeout_sec)
+1744089127.0099142 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 734, in _spin_once_impl
+1744089127.0152469 [noisy_controller.py-5]     handler()
+1744089127.0211313 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 239, in __call__
+1744089127.0236926 [noisy_controller.py-5]     self._handler.send(None)
+1744089127.0281940 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 437, in handler
+1744089127.0307333 [noisy_controller.py-5]     await call_coroutine(entity, arg)
+1744089127.0339587 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 362, in _execute_subscription
+1744089127.0400465 [noisy_controller.py-5]     await await_or_execute(sub.callback, msg)
+1744089127.0423741 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 107, in await_or_execute
+1744089127.0451827 [noisy_controller.py-5]     return callback(*args)
+1744089127.0472112 [noisy_controller.py-5]   File "/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py", line 114, in jointCallback
+1744089127.0507329 [noisy_controller.py-5]     self.br_.sendTransform(self.transform_stamped_)
+1744089127.0515711 [noisy_controller.py-5]   File "/opt/ros/humble/lib/python3.10/site-packages/tf2_ros/transform_broadcaster.py", line 77, in sendTransform
+1744089127.0540779 [noisy_controller.py-5]     self.pub_tf.publish(TFMessage(transforms=transform))
+1744089127.0547080 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 70, in publish
+1744089127.0587964 [noisy_controller.py-5]     self.__publisher.publish(msg)
+1744089127.0600264 [noisy_controller.py-5] KeyboardInterrupt
+1744089127.0616579 [joy_node-7] [INFO] [1744089126.832952083] [rclcpp]: signal_handler(signum=2)
+1744089127.0676539 [ros2_control_node-2] [INFO] [1744089126.833327787] [rclcpp]: signal_handler(signum=2)
+1744089127.0686369 [ros2_control_node-2] [INFO] [1744089126.833825282] [controller_manager]: Shutdown request received....
+1744089127.0694621 [ros2_control_node-2] [INFO] [1744089126.834037901] [controller_manager]: Shutting down all controllers in the controller manager.
+1744089127.0700738 [ros2_control_node-2] [INFO] [1744089126.834164155] [controller_manager]: Deactivating controller 'bumperbot_controller'
+1744089127.0734460 [ros2_control_node-2] [INFO] [1744089126.834376885] [controller_manager]: Shutting down controller 'bumperbot_controller'
+1744089127.0740736 [ros2_control_node-2] [INFO] [1744089126.834528193] [controller_manager]: Deactivating controller 'joint_state_broadcaster'
+1744089127.0746942 [ros2_control_node-2] [INFO] [1744089126.834624688] [controller_manager]: Shutting down controller 'joint_state_broadcaster'
+1744089127.0752866 [ros2_control_node-2] [INFO] [1744089126.834742553] [resource_manager]: 'deactivate' hardware 'RobotSystem' 
+1744089127.0759165 [ros2_control_node-2] [INFO] [1744089126.834832030] [BumperbotInterface]: Stopping robot hardware ...
+1744089127.0764699 [ros2_control_node-2] [INFO] [1744089126.846669054] [BumperbotInterface]: Hardware stopped
+1744089127.0828431 [ros2_control_node-2] [INFO] [1744089126.849618117] [resource_manager]: Successful 'deactivate' of hardware 'RobotSystem'
+1744089127.0836604 [ros2_control_node-2] [INFO] [1744089126.849690132] [resource_manager]: 'shutdown' hardware 'RobotSystem' 
+1744089127.0843570 [ros2_control_node-2] [INFO] [1744089126.849722815] [resource_manager]: Successful 'shutdown' of hardware 'RobotSystem'
+1744089127.0849774 [ros2_control_node-2] [INFO] [1744089126.849777628] [controller_manager]: Shutting down the controller manager.
+1744089127.0869226 [robot_state_publisher-1] [INFO] [1744089126.833679919] [rclcpp]: signal_handler(signum=2)
+1744089127.1237187 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 37904]
+1744089127.1585777 [INFO] [joy_node-7]: process has finished cleanly [pid 37924]
+1744089127.2411456 [ERROR] [noisy_controller.py-5]: process has died [pid 37912, exit code -2, cmd '/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py --ros-args --params-file /tmp/launch_params_935sr9wn'].
+1744089127.2576389 [INFO] [ros2_control_node-2]: process has finished cleanly [pid 37906]
+1744089127.2665637 [joy_teleop-6] Traceback (most recent call last):
+1744089127.2670782 [joy_teleop-6]   File "/opt/ros/humble/lib/joy_teleop/joy_teleop", line 33, in <module>
+1744089127.2688444 [joy_teleop-6]     sys.exit(load_entry_point('joy-teleop==1.6.0', 'console_scripts', 'joy_teleop')())
+1744089127.2699869 [joy_teleop-6]   File "/opt/ros/humble/lib/python3.10/site-packages/joy_teleop/joy_teleop.py", line 442, in main
+1744089127.2726471 [joy_teleop-6]     rclpy.shutdown()
+1744089127.2744946 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+1744089127.2757809 [joy_teleop-6]     _shutdown(context=context)
+1744089127.2769198 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+1744089127.2780848 [joy_teleop-6]     return context.shutdown()
+1744089127.2797985 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+1744089127.2809963 [joy_teleop-6]     self.__context.shutdown()
+1744089127.2821419 [joy_teleop-6] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+1744089127.5851831 [ERROR] [joy_teleop-6]: process has died [pid 37915, exit code 1, cmd '/opt/ros/humble/lib/joy_teleop/joy_teleop --ros-args --params-file /home/amr/kkr/install/bumperbot_controller/share/bumperbot_controller/config/joy_teleop.yaml'].

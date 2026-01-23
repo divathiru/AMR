@@ -1,0 +1,361 @@
+[INFO] [1746180432.285154686] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1746180432.759478414] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1746180432.759957727] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1746180432.760453188] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746180432.760559458] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746180433.713452471] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180433.716005733] [map_server]: Creating
+[INFO] [1746180433.739366098] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1746180433.845133810] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746180433.845451340] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746180434.082228280] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180434.249939816] [controller_server]: Creating controller server
+[INFO] [1746180434.553155313] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180434.577864270] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1746180434.627490112] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1746180434.762497575] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746180434.777507142] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746180435.205566353] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180435.223681557] [amcl]: Creating
+[INFO] [1746180435.369796080] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1746180435.420572544] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746180435.420821839] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746180435.708161913] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180435.754621656] [smoother_server]: Creating smoother server
+[INFO] [1746180435.778247266] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1746180435.785280479] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746180435.785828677] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746180436.048606218] [lifecycle_manager_localization]: Creating
+[INFO] [1746180436.137485102] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746180436.145479707] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1746180436.176521591] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746180436.176771775] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746180436.317509807] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746180436.334961127] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1746180436.336259749] [map_server]: Configuring
+[INFO] [1746180436.336861536] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1746180436.342025064] [map_io]: resolution: 0.05
+[INFO] [1746180436.343457713] [map_io]: origin[0]: -5.72
+[INFO] [1746180436.343554557] [map_io]: origin[1]: -8.08
+[INFO] [1746180436.343626070] [map_io]: origin[2]: 0
+[INFO] [1746180436.343705323] [map_io]: free_thresh: 0.25
+[INFO] [1746180436.343786298] [map_io]: occupied_thresh: 0.65
+[INFO] [1746180436.343926343] [map_io]: mode: trinary
+[INFO] [1746180436.344042667] [map_io]: negate: 0
+[INFO] [1746180436.398325498] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1746180436.639317611] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180436.676846753] [planner_server]: Creating
+[INFO] [1746180436.822229371] [map_io]: Read map /home/amr/amr_map.pgm: 775 X 349 map @ 0.05 m/cell
+[INFO] [1746180437.105725831] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1746180437.106908277] [amcl]: Configuring
+[INFO] [1746180437.109768447] [amcl]: initTransforms
+[INFO] [1746180437.223994453] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180437.276307000] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1746180437.392065296] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1746180437.425727976] [amcl]: initPubSub
+[INFO] [1746180437.475384801] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746180437.475688722] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746180437.641139710] [amcl]: Subscribed to map topic.
+[INFO] [1746180437.779650745] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1746180437.780928961] [map_server]: Activating
+[INFO] [1746180437.801178521] [amcl]: Received a 775 X 349 map @ 0.050 m/pix
+[INFO] [1746180437.825243880] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1746180438.007099539] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180438.057408968] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1746180438.057677300] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1746180438.059182704] [amcl]: Activating
+[INFO] [1746180438.059447850] [amcl]: initialPoseReceived
+[INFO] [1746180438.060220180] [amcl]: Setting pose (1746180438.060216): 0.003 0.001 0.000
+[INFO] [1746180438.062432864] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1746180438.074328810] [amcl]: createLaserObject
+[INFO] [1746180438.220040478] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1746180438.256141230] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1746180438.256454207] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746180438.256605325] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746180438.299777798] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746180438.300039407] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746180438.733611294] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180438.734532742] [bt_navigator]: Creating
+[INFO] [1746180438.780876974] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1746180438.803950310] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746180438.804218271] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746180439.204693926] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180439.231103689] [waypoint_follower]: Creating
+[INFO] [1746180439.279760825] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1746180439.312067530] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746180439.312568455] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746180439.619073021] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746180439.644785225] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746180439.645538020] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746180439.897827703] [lifecycle_manager_navigation]: Creating
+[INFO] [1746180439.960474948] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746180440.326819670] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746180440.328692899] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1746180440.329945416] [controller_server]: Configuring controller interface
+[INFO] [1746180440.333219800] [controller_server]: getting goal checker plugins..
+[INFO] [1746180440.337631524] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1746180440.338072658] [local_costmap.local_costmap]: Configuring
+[INFO] [1746180440.460909024] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1746180440.572296658] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1746180440.739266895] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1746180440.739585316] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1746180440.765879026] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746180440.966084675] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1746180440.994327238] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1746180441.015393809] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1746180441.105241513] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1746180441.154860293] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1746180441.483495292] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1746180441.517165984] [controller_server]: Critic plugin initialized
+[INFO] [1746180441.523995678] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1746180441.559639982] [controller_server]: Critic plugin initialized
+[INFO] [1746180441.569293336] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1746180441.586820843] [controller_server]: Critic plugin initialized
+[INFO] [1746180441.593997159] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1746180441.614820791] [controller_server]: Critic plugin initialized
+[INFO] [1746180441.624081267] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1746180441.646204190] [controller_server]: Critic plugin initialized
+[INFO] [1746180441.653542828] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1746180441.667516915] [controller_server]: Critic plugin initialized
+[INFO] [1746180441.674856256] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1746180441.690129542] [controller_server]: Critic plugin initialized
+[INFO] [1746180441.690419391] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1746180441.880598517] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1746180441.882067667] [smoother_server]: Configuring smoother server
+[INFO] [1746180442.090287952] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1746180442.148206937] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1746180442.345026294] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1746180442.350491426] [planner_server]: Configuring
+[INFO] [1746180442.350965373] [global_costmap.global_costmap]: Configuring
+[INFO] [1746180442.598336613] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1746180442.684669233] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1746180442.704189342] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1746180442.704447416] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1746180442.799776147] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1746180442.915745256] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1746180442.916004163] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1746180442.967606634] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746180443.252086098] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1746180443.252529584] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1746180443.255038251] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1746180443.334936165] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1746180443.650361165] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1746180443.651695937] [behavior_server]: Configuring
+[INFO] [1746180443.849664381] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1746180443.878875341] [behavior_server]: Configuring spin
+[INFO] [1746180444.108785465] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1746180444.142513221] [behavior_server]: Configuring backup
+[INFO] [1746180444.373101024] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1746180444.422209136] [behavior_server]: Configuring drive_on_heading
+[INFO] [1746180444.611189870] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1746180444.663004377] [behavior_server]: Configuring assisted_teleop
+[INFO] [1746180444.864862466] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1746180444.891554292] [behavior_server]: Configuring wait
+[INFO] [1746180445.055524824] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1746180445.062462228] [bt_navigator]: Configuring
+[INFO] [1746180448.169566942] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1746180448.171054484] [waypoint_follower]: Configuring
+[INFO] [1746180448.436814519] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1746180448.453061732] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1746180448.454659896] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1746180448.647643133] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1746180448.651199620] [controller_server]: Activating
+[INFO] [1746180448.652025247] [local_costmap.local_costmap]: Activating
+[INFO] [1746180448.652210456] [local_costmap.local_costmap]: Checking transform
+[INFO] [1746180448.652864206] [local_costmap.local_costmap]: start
+[INFO] [1746180448.995657828] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1746180449.299084651] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1746180449.299408165] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1746180449.300704685] [smoother_server]: Activating
+[INFO] [1746180449.301008571] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1746180449.513628934] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1746180449.513883972] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1746180449.515316685] [planner_server]: Activating
+[INFO] [1746180449.515717824] [global_costmap.global_costmap]: Activating
+[INFO] [1746180449.515873053] [global_costmap.global_costmap]: Checking transform
+[INFO] [1746180449.516411589] [global_costmap.global_costmap]: start
+[INFO] [1746180449.609702155] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1746180449.680984556] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1746180449.835683407] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1746180449.835977312] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1746180449.837615418] [behavior_server]: Activating
+[INFO] [1746180449.837832385] [behavior_server]: Activating spin
+[INFO] [1746180449.840953904] [behavior_server]: Activating backup
+[INFO] [1746180449.841114800] [behavior_server]: Activating drive_on_heading
+[INFO] [1746180449.841239421] [behavior_server]: Activating assisted_teleop
+[INFO] [1746180449.841411335] [behavior_server]: Activating wait
+[INFO] [1746180449.841584564] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1746180450.087005219] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1746180450.089856796] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1746180450.091242421] [bt_navigator]: Activating
+[INFO] [1746180452.847117930] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1746180453.102694301] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1746180453.103040944] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1746180453.104650314] [waypoint_follower]: Activating
+[INFO] [1746180453.104964293] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1746180453.311039832] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1746180453.317489980] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1746180453.319320446] [velocity_smoother]: Activating
+[INFO] [1746180453.319696642] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1746180453.704044988] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1746180453.704595469] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746180453.704755606] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746180463.704440121] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from behavior_server.[0m[0m
+[ERROR] [1746180463.704735028] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER behavior_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[INFO] [1746180463.704979049] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1746180463.705100949] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1746180463.705194868] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[INFO] [1746180463.706560743] [velocity_smoother]: Deactivating
+[INFO] [1746180463.706870186] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1746180467.246769151] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[INFO] [1746180467.368990091] [waypoint_follower]: Deactivating
+[INFO] [1746180467.369317274] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1746180470.632117770] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[INFO] [1746180470.703823400] [bt_navigator]: Deactivating
+[INFO] [1746180470.705094544] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1746180473.005268756] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[INFO] [1746180473.021758980] [behavior_server]: Deactivating
+[INFO] [1746180473.064086158] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1746180474.046527031] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[INFO] [1746180474.069096785] [planner_server]: Deactivating
+[INFO] [1746180474.069541999] [global_costmap.global_costmap]: Deactivating
+[INFO] [1746180475.560129435] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1746180475.560434490] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1746180475.727458285] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[INFO] [1746180475.728860405] [smoother_server]: Deactivating
+[INFO] [1746180475.729225346] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1746180475.907981254] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[INFO] [1746180475.922841995] [controller_server]: Deactivating
+[INFO] [1746180475.923375519] [local_costmap.local_costmap]: Deactivating
+[INFO] [1746180475.987309790] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1746180476.160643804] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[INFO] [1746180476.166883748] [velocity_smoother]: Cleaning up
+[INFO] [1746180476.214182198] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[INFO] [1746180476.217854147] [waypoint_follower]: Cleaning up
+[INFO] [1746180476.563538893] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[INFO] [1746180476.565619288] [bt_navigator]: Cleaning up
+[INFO] [1746180479.325540188] [bt_navigator]: Completed Cleaning up
+[INFO] [1746180479.327996527] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[INFO] [1746180479.329779719] [behavior_server]: Cleaning up
+[INFO] [1746180480.324881498] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[INFO] [1746180480.326743742] [planner_server]: Cleaning up
+[INFO] [1746180480.611550268] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1746180480.705771627] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1746180480.706247785] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1746180480.973765368] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[INFO] [1746180480.979424818] [smoother_server]: Cleaning up
+[INFO] [1746180481.273274420] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[INFO] [1746180481.275165644] [controller_server]: Cleaning up
+[INFO] [1746180481.422052618] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1746180482.078160448] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1746180483.083992631] [lifecycle_manager_navigation]: [34m[1mSuccessfully re-established connections from server respawns, starting back up.[0m[0m
+[INFO] [1746180483.084235488] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746180483.084339574] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1746180483.085332685] [controller_server]: Configuring controller interface
+[INFO] [1746180483.085625446] [controller_server]: getting goal checker plugins..
+[INFO] [1746180483.085809324] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1746180483.086048736] [local_costmap.local_costmap]: Configuring
+[INFO] [1746180483.191827226] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1746180483.193016566] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1746180483.229259229] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1746180483.229607079] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1746180483.230460883] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746180483.416557883] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1746180483.416982914] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1746180483.417165959] [controller_server]: Controller Server has general_goal_checker general_goal_checker  goal checkers available.
+[INFO] [1746180483.440656624] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1746180483.441742933] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1746180483.576370709] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1746180483.584685255] [controller_server]: Critic plugin initialized
+[INFO] [1746180483.590335286] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1746180483.590634417] [controller_server]: Critic plugin initialized
+[INFO] [1746180483.591370875] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1746180483.591806999] [controller_server]: Critic plugin initialized
+[INFO] [1746180483.592553142] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1746180483.593226622] [controller_server]: Critic plugin initialized
+[INFO] [1746180483.593980468] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1746180483.594210584] [controller_server]: Critic plugin initialized
+[INFO] [1746180483.594440146] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1746180483.594596803] [controller_server]: Critic plugin initialized
+[INFO] [1746180483.595718591] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1746180483.596319816] [controller_server]: Critic plugin initialized
+[INFO] [1746180483.596521694] [controller_server]: Controller Server has FollowPath FollowPath  controllers available.
+[INFO] [1746180483.806710473] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1746180483.808093265] [smoother_server]: Configuring smoother server
+[INFO] [1746180483.958036893] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1746180483.961844195] [smoother_server]: Smoother Server has simple_smoother simple_smoother  smoothers available.
+[INFO] [1746180484.121538664] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1746180484.122944325] [planner_server]: Configuring
+[INFO] [1746180484.123184812] [global_costmap.global_costmap]: Configuring
+[INFO] [1746180484.216867022] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1746180484.218812579] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1746180484.232879396] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1746180484.233116586] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1746180484.233576375] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1746180484.293004519] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1746180484.293300429] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1746180484.295486176] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746180484.485390082] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1746180484.486846111] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1746180484.487082524] [planner_server]: Planner Server has GridBased GridBased  planners available.
+[INFO] [1746180484.489188257] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1746180484.749865482] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1746180484.752359378] [behavior_server]: Configuring
+[INFO] [1746180484.900793645] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1746180484.901308727] [behavior_server]: Configuring spin
+[INFO] [1746180485.027066710] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1746180485.027569663] [behavior_server]: Configuring backup
+[INFO] [1746180485.157761858] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1746180485.158266237] [behavior_server]: Configuring drive_on_heading
+[INFO] [1746180485.284022217] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1746180485.284814210] [behavior_server]: Configuring assisted_teleop
+[INFO] [1746180485.482249539] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1746180485.482821488] [behavior_server]: Configuring wait
+[INFO] [1746180485.637965654] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1746180485.642214267] [bt_navigator]: Configuring
+[INFO] [1746180487.056255294] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1746180487.057822189] [waypoint_follower]: Configuring
+[INFO] [1746180487.441260441] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1746180487.447210223] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1746180487.448348048] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1746180487.502309281] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1746180487.503711703] [controller_server]: Activating
+[INFO] [1746180487.504051314] [local_costmap.local_costmap]: Activating
+[INFO] [1746180487.504185473] [local_costmap.local_costmap]: Checking transform
+[INFO] [1746180487.504779236] [local_costmap.local_costmap]: start
+[INFO] [1746180487.862915391] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1746180488.009003391] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1746180488.010107071] [lifecycle_manager_navigation]: [34m[1m

@@ -1,0 +1,359 @@
+1749452855.9262021 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-06-09-12-37-35-893233-raspberrypi-9195
+1749452855.9289744 [INFO] [launch]: Default logging verbosity is set to INFO
+1749452870.6687226 [INFO] [robot_state_publisher-1]: process started with pid [9299]
+1749452870.6744781 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [9301]
+1749452870.6776373 [INFO] [joint_state_publisher-3]: process started with pid [9304]
+1749452870.6832843 [INFO] [diff-4]: process started with pid [9310]
+1749452870.6877017 [INFO] [imucontrol-5]: process started with pid [9312]
+1749452890.5792689 [INFO] [joy_node-6]: process started with pid [9495]
+1749452890.5811870 [INFO] [teleop_node-7]: process started with pid [9497]
+1749452898.3516045 [joint_state_publisher-3] [INFO] [1749452898.350051543] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1749452898.9833455 [teleop_node-7] [INFO] [1749452898.981860437] [TeleopTwistJoy]: Teleop enable button 2.
+1749452898.9929070 [teleop_node-7] [INFO] [1749452898.989365281] [TeleopTwistJoy]: Turbo on button 5.
+1749452899.0052891 [teleop_node-7] [INFO] [1749452898.989500642] [TeleopTwistJoy]: Linear axis x on 1 at scale 0.700000.
+1749452899.0425282 [teleop_node-7] [INFO] [1749452898.994578748] [TeleopTwistJoy]: Turbo for linear axis x is scale 1.500000.
+1749452899.1228867 [teleop_node-7] [INFO] [1749452898.994664890] [TeleopTwistJoy]: Angular axis yaw on 0 at scale 0.400000.
+1749452899.1968586 [teleop_node-7] [INFO] [1749452898.994728238] [TeleopTwistJoy]: Turbo for angular axis yaw is scale 1.000000.
+1749452899.9633095 [INFO] [webserver_pub-8]: process started with pid [9569]
+1749452902.4663937 [diff-4] [INFO] [1749452902.464429248] [diff_tf]: -I- diff_tf started
+1749452904.9531114 [diff-4] [INFO] [1749452904.951574656] [diff_tf]: Subscribed to /left_encoder_ticks and /right_encoder_ticks topics
+1749452909.7580466 [INFO] [amr_camera_node-9]: process started with pid [9668]
+1749452910.1434531 [joy_node-6] [INFO] [1749452910.137947401] [joy_node]: Opened joystick: Xbox 360 Controller.  deadzone: 0.300000
+1749452924.8284156 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1749452924.9110465 [teleop_node-7] [INFO] [1749452924.825693712] [rclcpp]: signal_handler(signum=2)
+1749452924.9143243 [joy_node-6] [INFO] [1749452924.826504156] [rclcpp]: signal_handler(signum=2)
+1749452925.1536419 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452925.6194139 [ERROR] [amr_camera_node-9]: process has died [pid 9668, exit code -2, cmd '/home/amr/amr_ws/install/amr_camera/lib/amr_camera/amr_camera_node --ros-args'].
+1749452925.6817133 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452925.6923096 [diff-4] Traceback (most recent call last):
+1749452925.7688246 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1749452925.7862453 [diff-4]     sys.exit(load_entry_point('amr-bringup==0.0.0', 'console_scripts', 'diff')())
+1749452925.7933817 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/diff.py", line 179, in main
+1749452925.7984021 [diff-4]     rclpy.spin(diff_tf)
+1749452925.8049490 [joy_node-6] [INFO] [1749452925.147470419] [rclcpp]: signal_handler(signum=2)
+1749452925.8762033 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452925.8850257 [teleop_node-7] [INFO] [1749452925.149317923] [rclcpp]: signal_handler(signum=2)
+1749452926.3392386 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452926.4636893 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452926.7915466 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1749452926.7929289 [diff-4]     executor.spin_once()
+1749452926.7994208 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1749452926.8024061 [diff-4]     self._spin_once_impl(timeout_sec)
+1749452926.8036110 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 734, in _spin_once_impl
+1749452926.8046288 [diff-4]     handler()
+1749452926.8057029 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/task.py", line 239, in __call__
+1749452926.8072002 [diff-4]     self._handler.send(None)
+1749452926.8081658 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 442, in handler
+1749452926.8091187 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/guard_condition.py", line 34, in trigger
+1749452926.8109586 [diff-4]     self.__gc.trigger_guard_condition()
+1749452926.8121686 [diff-4] KeyboardInterrupt
+1749452926.8142002 [ERROR] [joint_state_publisher-3]: process has died [pid 9304, exit code -2, cmd '/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher --params-file /tmp/launch_params_99fy5n8h'].
+1749452926.8173332 [ERROR] [diff-4]: process has died [pid 9310, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1749452926.8233106 [joint_state_publisher-3] Traceback (most recent call last):
+1749452926.8251407 [joint_state_publisher-3]   File "/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher", line 33, in <module>
+1749452926.8262925 [joint_state_publisher-3]     sys.exit(load_entry_point('joint-state-publisher==2.4.0', 'console_scripts', 'joint_state_publisher')())
+1749452926.8273373 [joint_state_publisher-3]   File "/opt/ros/humble/lib/python3.10/site-packages/joint_state_publisher/joint_state_publisher.py", line 470, in main
+1749452926.8298454 [joint_state_publisher-3]     jsp.destroy_node()
+1749452926.8309851 [joint_state_publisher-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1679, in destroy_node
+1749452926.8320901 [joint_state_publisher-3]     self.destroy_publisher(self._publishers[0])
+1749452926.8332181 [joint_state_publisher-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1559, in destroy_publisher
+1749452926.8342569 [joint_state_publisher-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 93, in destroy
+1749452926.8352978 [joint_state_publisher-3]     self.__publisher.destroy_when_not_in_use()
+1749452926.8364165 [joint_state_publisher-3] KeyboardInterrupt
+1749452926.8401406 [joy_node-6] [INFO] [1749452925.461930526] [rclcpp]: signal_handler(signum=2)
+1749452926.8432562 [teleop_node-7] [INFO] [1749452925.462485155] [rclcpp]: signal_handler(signum=2)
+1749452926.8640435 [teleop_node-7] [INFO] [1749452925.870751437] [rclcpp]: signal_handler(signum=2)
+1749452926.8718669 [joy_node-6] [INFO] [1749452925.885171678] [rclcpp]: signal_handler(signum=2)
+1749452926.8786721 [imucontrol-5] Traceback (most recent call last):
+1749452926.8798499 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1749452926.8812246 [imucontrol-5]     sys.exit(load_entry_point('amr-bringup==0.0.0', 'console_scripts', 'imucontrol')())
+1749452926.8850675 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 381, in main
+1749452926.8862207 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 19, in __init__
+1749452926.8888390 [imucontrol-5]     super().__init__('robot_controller_node')
+1749452926.8902006 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 199, in __init__
+1749452926.8912177 [imucontrol-5]     self._parameter_event_publisher = self.create_publisher(
+1749452926.8921897 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1290, in create_publisher
+1749452926.8934033 [imucontrol-5]     check_is_valid_msg_type(msg_type)
+1749452926.8942769 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/type_support.py", line 35, in check_is_valid_msg_type
+1749452926.8953011 [imucontrol-5]     check_for_type_support(msg_type)
+1749452926.8961647 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/type_support.py", line 29, in check_for_type_support
+1749452926.8971505 [imucontrol-5]     msg_or_srv_type.__class__.__import_type_support__()
+1749452926.8988194 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rcl_interfaces/msg/_parameter_event.py", line 28, in __import_type_support__
+1749452926.9123621 [joy_node-6] [INFO] [1749452926.221210038] [rclcpp]: signal_handler(signum=2)
+1749452926.9136457 [joy_node-6] [INFO] [1749452926.240412974] [rclcpp]: signal_handler(signum=2)
+1749452926.9175348 [teleop_node-7] [INFO] [1749452926.221469076] [rclcpp]: signal_handler(signum=2)
+1749452926.9187870 [teleop_node-7] [INFO] [1749452926.333649842] [rclcpp]: signal_handler(signum=2)
+1749452927.0546098 [imucontrol-5]     from rosidl_generator_py import import_type_support
+1749452927.8012245 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452927.8906796 [ERROR] [webserver_pub-8]: process has died [pid 9569, exit code -2, cmd 'ros2 run amr_web webserver_pub'].
+1749452927.9829371 [ERROR] [imucontrol-5]: process has died [pid 9312, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].
+1749452927.9853988 [ERROR] [ydlidar_ros2_driver_node-2]: process has died [pid 9301, exit code -2, cmd '/home/amr/amr_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node --ros-args -r __node:=ydlidar_ros2_driver_node --params-file /tmp/launch_params_gssqxbcs'].
+1749452927.9898396 [imucontrol-5]     from rosidl_generator_py import import_type_support
+1749452927.9922698 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_py/__init__.py", line 23, in <module>
+1749452927.9945712 [imucontrol-5]     from rosidl_parser.parser import parse_idl_file
+1749452927.9957869 [imucontrol-5] KeyboardInterrupt
+1749452927.9973729 [imucontrol-5] local/lib/python3.10/dist-packages/rosidl_generator_py/generate_py_impl.py", line 21, in <module>
+1749452927.9986639 [imucontrol-5]     from rosidl_cmake import convert_camel_case_to_lower_case_underscore
+1749452927.9996977 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_cmake/__init__.py", line 24, in <module>
+1749452928.0186346 [teleop_node-7] [INFO] [1749452927.157025605] [rclcpp]: signal_handler(signum=2)
+1749452928.0227859 [joy_node-6] [INFO] [1749452927.170554835] [rclcpp]: signal_handler(signum=2)
+1749452928.0314093 [teleop_node-7] [INFO] [1749452927.290576170] [rclcpp]: signal_handler(signum=2)
+1749452928.0328016 [teleop_node-7] [INFO] [1749452927.296029948] [rclcpp]: signal_handler(signum=2)
+1749452928.0340757 [teleop_node-7] [INFO] [1749452927.308491306] [rclcpp]: signal_handler(signum=2)
+1749452928.0395858 [joy_node-6] [INFO] [1749452927.313353420] [rclcpp]: signal_handler(signum=2)
+1749452928.0824890 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.0882840 [teleop_node-7] [INFO] [1749452928.080059050] [rclcpp]: signal_handler(signum=2)
+1749452928.0994070 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.1202238 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.1626916 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.1652741 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.1683760 [teleop_node-7] [INFO] [1749452928.097467943] [rclcpp]: signal_handler(signum=2)
+1749452928.1696804 [teleop_node-7] [INFO] [1749452928.132918855] [rclcpp]: signal_handler(signum=2)
+1749452928.1720850 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.1754310 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.1776268 [teleop_node-7] [INFO] [1749452928.143562763] [rclcpp]: signal_handler(signum=2)
+1749452928.1788335 [teleop_node-7] [INFO] [1749452928.155529970] [rclcpp]: signal_handler(signum=2)
+1749452928.1826878 [teleop_node-7] [INFO] [1749452928.164204974] [rclcpp]: signal_handler(signum=2)
+1749452928.1875410 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.1901815 [teleop_node-7] [INFO] [1749452928.171246867] [rclcpp]: signal_handler(signum=2)
+1749452928.1959813 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.2013977 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.2039700 [teleop_node-7] [INFO] [1749452928.173912908] [rclcpp]: signal_handler(signum=2)
+1749452928.2051988 [teleop_node-7] [INFO] [1749452928.186580512] [rclcpp]: signal_handler(signum=2)
+1749452928.2082651 [joy_node-6] [INFO] [1749452928.154996913] [rclcpp]: signal_handler(signum=2)
+1749452928.2094545 [joy_node-6] [INFO] [1749452928.190716899] [rclcpp]: signal_handler(signum=2)
+1749452928.2112834 [joy_node-6] [INFO] [1749452928.174620972] [rclcpp]: signal_handler(signum=2)
+1749452928.2141058 [teleop_node-7] [INFO] [1749452928.194366373] [rclcpp]: signal_handler(signum=2)
+1749452928.2173982 [joy_node-6] [INFO] [1749452928.195554941] [rclcpp]: signal_handler(signum=2)
+1749452928.2200999 [teleop_node-7] [INFO] [1749452928.200149167] [rclcpp]: signal_handler(signum=2)
+1749452928.2273629 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.2308948 [teleop_node-7] [INFO] [1749452928.223998846] [rclcpp]: signal_handler(signum=2)
+1749452928.2322884 [teleop_node-7] [INFO] [1749452928.224910580] [rclcpp]: signal_handler(signum=2)
+1749452928.2334387 [teleop_node-7] [INFO] [1749452928.225426286] [rclcpp]: signal_handler(signum=2)
+1749452928.3411241 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.3971989 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.4187653 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.7173126 [teleop_node-7] [INFO] [1749452928.245636712] [rclcpp]: signal_handler(signum=2)
+1749452928.8712766 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452928.9031296 [joy_node-6] [INFO] [1749452928.213145563] [rclcpp]: signal_handler(signum=2)
+1749452928.9044962 [joy_node-6] [INFO] [1749452928.253495827] [rclcpp]: signal_handler(signum=2)
+1749452928.9058754 [joy_node-6] [INFO] [1749452928.261282651] [rclcpp]: signal_handler(signum=2)
+1749452928.9069819 [joy_node-6] [INFO] [1749452928.328407396] [rclcpp]: signal_handler(signum=2)
+1749452928.9083819 [joy_node-6] [INFO] [1749452928.328521111] [rclcpp]: signal_handler(signum=2)
+1749452928.9142611 [joy_node-6] [INFO] [1749452928.803094674] [rclcpp]: signal_handler(signum=2)
+1749452928.9198923 [teleop_node-7] [INFO] [1749452928.245636712] [rclcpp]: signal_handler(signum=2)
+1749452928.9212160 [teleop_node-7] [INFO] [1749452928.246862351] [rclcpp]: signal_handler(signum=2)
+1749452928.9221373 [teleop_node-7] [INFO] [1749452928.816163325] [rclcpp]: signal_handler(signum=2)
+1749452928.9229946 [teleop_node-7] [INFO] [1749452928.248196649] [rclcpp]: signal_handler(signum=2)
+1749452928.9238622 [teleop_node-7] [INFO] [1749452928.249305278] [rclcpp]: signal_handler(signum=2)
+1749452928.9251075 [teleop_node-7] [INFO] [1749452928.250299451] [rclcpp]: signal_handler(signum=2)
+1749452928.9265063 [teleop_node-7] [INFO] [1749452928.251084231] [rclcpp]: signal_handler(signum=2)
+1749452928.9277103 [teleop_node-7] [INFO] [1749452928.257815942] [rclcpp]: signal_handler(signum=2)
+1749452928.9287872 [teleop_node-7] [INFO] [1749452928.259203737] [rclcpp]: signal_handler(signum=2)
+1749452928.9298220 [teleop_node-7] [INFO] [1749452928.259683185] [rclcpp]: signal_handler(signum=2)
+1749452928.9315248 [teleop_node-7] [INFO] [1749452928.258747693] [rclcpp]: signal_handler(signum=2)
+1749452928.9331625 [teleop_node-7] [INFO] [1749452928.290737228] [rclcpp]: signal_handler(signum=2)
+1749452928.9342153 [teleop_node-7] [INFO] [1749452928.330633949] [rclcpp]: signal_handler(signum=2)
+1749452928.9748800 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452929.1108141 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452929.2017732 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452929.2324989 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452929.2660189 [teleop_node-7] [INFO] [1749452929.024755091] [rclcpp]: signal_handler(signum=2)
+1749452929.2670560 [teleop_node-7] [INFO] [1749452929.084704345] [rclcpp]: signal_handler(signum=2)
+1749452929.2696619 [teleop_node-7] [INFO] [1749452929.112445670] [rclcpp]: signal_handler(signum=2)
+1749452929.2723482 [teleop_node-7] [INFO] [1749452929.214331399] [rclcpp]: signal_handler(signum=2)
+1749452929.2761500 [joy_node-6] [INFO] [1749452928.976087222] [rclcpp]: signal_handler(signum=2)
+1749452929.2774031 [joy_node-6] [INFO] [1749452929.220728466] [rclcpp]: signal_handler(signum=2)
+1749452929.2785861 [joy_node-6] [INFO] [1749452928.984421286] [rclcpp]: signal_handler(signum=2)
+1749452929.2796516 [joy_node-6] [INFO] [1749452928.984994359] [rclcpp]: signal_handler(signum=2)
+1749452929.2811196 [joy_node-6] [INFO] [1749452928.985483955] [rclcpp]: signal_handler(signum=2)
+1749452929.2833040 [joy_node-6] [INFO] [1749452928.985961997] [rclcpp]: signal_handler(signum=2)
+1749452929.2850890 [joy_node-6] [INFO] [1749452928.986426558] [rclcpp]: signal_handler(signum=2)
+1749452929.2862275 [joy_node-6] [INFO] [1749452928.986904044] [rclcpp]: signal_handler(signum=2)
+1749452929.2870460 [joy_node-6] [INFO] [1749452929.020383016] [rclcpp]: signal_handler(signum=2)
+1749452929.2878551 [joy_node-6] [INFO] [1749452929.075617257] [rclcpp]: signal_handler(signum=2)
+1749452929.2886713 [joy_node-6] [INFO] [1749452929.082031526] [rclcpp]: signal_handler(signum=2)
+1749452929.2895219 [joy_node-6] [INFO] [1749452929.107824224] [rclcpp]: signal_handler(signum=2)
+1749452929.2968535 [teleop_node-7] [INFO] [1749452929.231288862] [rclcpp]: signal_handler(signum=2)
+1749452929.3000493 [joy_node-6] [INFO] [1749452929.279210171] [rclcpp]: signal_handler(signum=2)
+1749452929.3025801 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452929.3096685 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452929.3162565 [joy_node-6] [INFO] [1749452929.279210171] [rclcpp]: signal_handler(signum=2)
+1749452929.3175142 [joy_node-6] [INFO] [1749452929.302883716] [rclcpp]: signal_handler(signum=2)
+1749452929.3202822 [teleop_node-7] [INFO] [1749452929.308696508] [rclcpp]: signal_handler(signum=2)
+1749452929.3251314 [joy_node-6] [INFO] [1749452929.310254032] [rclcpp]: signal_handler(signum=2)
+1749452929.4041901 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452929.4122956 [joy_node-6] [INFO] [1749452929.407348511] [rclcpp]: signal_handler(signum=2)
+1749452930.1848707 [teleop_node-7] [INFO] [1749452929.417289486] [rclcpp]: signal_handler(signum=2)
+1749452930.5909789 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.7688000 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.7908947 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.8478563 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.8529902 [teleop_node-7] [INFO] [1749452929.490416700] [rclcpp]: signal_handler(signum=2)
+1749452930.8545682 [teleop_node-7] [INFO] [1749452929.543478828] [rclcpp]: signal_handler(signum=2)
+1749452930.8559399 [teleop_node-7] [INFO] [1749452929.562300887] [rclcpp]: signal_handler(signum=2)
+1749452930.8585479 [teleop_node-7] [INFO] [1749452929.567806866] [rclcpp]: signal_handler(signum=2)
+1749452930.8634260 [joy_node-6] [INFO] [1749452929.707177371] [rclcpp]: signal_handler(signum=2)
+1749452930.8649569 [joy_node-6] [INFO] [1749452929.719379137] [rclcpp]: signal_handler(signum=2)
+1749452930.8663988 [joy_node-6] [INFO] [1749452929.726467898] [rclcpp]: signal_handler(signum=2)
+1749452930.8674326 [joy_node-6] [INFO] [1749452929.731390102] [rclcpp]: signal_handler(signum=2)
+1749452930.8694379 [joy_node-6] [INFO] [1749452929.817507843] [rclcpp]: signal_handler(signum=2)
+1749452930.8707638 [joy_node-6] [INFO] [1749452929.851322127] [rclcpp]: signal_handler(signum=2)
+1749452930.8730209 [joy_node-6] [INFO] [1749452929.915061125] [rclcpp]: signal_handler(signum=2)
+1749452930.8834727 [teleop_node-7] [INFO] [1749452929.717382476] [rclcpp]: signal_handler(signum=2)
+1749452930.8846486 [teleop_node-7] [INFO] [1749452929.724696592] [rclcpp]: signal_handler(signum=2)
+1749452930.8856475 [teleop_node-7] [INFO] [1749452929.727640281] [rclcpp]: signal_handler(signum=2)
+1749452930.8868558 [teleop_node-7] [INFO] [1749452929.732285059] [rclcpp]: signal_handler(signum=2)
+1749452930.8880742 [teleop_node-7] [INFO] [1749452929.863927773] [rclcpp]: signal_handler(signum=2)
+1749452930.8894198 [teleop_node-7] [INFO] [1749452929.974215989] [rclcpp]: signal_handler(signum=2)
+1749452930.8927395 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.8991201 [ERROR] [teleop_node-7]: process[teleop_node-7] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1749452930.9060936 [ERROR] [joy_node-6]: process[joy_node-6] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1749452930.9142110 [ERROR] [robot_state_publisher-1]: process[robot_state_publisher-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1749452930.9192753 [joy_node-6] [INFO] [1749452930.183982925] [rclcpp]: signal_handler(signum=2)
+1749452930.9218178 [joy_node-6] [INFO] [1749452930.244518866] [rclcpp]: signal_handler(signum=2)
+1749452930.9242456 [joy_node-6] [INFO] [1749452930.245549167] [rclcpp]: signal_handler(signum=2)
+1749452930.9264228 [joy_node-6] [INFO] [1749452930.246962405] [rclcpp]: signal_handler(signum=2)
+1749452930.9298782 [joy_node-6] [INFO] [1749452930.248208598] [rclcpp]: signal_handler(signum=2)
+1749452930.9328799 [joy_node-6] [INFO] [1749452930.247808736] [rclcpp]: signal_handler(signum=2)
+1749452930.9341683 [joy_node-6] [INFO] [1749452930.250603677] [rclcpp]: signal_handler(signum=2)
+1749452930.9355006 [joy_node-6] [INFO] [1749452930.254960808] [rclcpp]: signal_handler(signum=2)
+1749452930.9369698 [joy_node-6] [INFO] [1749452930.255822787] [rclcpp]: signal_handler(signum=2)
+1749452930.9380963 [joy_node-6] [INFO] [1749452930.257386496] [rclcpp]: signal_handler(signum=2)
+1749452930.9393404 [joy_node-6] [INFO] [1749452930.257887128] [rclcpp]: signal_handler(signum=2)
+1749452930.9404085 [joy_node-6] [INFO] [1749452930.273068342] [rclcpp]: signal_handler(signum=2)
+1749452930.9420743 [joy_node-6] [INFO] [1749452930.355003503] [rclcpp]: signal_handler(signum=2)
+1749452930.9576328 [teleop_node-7] [INFO] [1749452930.200072169] [rclcpp]: signal_handler(signum=2)
+1749452930.9587567 [teleop_node-7] [INFO] [1749452930.260856983] [rclcpp]: signal_handler(signum=2)
+1749452930.9600053 [teleop_node-7] [INFO] [1749452930.270394579] [rclcpp]: signal_handler(signum=2)
+1749452930.9617760 [teleop_node-7] [INFO] [1749452930.271737765] [rclcpp]: signal_handler(signum=2)
+1749452930.9642582 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.9689202 [joy_node-6] [INFO] [1749452930.415154415] [rclcpp]: signal_handler(signum=2)
+1749452930.9703057 [joy_node-6] [INFO] [1749452930.419329336] [rclcpp]: signal_handler(signum=2)
+1749452930.9722869 [joy_node-6] [INFO] [1749452930.451827119] [rclcpp]: signal_handler(signum=2)
+1749452930.9739258 [joy_node-6] [INFO] [1749452930.458885808] [rclcpp]: signal_handler(signum=2)
+1749452930.9770727 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.9848063 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452930.9949167 [teleop_node-7] [INFO] [1749452930.200072169] [rclcpp]: signal_handler(signum=2)
+1749452930.9967999 [teleop_node-7] [INFO] [1749452930.260856983] [rclcpp]: signal_handler(signum=2)
+1749452930.9979856 [teleop_node-7] [INFO] [1749452930.270394579] [rclcpp]: signal_handler(signum=2)
+1749452930.9991746 [teleop_node-7] [INFO] [1749452930.271737765] [rclcpp]: signal_handler(signum=2)
+1749452931.0009413 [teleop_node-7] [INFO] [1749452930.420218146] [rclcpp]: signal_handler(signum=2)
+1749452931.0023568 [teleop_node-7] [INFO] [1749452930.543184142] [rclcpp]: signal_handler(signum=2)
+1749452931.0075095 [joy_node-6] [INFO] [1749452930.415154415] [rclcpp]: signal_handler(signum=2)
+1749452931.0090303 [joy_node-6] [INFO] [1749452930.419329336] [rclcpp]: signal_handler(signum=2)
+1749452931.0117588 [joy_node-6] [INFO] [1749452930.451827119] [rclcpp]: signal_handler(signum=2)
+1749452931.0142851 [joy_node-6] [INFO] [1749452930.458885808] [rclcpp]: signal_handler(signum=2)
+1749452931.0157654 [joy_node-6] [INFO] [1749452930.515167148] [rclcpp]: signal_handler(signum=2)
+1749452931.0170383 [joy_node-6] [INFO] [1749452930.651098248] [rclcpp]: signal_handler(signum=2)
+1749452931.0184817 [joy_node-6] [INFO] [1749452930.522240059] [rclcpp]: signal_handler(signum=2)
+1749452931.0279822 [teleop_node-7] [INFO] [1749452930.672852221] [rclcpp]: signal_handler(signum=2)
+1749452931.0326104 [joy_node-6] [INFO] [1749452930.715959212] [rclcpp]: signal_handler(signum=2)
+1749452931.0483201 [joy_node-6] [INFO] [1749452930.728247695] [rclcpp]: signal_handler(signum=2)
+1749452931.0502667 [joy_node-6] [INFO] [1749452930.746738944] [rclcpp]: signal_handler(signum=2)
+1749452931.0518022 [joy_node-6] [INFO] [1749452930.810733300] [rclcpp]: signal_handler(signum=2)
+1749452931.0607724 [joy_node-6] [INFO] [1749452930.818538272] [rclcpp]: signal_handler(signum=2)
+1749452931.0626912 [joy_node-6] [INFO] [1749452930.821784997] [rclcpp]: signal_handler(signum=2)
+1749452931.0714753 [joy_node-6] [INFO] [1749452930.829084170] [rclcpp]: signal_handler(signum=2)
+1749452931.0735841 [joy_node-6] [INFO] [1749452930.833925935] [rclcpp]: signal_handler(signum=2)
+1749452931.0761521 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.0825768 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.0892844 [joy_node-6] [INFO] [1749452930.882081177] [rclcpp]: signal_handler(signum=2)
+1749452931.0941081 [teleop_node-7] [INFO] [1749452930.721902458] [rclcpp]: signal_handler(signum=2)
+1749452931.0955434 [teleop_node-7] [INFO] [1749452930.729147783] [rclcpp]: signal_handler(signum=2)
+1749452931.0983005 [teleop_node-7] [INFO] [1749452930.772378951] [rclcpp]: signal_handler(signum=2)
+1749452931.0996656 [teleop_node-7] [INFO] [1749452930.813241131] [rclcpp]: signal_handler(signum=2)
+1749452931.1008153 [teleop_node-7] [INFO] [1749452930.823119166] [rclcpp]: signal_handler(signum=2)
+1749452931.1022589 [teleop_node-7] [INFO] [1749452930.830131543] [rclcpp]: signal_handler(signum=2)
+1749452931.1043267 [teleop_node-7] [INFO] [1749452930.841921801] [rclcpp]: signal_handler(signum=2)
+1749452931.1056921 [teleop_node-7] [INFO] [1749452930.883050111] [rclcpp]: signal_handler(signum=2)
+1749452931.1173775 [INFO] [teleop_node-7]: sending signal 'SIGTERM' to process[teleop_node-7]
+1749452931.1358504 [INFO] [joy_node-6]: sending signal 'SIGTERM' to process[joy_node-6]
+1749452931.1665061 [INFO] [robot_state_publisher-1]: sending signal 'SIGTERM' to process[robot_state_publisher-1]
+1749452931.1706030 [joy_node-6] [INFO] [1749452930.963033459] [rclcpp]: signal_handler(signum=2)
+1749452931.1781321 [teleop_node-7] [INFO] [1749452930.965142613] [rclcpp]: signal_handler(signum=2)
+1749452931.1827490 [joy_node-6] [INFO] [1749452930.975317869] [rclcpp]: signal_handler(signum=2)
+1749452931.1904936 [teleop_node-7] [INFO] [1749452930.977783443] [rclcpp]: signal_handler(signum=2)
+1749452931.1939464 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.1979935 [joy_node-6] [INFO] [1749452930.983206224] [rclcpp]: signal_handler(signum=2)
+1749452931.2017379 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.2123802 [teleop_node-7] [INFO] [1749452930.977783443] [rclcpp]: signal_handler(signum=2)
+1749452931.2136137 [teleop_node-7] [INFO] [1749452931.012452987] [rclcpp]: signal_handler(signum=2)
+1749452931.2177362 [joy_node-6] [INFO] [1749452931.075186914] [rclcpp]: signal_handler(signum=2)
+1749452931.2271268 [teleop_node-7] [INFO] [1749452931.077717299] [rclcpp]: signal_handler(signum=2)
+1749452931.2311893 [joy_node-6] [INFO] [1749452931.080944581] [rclcpp]: signal_handler(signum=2)
+1749452931.2409420 [teleop_node-7] [INFO] [1749452931.090064742] [rclcpp]: signal_handler(signum=2)
+1749452931.2441440 [teleop_node-7] [INFO] [1749452931.121217544] [rclcpp]: signal_handler(signum=15)
+1749452931.2478118 [joy_node-6] [INFO] [1749452931.137675025] [rclcpp]: signal_handler(signum=15)
+1749452931.2580116 [joy_node-6] [INFO] [1749452931.192480988] [rclcpp]: signal_handler(signum=2)
+1749452931.2630992 [joy_node-6] [INFO] [1749452931.199827454] [rclcpp]: signal_handler(signum=2)
+1749452931.2658191 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.2729952 [teleop_node-7] [INFO] [1749452931.204176993] [rclcpp]: signal_handler(signum=2)
+1749452931.2763915 [teleop_node-7] [INFO] [1749452931.204460808] [rclcpp]: signal_handler(signum=2)
+1749452931.2810769 [joy_node-6] [INFO] [1749452931.261194159] [rclcpp]: signal_handler(signum=2)
+1749452931.2852290 [teleop_node-7] [INFO] [1749452931.273554101] [rclcpp]: signal_handler(signum=2)
+1749452931.8849509 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.9120176 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.9141295 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452931.9234776 [joy_node-6] [INFO] [1749452931.882791911] [rclcpp]: signal_handler(signum=2)
+1749452931.9249978 [joy_node-6] [INFO] [1749452931.883642131] [rclcpp]: signal_handler(signum=2)
+1749452931.9387543 [joy_node-6] [INFO] [1749452931.897684237] [rclcpp]: signal_handler(signum=2)
+1749452931.9428687 [teleop_node-7] [INFO] [1749452931.908942828] [rclcpp]: signal_handler(signum=2)
+1749452932.0322521 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.0383558 [joy_node-6] [INFO] [1749452932.029858974] [rclcpp]: signal_handler(signum=2)
+1749452932.1508048 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.1691339 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.2065542 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.3340652 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.3632522 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.5126946 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.6067586 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.6257017 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.7744660 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452932.8694825 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.0577857 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.0883772 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.1519992 [INFO] [teleop_node-7]: process has finished cleanly [pid 9497]
+1749452933.3303893 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.3322496 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.3344326 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.4206913 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.5090261 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.6728265 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.6761522 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.6990497 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452933.8043594 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.0850785 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.0866272 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.0881324 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.0895391 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.0911586 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.1478820 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.1511319 [ERROR] [robot_state_publisher-1]: process has died [pid 9299, exit code -2, cmd '/opt/ros/humble/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher --params-file /tmp/launch_params_ju3fjc6h'].
+1749452934.1639671 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.2076564 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.2319016 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.2666423 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.2871692 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.3637419 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.4072876 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.4554136 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.4834583 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.4856091 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.4994302 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.5598416 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.5659490 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.6418593 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.6803896 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.7691724 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.8122833 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.8665998 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.9202363 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.9274793 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452934.9777308 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452935.0522413 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452935.0671163 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452935.1163485 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452935.1485915 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452935.2321398 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1749452935.2944789 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...

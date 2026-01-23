@@ -1,0 +1,166 @@
+1744898870.3326747 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-17-14-07-50-323309-raspberrypi-26154
+1744898870.3339865 [INFO] [launch]: Default logging verbosity is set to INFO
+1744898871.4997621 [INFO] [robot_state_publisher-1]: process started with pid [26188]
+1744898871.5214543 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [26190]
+1744898871.5310988 [INFO] [static_transform_publisher-3]: process started with pid [26192]
+1744898871.5378015 [INFO] [joint_state_publisher-4]: process started with pid [26194]
+1744898871.5413909 [INFO] [diff-5]: process started with pid [26196]
+1744898871.5612051 [INFO] [imucontrol-6]: process started with pid [26200]
+1744898871.6632135 [static_transform_publisher-3] [WARN] [1744898871.661613235] []: Old-style arguments are deprecated; see --help for new-style arguments
+1744898872.4638422 [static_transform_publisher-3] [INFO] [1744898872.462274648] [lidar_transform_publisher]: Spinning until stopped - publishing transform
+1744898872.4662452 [static_transform_publisher-3] translation: ('0.160000', '0.000000', '0.050000')
+1744898872.4754486 [static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+1744898872.4796329 [static_transform_publisher-3] from 'base_footprint' to 'lidar_link'
+1744898882.3149745 [joint_state_publisher-4] [INFO] [1744898882.313525718] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1744898882.8434632 [diff-5] [INFO] [1744898882.842045499] [diff_tf]: -I- diff_tf started
+1744898884.3186743 [diff-5] [INFO] [1744898884.317339877] [diff_tf]: Subscribed to /left_encoder_ticks and /right_encoder_ticks topics
+1744898884.9161804 [imucontrol-6] [INFO] [1744898884.914827201] [robot_controller_node]: Connected to Arduino on /dev/ttyUSB0
+1744898884.9413388 [imucontrol-6] [INFO] [1744898884.940074991] [robot_controller_node]: Robot controller node initialized
+1744898884.9707246 [imucontrol-6] [INFO] [1744898884.968692996] [robot_controller_node]: Listening for cmd_vel input on /cmd_vel
+1744898884.9799020 [imucontrol-6] [INFO] [1744898884.978647596] [robot_controller_node]: Arduino: IMU connected successfully
+1744898885.0058622 [imucontrol-6] [INFO] [1744898885.004433768] [robot_controller_node]: Arduino: IMU settings loaded
+1744898885.0179513 [imucontrol-6] [INFO] [1744898885.016226011] [robot_controller_node]: Arduino: Robot Control with IMU Ready
+1744898958.8000476 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1744898958.9138892 [static_transform_publisher-3] [INFO] [1744898958.798250862] [rclcpp]: signal_handler(signum=2)
+1744898958.9170544 [diff-5] Traceback (most recent call last):
+1744898958.9181874 [diff-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1744898958.9193125 [diff-5]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'diff')())
+1744898958.9206808 [diff-5]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/diff.py", line 179, in main
+1744898958.9219928 [diff-5]     rclpy.spin(diff_tf)
+1744898958.9230945 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1744898958.9243219 [diff-5]     executor.spin_once()
+1744898958.9255552 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1744898958.9265902 [diff-5]     self._spin_once_impl(timeout_sec)
+1744898958.9276631 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 728, in _spin_once_impl
+1744898958.9287629 [diff-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+1744898958.9298723 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 711, in wait_for_ready_callbacks
+1744898958.9308522 [diff-5]     return next(self._cb_iter)
+1744898958.9318292 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 608, in _wait_for_ready_callbacks
+1744898958.9328818 [diff-5]     wait_set.wait(timeout_nsec)
+1744898958.9342546 [diff-5] KeyboardInterrupt
+1744898958.9422755 [imucontrol-6] [INFO] [1744898958.858644534] [robot_controller_node]: Shutting down robot controller node
+1744898958.9436805 [imucontrol-6] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744898958.9449582 [imucontrol-6] [ERROR] [1744898958.863650795] [robot_controller_node]: Error reading serial data: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744898958.9460301 [imucontrol-6] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744898959.3982751 [INFO] [static_transform_publisher-3]: process has finished cleanly [pid 26192]
+1744898959.4182537 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 26188]
+1744898959.6076827 [ERROR] [diff-5]: process has died [pid 26196, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1744898959.6905904 [INFO] [joint_state_publisher-4]: process has finished cleanly [pid 26194]
+1744898959.8689227 [imucontrol-6] [INFO] [1744898959.867542626] [robot_controller_node]: Serial connection closed
+1744898959.8702872 [imucontrol-6] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744898960.0009651 [imucontrol-6] <L:0.00,R:0.00>
+1744898960.0018432 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0028529 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0036280 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0042720 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0053232 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0069952 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0077274 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0082574 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0098805 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0112352 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0122995 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0149901 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0167544 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0177741 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0192862 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0208662 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0220041 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0229471 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0267136 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0300527 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0318446 [imucontrol-6] <L:0.80,R:0.80>
+1744898960.0328443 [imucontrol-6] <L:0.84,R:0.75>
+1744898960.0343614 [imucontrol-6] <L:1.00,R:0.94>
+1744898960.0359025 [imucontrol-6] <L:1.00,R:0.92>
+1744898960.0369475 [imucontrol-6] <L:1.00,R:0.92>
+1744898960.0382309 [imucontrol-6] <L:1.00,R:0.92>
+1744898960.0400772 [imucontrol-6] <L:1.00,R:0.92>
+1744898960.0411546 [imucontrol-6] <L:1.00,R:0.96>
+1744898960.0425797 [imucontrol-6] <L:1.00,R:0.97>
+1744898960.0446999 [imucontrol-6] <L:1.00,R:0.99>
+1744898960.0473800 [imucontrol-6] <L:1.00,R:1.00>
+1744898960.0497084 [imucontrol-6] <L:0.73,R:0.73>
+1744898960.0515850 [imucontrol-6] <L:0.34,R:0.34>
+1744898960.0525460 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0536668 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0556736 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0567617 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0588024 [imucontrol-6] <L:-0.48,R:-0.48>
+1744898960.0618005 [imucontrol-6] <L:-0.66,R:-0.66>
+1744898960.0626292 [imucontrol-6] <L:-0.85,R:-0.85>
+1744898960.0631979 [imucontrol-6] <L:-0.85,R:-0.84>
+1744898960.0649457 [imucontrol-6] <L:-1.00,R:-0.99>
+1744898960.0659037 [imucontrol-6] <L:-1.00,R:-0.95>
+1744898960.0669806 [imucontrol-6] <L:-1.00,R:-0.97>
+1744898960.0677819 [imucontrol-6] <L:-1.00,R:-0.94>
+1744898960.0685129 [imucontrol-6] <L:-1.00,R:-0.94>
+1744898960.0705240 [imucontrol-6] <L:-1.00,R:-0.95>
+1744898960.0720115 [imucontrol-6] <L:-1.00,R:-0.95>
+1744898960.0729127 [imucontrol-6] <L:-1.00,R:-0.95>
+1744898960.0735338 [imucontrol-6] <L:-1.00,R:-0.95>
+1744898960.0748105 [imucontrol-6] <L:-1.00,R:-0.95>
+1744898960.0769258 [imucontrol-6] <L:-1.00,R:-0.95>
+1744898960.0796890 [imucontrol-6] <L:-1.00,R:-0.96>
+1744898960.0812306 [imucontrol-6] <L:-1.00,R:-0.99>
+1744898960.0841250 [imucontrol-6] <L:-1.00,R:-1.00>
+1744898960.0851412 [imucontrol-6] <L:-0.98,R:-0.98>
+1744898960.0858936 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0868270 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0877233 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0893421 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0908496 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0921874 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0933893 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0951359 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0962064 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0973253 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0985878 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.0996828 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1003256 [imucontrol-6] <L:-0.21,R:-0.21>
+1744898960.1011999 [imucontrol-6] <L:-1.00,R:-1.00>
+1744898960.1021674 [imucontrol-6] <L:-1.00,R:-0.96>
+1744898960.1027923 [imucontrol-6] <L:-1.00,R:-0.96>
+1744898960.1038189 [imucontrol-6] <L:-1.00,R:-0.96>
+1744898960.1050432 [imucontrol-6] <L:-1.00,R:-0.97>
+1744898960.1060228 [imucontrol-6] <L:-1.00,R:-1.00>
+1744898960.1065924 [imucontrol-6] <L:-0.85,R:-0.85>
+1744898960.1073718 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1078644 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1087205 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1092579 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1101067 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1114492 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1123304 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1131282 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1140306 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1147540 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1152153 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1158180 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1162689 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1167738 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1175034 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1179390 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1187003 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1191139 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1197703 [imucontrol-6] <L:0.00,R:0.00>
+1744898960.1202128 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1209803 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1214237 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1220174 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1224766 [imucontrol-6] <L:0.00,R:-0.00>
+1744898960.1228757 [imucontrol-6] <L:0.00,R:0.00>
+1744898960.2182450 [INFO] [ydlidar_ros2_driver_node-2]: process has finished cleanly [pid 26190]
+1744898960.3609798 [imucontrol-6] Traceback (most recent call last):
+1744898960.3621819 [imucontrol-6]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1744898960.3662400 [imucontrol-6]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'imucontrol')())
+1744898960.3681669 [imucontrol-6]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/imucontrol.py", line 314, in main
+1744898960.3700581 [imucontrol-6]     rclpy.shutdown()
+1744898960.3727942 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+1744898960.3765712 [imucontrol-6]     _shutdown(context=context)
+1744898960.3793001 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+1744898960.3820605 [imucontrol-6]     return context.shutdown()
+1744898960.3859406 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+1744898960.3885663 [imucontrol-6]     self.__context.shutdown()
+1744898960.3910992 [imucontrol-6] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+1744898960.8048918 [ERROR] [imucontrol-6]: process has died [pid 26200, exit code 1, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].

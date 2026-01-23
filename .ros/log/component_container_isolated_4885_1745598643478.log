@@ -1,0 +1,395 @@
+[INFO] [1745598647.576088678] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745598647.667159084] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745598647.667439624] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745598647.667538273] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745598647.667622904] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745598650.322918953] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598650.323317494] [map_server]: Creating
+[INFO] [1745598650.342043892] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745598650.382950469] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745598650.383203379] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745598650.644403109] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598650.745293682] [controller_server]: Creating controller server
+[INFO] [1745598650.958716054] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598650.975786859] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745598651.024656748] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745598651.041673941] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745598651.041917389] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745598651.272902238] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598651.279159476] [amcl]: Creating
+[INFO] [1745598651.370575867] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1745598651.384342264] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745598651.384580823] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745598651.583065728] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598651.617042837] [smoother_server]: Creating smoother server
+[INFO] [1745598651.630432044] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745598651.639917504] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745598651.640153970] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745598651.818795298] [lifecycle_manager_localization]: Creating
+[INFO] [1745598651.864831395] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745598651.866196966] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1745598651.873230009] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745598651.873483697] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745598651.989584425] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745598651.990461861] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745598651.992396698] [map_server]: Configuring
+[INFO] [1745598651.992884944] [map_io]: Loading yaml file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/3d.yaml
+[INFO] [1745598651.994640112] [map_io]: resolution: 0.05
+[INFO] [1745598651.994897226] [map_io]: origin[0]: -2.68
+[INFO] [1745598651.994979875] [map_io]: origin[1]: -2.08
+[INFO] [1745598651.995047913] [map_io]: origin[2]: 0
+[INFO] [1745598651.995114044] [map_io]: free_thresh: 0.25
+[INFO] [1745598651.995179174] [map_io]: occupied_thresh: 0.65
+[INFO] [1745598651.995256878] [map_io]: mode: trinary
+[INFO] [1745598651.995321694] [map_io]: negate: 0
+[INFO] [1745598651.996878582] [map_io]: Loading image_file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/3d.pgm
+[INFO] [1745598652.097832471] [map_io]: Read map /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/3d.pgm: 302 X 209 map @ 0.05 m/cell
+[INFO] [1745598652.190652638] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598652.225798074] [planner_server]: Creating
+[INFO] [1745598652.238056695] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745598652.239718770] [amcl]: Configuring
+[INFO] [1745598652.240443482] [amcl]: initTransforms
+[INFO] [1745598652.428204506] [amcl]: initPubSub
+[INFO] [1745598652.573821717] [amcl]: Subscribed to map topic.
+[INFO] [1745598652.621141385] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745598652.622429400] [map_server]: Activating
+[INFO] [1745598652.628203873] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745598652.700085524] [amcl]: Received a 302 X 209 map @ 0.050 m/pix
+[INFO] [1745598652.820262909] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745598652.820499245] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745598652.822034151] [amcl]: Activating
+[INFO] [1745598652.822283413] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745598652.902103710] [amcl]: createLaserObject
+[INFO] [1745598652.926652656] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598652.945862837] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1745598652.962988717] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745598652.963277220] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745598652.963431870] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745598653.080368256] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1745598653.108409464] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745598653.108701504] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[ERROR] [1745598653.153346178] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598653.356797751] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598653.440772484] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1745598653.457921290] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745598653.459450141] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[ERROR] [1745598653.742843771] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598653.772101919] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598653.774346352] [bt_navigator]: Creating
+[INFO] [1745598653.800880450] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1745598653.806240640] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745598653.806482439] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745598654.053323358] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598654.063028042] [waypoint_follower]: Creating
+[INFO] [1745598654.097278598] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1745598654.103584096] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745598654.103841395] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[ERROR] [1745598654.251505445] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598654.353224990] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745598654.385237280] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745598654.385503432] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745598654.626399708] [lifecycle_manager_navigation]: Creating
+[INFO] [1745598654.701001464] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[ERROR] [1745598654.751556187] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598654.990495497] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745598654.994026945] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745598654.998473958] [controller_server]: Configuring controller interface
+[INFO] [1745598655.002267816] [controller_server]: getting goal checker plugins..
+[INFO] [1745598655.007275854] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745598655.007726582] [local_costmap.local_costmap]: Configuring
+[INFO] [1745598655.104011677] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745598655.149286173] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745598655.249374737] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745598655.249611259] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[ERROR] [1745598655.270984150] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598655.276020614] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745598655.413182434] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745598655.413411029] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745598655.454378921] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[ERROR] [1745598655.527379547] [local_costmap.local_costmap]: The configured inflation radius (0.100) is smaller than the computed inscribed radius (0.108) of your footprint, it is highly recommended to set inflation radius to be at least as big as the inscribed radius to avoid collisions
+[INFO] [1745598655.596985153] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745598655.622614612] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745598655.654081914] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745598655.690520236] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745598655.728522649] [controller_server]: Setting transform_tolerance to 0.200000
+[ERROR] [1745598655.760907129] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598655.845414312] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598655.984227983] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745598656.021581686] [controller_server]: Critic plugin initialized
+[INFO] [1745598656.029479535] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745598656.079848367] [controller_server]: Critic plugin initialized
+[INFO] [1745598656.092023617] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745598656.118114821] [controller_server]: Critic plugin initialized
+[INFO] [1745598656.127133905] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745598656.146509329] [controller_server]: Critic plugin initialized
+[INFO] [1745598656.153019403] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745598656.174477128] [controller_server]: Critic plugin initialized
+[INFO] [1745598656.181998584] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745598656.193585012] [controller_server]: Critic plugin initialized
+[INFO] [1745598656.199086056] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745598656.208861038] [controller_server]: Critic plugin initialized
+[INFO] [1745598656.209158578] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745598656.341688419] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745598656.345783484] [smoother_server]: Configuring smoother server
+[ERROR] [1745598656.353933243] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598656.484517173] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745598656.504074321] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1745598656.606552690] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745598656.608161394] [planner_server]: Configuring
+[INFO] [1745598656.608570528] [global_costmap.global_costmap]: Configuring
+[INFO] [1745598656.712166947] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745598656.756573896] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745598656.771047228] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745598656.771690364] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745598656.792714215] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[ERROR] [1745598656.854792254] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598656.912580967] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745598656.912818914] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1745598656.942285990] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745598657.124312708] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745598657.124576581] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745598657.160028855] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745598657.323867014] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 302 X 209 at 0.050000 m/pix
+[INFO] [1745598657.326888123] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745598657.327211923] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[ERROR] [1745598657.359279547] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598657.381266297] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1745598657.571153697] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745598657.572389637] [behavior_server]: Configuring
+[INFO] [1745598657.691494010] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745598657.701725126] [behavior_server]: Configuring spin
+[INFO] [1745598657.828503438] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745598657.835071291] [behavior_server]: Configuring backup
+[ERROR] [1745598657.864199381] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598657.941622799] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[ERROR] [1745598657.947692572] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598657.950524697] [behavior_server]: Configuring drive_on_heading
+[INFO] [1745598658.075386228] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745598658.082019433] [behavior_server]: Configuring wait
+[INFO] [1745598658.182512798] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745598658.183793886] [bt_navigator]: Configuring
+[ERROR] [1745598658.451909880] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598658.956883345] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598659.470436852] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598659.502884091] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745598659.504160569] [waypoint_follower]: Configuring
+[ERROR] [1745598659.545634355] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598659.747879266] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745598659.776507407] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745598659.778572801] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1745598659.887542169] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745598659.889191744] [controller_server]: Activating
+[INFO] [1745598659.889571952] [local_costmap.local_costmap]: Activating
+[INFO] [1745598659.890447147] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745598659.891453214] [local_costmap.local_costmap]: start
+[ERROR] [1745598660.049436677] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598660.128413261] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745598660.263722207] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745598660.263992469] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745598660.265477356] [smoother_server]: Activating
+[INFO] [1745598660.265780638] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1745598660.407070522] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745598660.407316636] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745598660.408446297] [planner_server]: Activating
+[INFO] [1745598660.409041804] [global_costmap.global_costmap]: Activating
+[INFO] [1745598660.409189694] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745598660.409704645] [global_costmap.global_costmap]: start
+[ERROR] [1745598660.638607229] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598661.144894931] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598661.442994284] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1745598661.472591695] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[ERROR] [1745598661.565577753] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598661.637706906] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745598661.637960242] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745598661.641584747] [behavior_server]: Activating
+[INFO] [1745598661.641779415] [behavior_server]: Activating spin
+[INFO] [1745598661.641943380] [behavior_server]: Activating backup
+[INFO] [1745598661.642056993] [behavior_server]: Activating drive_on_heading
+[INFO] [1745598661.642165679] [behavior_server]: Activating wait
+[INFO] [1745598661.642284699] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1745598661.874269171] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745598661.875308275] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1745598661.877819600] [bt_navigator]: Activating
+[ERROR] [1745598662.072714594] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598662.237952251] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598662.447205612] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745598652.394 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[ERROR] [1745598662.658825593] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598663.248305741] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598663.481749248] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745598663.701464135] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745598663.701786306] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745598663.712539076] [waypoint_follower]: Activating
+[INFO] [1745598663.712867320] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[ERROR] [1745598663.755684344] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598663.905135155] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745598663.905391121] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745598663.906897879] [velocity_smoother]: Activating
+[INFO] [1745598663.907288772] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745598664.186669190] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745598664.186965434] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745598664.187070047] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[ERROR] [1745598664.262464367] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598664.848908777] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598665.351505993] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598665.855163720] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598666.445520101] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598666.951860822] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598667.455287584] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598668.047504412] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598668.549569158] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598669.054488141] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598669.559074565] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598670.158141304] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598670.577194680] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598670.703250929] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598671.160710076] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598671.671206233] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598671.747094652] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598672.254835685] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598672.762488273] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598673.615848367] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598673.899666557] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745598674.356476974] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598674.433309330] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745598674.434823921] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1745598674.435244037] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745598674.565313164] [lifecycle_manager_localization]: [34m[1mHave not received a heartbeat from amcl.[0m[0m
+[ERROR] [1745598674.566435381] [lifecycle_manager_localization]: CRITICAL FAILURE: SERVER amcl IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[INFO] [1745598674.566720032] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745598674.566971553] [lifecycle_manager_localization]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1745598674.567078999] [lifecycle_manager_localization]: [34m[1mDeactivating amcl[0m[0m
+[INFO] [1745598674.573523165] [amcl]: Deactivating
+[INFO] [1745598674.573787575] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745598675.776787516] [lifecycle_manager_localization]: [34m[1mDeactivating map_server[0m[0m
+[INFO] [1745598675.778185624] [map_server]: Deactivating
+[INFO] [1745598675.778471813] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745598676.107716224] [lifecycle_manager_localization]: [34m[1mCleaning up amcl[0m[0m
+[INFO] [1745598676.109173462] [amcl]: Cleaning up
+[INFO] [1745598676.722516549] [lifecycle_manager_localization]: [34m[1mCleaning up map_server[0m[0m
+[INFO] [1745598676.723977565] [map_server]: Cleaning up
+[INFO] [1745598676.925526765] [lifecycle_manager_localization]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1745598677.053061956] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1745598677.053573962] [waypoint_follower]: Deactivating
+[INFO] [1745598677.053722352] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745598677.064411381] [waypoint_follower]: Cleaning up
+[INFO] [1745598677.178696736] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745598677.180787964] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1745598677.181198432] [behavior_server]: Deactivating
+[INFO] [1745598677.181693326] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745598677.192253039] [behavior_server]: Cleaning up
+[INFO] [1745598677.249159316] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745598677.249388522] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1745598677.249595987] [bt_navigator]: Deactivating
+[INFO] [1745598677.249783545] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745598677.275422151] [bt_navigator]: Cleaning up
+[INFO] [1745598677.928700988] [lifecycle_manager_localization]: [34m[1mSuccessfully re-established connections from server respawns, starting back up.[0m[0m
+[INFO] [1745598677.928913305] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745598677.929028344] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745598677.930900643] [map_server]: Configuring
+[INFO] [1745598677.931188794] [map_io]: Loading yaml file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/3d.yaml
+[INFO] [1745598677.932255954] [map_io]: resolution: 0.05
+[INFO] [1745598677.932384271] [map_io]: origin[0]: -2.68
+[INFO] [1745598677.932453827] [map_io]: origin[1]: -2.08
+[INFO] [1745598677.932517402] [map_io]: origin[2]: 0
+[INFO] [1745598677.932582328] [map_io]: free_thresh: 0.25
+[INFO] [1745598677.932646385] [map_io]: occupied_thresh: 0.65
+[INFO] [1745598677.932701756] [map_io]: mode: trinary
+[INFO] [1745598677.932757608] [map_io]: negate: 0
+[INFO] [1745598677.932874535] [map_io]: Loading image_file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/3d.pgm
+[INFO] [1745598678.019988415] [map_io]: Read map /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/3d.pgm: 302 X 209 map @ 0.05 m/cell
+[INFO] [1745598678.143993825] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745598678.146455020] [amcl]: Configuring
+[INFO] [1745598678.147000841] [amcl]: initTransforms
+[INFO] [1745598678.436013091] [amcl]: initPubSub
+[INFO] [1745598678.563012720] [amcl]: Subscribed to map topic.
+[INFO] [1745598678.687474710] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745598678.691748555] [map_server]: Activating
+[INFO] [1745598678.696810908] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745598678.700509599] [amcl]: Received a 302 X 209 map @ 0.050 m/pix
+[INFO] [1745598678.859727576] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745598678.860011820] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745598678.862078121] [amcl]: Activating
+[INFO] [1745598678.862286438] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745598678.907279709] [amcl]: createLaserObject
+[ERROR] [1745598679.153233247] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598679.234186279] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745598679.234474115] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745598679.234591913] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[ERROR] [1745598679.658117841] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598679.825642061] [bt_navigator]: Completed Cleaning up
+[INFO] [1745598679.825959175] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745598679.826090029] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1745598679.826287124] [planner_server]: Deactivating
+[INFO] [1745598679.826511089] [global_costmap.global_costmap]: Deactivating
+[ERROR] [1745598680.253292072] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598680.410682584] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745598680.410989940] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745598680.420436399] [rclcpp]: signal_handler(signum=15)
+[INFO] [1745598680.421555319] [planner_server]: Cleaning up
+[INFO] [1745598680.638842068] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745598680.700635382] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745598680.701944730] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[ERROR] [1745598680.755260633] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745598680.875750281] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745598680.875969265] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745598680.876089710] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745598680.982561032] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1745598680.982971315] [smoother_server]: Deactivating
+[INFO] [1745598680.983145798] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745598680.994276036] [smoother_server]: Cleaning up
+[INFO] [1745598681.133625010] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745598681.135624403] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1745598681.135852776] [amcl]: Deactivating
+[INFO] [1745598681.135964295] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745598681.146538638] [amcl]: Cleaning up
+[INFO] [1745598681.210399605] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745598681.210613700] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745598681.211234763] [controller_server]: Deactivating
+[INFO] [1745598681.211538173] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745598681.297269704] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745598681.308028715] [controller_server]: Cleaning up
+[INFO] [1745598681.312903308] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745598681.653670239] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745598681.653897019] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1745598681.654134614] [velocity_smoother]: Deactivating
+[INFO] [1745598681.654332413] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745598681.664961571] [velocity_smoother]: Cleaning up
+[INFO] [1745598681.665284945] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745598681.665426687] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1745598681.665607374] [map_server]: Deactivating
+[INFO] [1745598681.665721264] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745598681.676295070] [map_server]: Cleaning up
+[INFO] [1745598681.676694167] [map_server]: Destroying bond (map_server) to lifecycle manager.

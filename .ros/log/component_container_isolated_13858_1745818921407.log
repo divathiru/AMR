@@ -1,0 +1,115 @@
+[INFO] [1745818921.833338405] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745818921.969480841] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745818921.972047995] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745818922.108706345] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745818922.201828619] [controller_server]: Creating controller server
+[INFO] [1745818922.324147071] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745818922.335215595] [local_costmap.local_costmap]: Creating Costmap
+[WARN] [1745818922.452728801] [nav2_container.rclcpp]: failed to send response to /nav2_container/_container/load_node (timeout): client will not receive response, at ./src/rmw_response.cpp:154, at ./src/rcl/service.c:314
+[INFO] [1745818922.455092915] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745818922.540384815] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745818922.540625068] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745818922.540729670] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745818922.540818740] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745818922.665240669] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745818922.665622294] [map_server]: Creating
+[INFO] [1745818922.694674730] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745818922.710398520] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745818922.710640365] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745818922.844968321] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745818922.858808947] [amcl]: Creating
+[INFO] [1745818922.939239744] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745818922.944732776] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745818922.945075077] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745818923.063014837] [lifecycle_manager_localization]: Creating
+[INFO] [1745818923.103910626] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745818923.148358929] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745818923.149874336] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745818923.151603670] [map_server]: Configuring
+[INFO] [1745818923.152174449] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1745818923.154272132] [map_io]: resolution: 0.05
+[INFO] [1745818923.154488854] [map_io]: origin[0]: -27.5
+[INFO] [1745818923.154577683] [map_io]: origin[1]: -68
+[INFO] [1745818923.154648313] [map_io]: origin[2]: 0
+[INFO] [1745818923.154718666] [map_io]: free_thresh: 0.25
+[INFO] [1745818923.154786759] [map_io]: occupied_thresh: 0.65
+[INFO] [1745818923.154871441] [map_io]: mode: trinary
+[INFO] [1745818923.155305330] [map_io]: negate: 0
+[INFO] [1745818923.157003986] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1745818925.673635428] [map_io]: Read map /home/amr/amr_map.pgm: 1799 X 1590 map @ 0.05 m/cell
+[INFO] [1745818925.738716554] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745818925.739549192] [amcl]: Configuring
+[INFO] [1745818925.740204228] [amcl]: initTransforms
+[INFO] [1745818925.819846732] [amcl]: initPubSub
+[INFO] [1745818925.853393407] [amcl]: Subscribed to map topic.
+[INFO] [1745818925.895614081] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745818925.896628617] [map_server]: Activating
+[INFO] [1745818925.934539747] [amcl]: Received a 1799 X 1590 map @ 0.050 m/pix
+[INFO] [1745818926.539995360] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745818926.895498192] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818925.755 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745818927.204317844] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745818927.204559634] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745818927.208635202] [amcl]: Activating
+[INFO] [1745818927.208937902] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745818927.263212584] [amcl]: createLaserObject
+[INFO] [1745818927.331736027] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745818927.332036635] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745818927.332212090] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[WARN] [1745818930.472725283] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745818932.475542883] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745818934.502498516] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745818934.878369610] [amcl]: initialPoseReceived
+[WARN] [1745818934.878917767] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1745818934.878617 but the latest data is at time 1745818934.837666, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1745818934.879104516] [amcl]: Setting pose (1745818934.879100): 3.981 -3.008 -1.564
+[WARN] [1745818975.441199992] [amcl]: New subscription discovered on topic '/particle_cloud', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1745818980.268795904] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.126 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.277494528] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.294 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.282245796] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.378 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.284525473] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.462 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.285215265] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.546 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.286615992] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.630 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.287427865] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.722 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.288095848] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.799 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.292330929] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.883 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.292977380] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818977.967 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.293663265] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.050 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.294367424] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.135 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.295064011] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.225 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.303528100] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.303 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.304622459] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.387 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.305349631] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.471 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.306244428] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.555 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.311466838] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.639 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.315618995] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.892 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.317098981] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818978.987 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.320659136] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818979.067 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.322680747] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818979.144 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.323343046] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818979.235 for reason 'discarding message because the queue is full'
+[INFO] [1745818980.332027192] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745818979.312 for reason 'discarding message because the queue is full'
+[INFO] [1745819018.648757367] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745819018.649306063] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745819018.649684400] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745819018.721725771] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1745819018.722118754] [amcl]: Deactivating
+[INFO] [1745819018.722238241] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745819018.732792251] [amcl]: Cleaning up
+[INFO] [1745819018.850220164] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745819018.850410676] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1745819018.850641494] [map_server]: Deactivating
+[INFO] [1745819018.850776962] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745819018.861336107] [map_server]: Cleaning up
+[INFO] [1745819018.862784176] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745819018.862997603] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745819018.863186262] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

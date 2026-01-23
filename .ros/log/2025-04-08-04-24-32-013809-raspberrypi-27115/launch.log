@@ -1,0 +1,82 @@
+1744086272.0171618 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-08-04-24-32-013809-raspberrypi-27115
+1744086272.0177670 [INFO] [launch]: Default logging verbosity is set to INFO
+1744086272.9078302 [INFO] [robot_state_publisher-1]: process started with pid [27135]
+1744086272.9093504 [INFO] [ros2_control_node-2]: process started with pid [27137]
+1744086272.9101889 [INFO] [spawner-3]: process started with pid [27139]
+1744086272.9110734 [INFO] [spawner-4]: process started with pid [27141]
+1744086272.9117150 [INFO] [noisy_controller.py-5]: process started with pid [27143]
+1744086272.9123991 [INFO] [joy_teleop-6]: process started with pid [27146]
+1744086272.9275384 [INFO] [joy_node-7]: process started with pid [27152]
+1744086273.2014625 [ros2_control_node-2] [WARN] [1744086273.200566882] [controller_manager]: [Deprecated] Passing the robot description parameter directly to the control_manager node is deprecated. Use '~/robot_description' topic from 'robot_state_publisher' instead.
+1744086273.2071378 [ros2_control_node-2] [INFO] [1744086273.206030329] [resource_manager]: Loading hardware 'RobotSystem' 
+1744086273.2177038 [ros2_control_node-2] [INFO] [1744086273.216730965] [resource_manager]: Initialize hardware 'RobotSystem' 
+1744086273.2256615 [ros2_control_node-2] [INFO] [1744086273.224818413] [resource_manager]: Successful initialization of hardware 'RobotSystem'
+1744086273.2351160 [ros2_control_node-2] [INFO] [1744086273.233765634] [resource_manager]: 'configure' hardware 'RobotSystem' 
+1744086273.2404711 [ros2_control_node-2] [INFO] [1744086273.237447629] [resource_manager]: Successful 'configure' of hardware 'RobotSystem'
+1744086273.2416954 [ros2_control_node-2] [INFO] [1744086273.237517536] [resource_manager]: 'activate' hardware 'RobotSystem' 
+1744086273.2464461 [ros2_control_node-2] [INFO] [1744086273.237637590] [BumperbotInterface]: Starting robot hardware ...
+1744086273.2574482 [ros2_control_node-2] [INFO] [1744086273.254867055] [BumperbotInterface]: Hardware started, ready to take commands
+1744086273.2611322 [ros2_control_node-2] [INFO] [1744086273.255334348] [resource_manager]: Successful 'activate' of hardware 'RobotSystem'
+1744086273.3607152 [robot_state_publisher-1] [INFO] [1744086273.359347555] [robot_state_publisher]: got segment base_footprint
+1744086273.3741660 [robot_state_publisher-1] [INFO] [1744086273.370805796] [robot_state_publisher]: got segment base_link
+1744086273.3765574 [robot_state_publisher-1] [INFO] [1744086273.370999388] [robot_state_publisher]: got segment caster_front_link
+1744086273.3801279 [robot_state_publisher-1] [INFO] [1744086273.371050887] [robot_state_publisher]: got segment caster_rear_link
+1744086273.3852179 [robot_state_publisher-1] [INFO] [1744086273.371084406] [robot_state_publisher]: got segment imu_link
+1744086273.3877773 [robot_state_publisher-1] [INFO] [1744086273.371113331] [robot_state_publisher]: got segment wheel_left_link
+1744086273.3950939 [robot_state_publisher-1] [INFO] [1744086273.371139942] [robot_state_publisher]: got segment wheel_right_link
+1744086273.5076363 [ros2_control_node-2] [INFO] [1744086273.506850706] [controller_manager]: update rate is 100 Hz
+1744086273.5088587 [ros2_control_node-2] [INFO] [1744086273.506998890] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+1744086273.5320659 [ros2_control_node-2] [WARN] [1744086273.531332735] [controller_manager]: No real-time kernel detected on this system. See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+1744086273.9836650 [joy_node-7] [INFO] [1744086273.982908077] [joystick]: Opened joystick: Xbox 360 Controller.  deadzone: 0.500000
+1744086275.5292912 [noisy_controller.py-5] Traceback (most recent call last):
+1744086275.5318010 [noisy_controller.py-5]   File "/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py", line 12, in <module>
+1744086275.5350604 [noisy_controller.py-5]     from tf_transformations import quaternion_from_euler
+1744086275.5379763 [noisy_controller.py-5] ModuleNotFoundError: No module named 'tf_transformations'
+1744086275.6254168 [ros2_control_node-2] [INFO] [1744086275.624340367] [controller_manager]: Loading controller 'joint_state_broadcaster'
+1744086275.6262989 [ros2_control_node-2] [ERROR] [1744086275.624586273] [controller_manager]: Loader for controller 'joint_state_broadcaster' (type 'joint_state_broadcaster/JointStateBroadcaster') not found.
+1744086275.6280026 [ros2_control_node-2] [INFO] [1744086275.624631902] [controller_manager]: Available classes:
+1744086275.6287212 [ros2_control_node-2] [INFO] [1744086275.624671069] [controller_manager]:   controller_manager/test_controller
+1744086275.6294377 [ros2_control_node-2] [INFO] [1744086275.624700328] [controller_manager]:   controller_manager/test_controller_failed_init
+1744086275.6300755 [ros2_control_node-2] [INFO] [1744086275.624728513] [controller_manager]:   controller_manager/test_controller_with_interfaces
+1744086275.6316469 [ros2_control_node-2] [INFO] [1744086275.624757013] [controller_manager]:   controller_manager/test_chainable_controller
+1744086275.6578329 [ros2_control_node-2] [INFO] [1744086275.656836839] [controller_manager]: Loading controller 'bumperbot_controller'
+1744086275.6586592 [ros2_control_node-2] [ERROR] [1744086275.657047041] [controller_manager]: Loader for controller 'bumperbot_controller' (type 'diff_drive_controller/DiffDriveController') not found.
+1744086275.6606443 [ros2_control_node-2] [INFO] [1744086275.657096060] [controller_manager]: Available classes:
+1744086275.6620343 [ros2_control_node-2] [INFO] [1744086275.657136744] [controller_manager]:   controller_manager/test_controller
+1744086275.6630938 [ros2_control_node-2] [INFO] [1744086275.657169763] [controller_manager]:   controller_manager/test_controller_failed_init
+1744086275.6641450 [ros2_control_node-2] [INFO] [1744086275.657237448] [controller_manager]:   controller_manager/test_controller_with_interfaces
+1744086275.6650956 [ros2_control_node-2] [INFO] [1744086275.657279188] [controller_manager]:   controller_manager/test_chainable_controller
+1744086275.7936556 [ERROR] [noisy_controller.py-5]: process has died [pid 27143, exit code 1, cmd '/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py --ros-args --params-file /tmp/launch_params_k4kyxhzo'].
+1744086275.7966907 [spawner-3] [FATAL] [1744086275.793496760] [spawner_joint_state_broadcaster]: [91mFailed loading controller [1mjoint_state_broadcaster[0m
+1744086275.8242085 [spawner-4] [FATAL] [1744086275.823337025] [spawner_bumperbot_controller]: [91mFailed loading controller [1mbumperbot_controller[0m
+1744086276.2429218 [ERROR] [spawner-3]: process has died [pid 27139, exit code 1, cmd '/opt/ros/humble/lib/controller_manager/spawner joint_state_broadcaster --controller-manager /controller_manager --ros-args'].
+1744086276.2960026 [ERROR] [spawner-4]: process has died [pid 27141, exit code 1, cmd '/opt/ros/humble/lib/controller_manager/spawner bumperbot_controller --controller-manager /controller_manager --ros-args'].
+1744086353.7015390 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1744086353.7210343 [joy_node-7] [INFO] [1744086353.700539096] [rclcpp]: signal_handler(signum=2)
+1744086353.7230749 [robot_state_publisher-1] [INFO] [1744086353.700562874] [rclcpp]: signal_handler(signum=2)
+1744086353.7253401 [ros2_control_node-2] [INFO] [1744086353.701185544] [rclcpp]: signal_handler(signum=2)
+1744086353.7261071 [ros2_control_node-2] [INFO] [1744086353.701632732] [controller_manager]: Shutdown request received....
+1744086353.7268190 [ros2_control_node-2] [INFO] [1744086353.702535181] [controller_manager]: Shutting down all controllers in the controller manager.
+1744086353.7274659 [ros2_control_node-2] [INFO] [1744086353.702813756] [resource_manager]: 'deactivate' hardware 'RobotSystem' 
+1744086353.7281146 [ros2_control_node-2] [INFO] [1744086353.702926016] [BumperbotInterface]: Stopping robot hardware ...
+1744086353.7287612 [ros2_control_node-2] [INFO] [1744086353.713153253] [BumperbotInterface]: Hardware stopped
+1744086353.7294216 [ros2_control_node-2] [INFO] [1744086353.713509310] [resource_manager]: Successful 'deactivate' of hardware 'RobotSystem'
+1744086353.7300439 [ros2_control_node-2] [INFO] [1744086353.713697348] [resource_manager]: 'shutdown' hardware 'RobotSystem' 
+1744086353.7307625 [ros2_control_node-2] [INFO] [1744086353.713745885] [resource_manager]: Successful 'shutdown' of hardware 'RobotSystem'
+1744086353.7313726 [ros2_control_node-2] [INFO] [1744086353.713807756] [controller_manager]: Shutting down the controller manager.
+1744086353.8773694 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 27135]
+1744086353.9046230 [INFO] [ros2_control_node-2]: process has finished cleanly [pid 27137]
+1744086353.9181082 [joy_teleop-6] Traceback (most recent call last):
+1744086353.9188442 [joy_teleop-6]   File "/opt/ros/humble/lib/joy_teleop/joy_teleop", line 33, in <module>
+1744086353.9210353 [joy_teleop-6]     sys.exit(load_entry_point('joy-teleop==1.6.0', 'console_scripts', 'joy_teleop')())
+1744086353.9224634 [joy_teleop-6]   File "/opt/ros/humble/lib/python3.10/site-packages/joy_teleop/joy_teleop.py", line 442, in main
+1744086353.9239018 [joy_teleop-6]     rclpy.shutdown()
+1744086353.9251027 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+1744086353.9263887 [joy_teleop-6]     _shutdown(context=context)
+1744086353.9277902 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+1744086353.9288795 [joy_teleop-6]     return context.shutdown()
+1744086353.9304490 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+1744086353.9316392 [joy_teleop-6]     self.__context.shutdown()
+1744086353.9327807 [joy_teleop-6] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+1744086353.9362979 [INFO] [joy_node-7]: process has finished cleanly [pid 27152]
+1744086354.2300854 [ERROR] [joy_teleop-6]: process has died [pid 27146, exit code 1, cmd '/opt/ros/humble/lib/joy_teleop/joy_teleop --ros-args --params-file /home/amr/kkr/install/bumperbot_controller/share/bumperbot_controller/config/joy_teleop.yaml'].

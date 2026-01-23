@@ -1,0 +1,101 @@
+[INFO] [1746115343.517170527] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1746115343.635838927] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1746115343.639530172] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1746115343.642014877] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746115343.642217467] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746115344.376430910] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115344.377134270] [map_server]: Creating
+[INFO] [1746115344.394226233] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1746115344.488110002] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746115344.488349757] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746115345.584633521] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115345.709696110] [controller_server]: Creating controller server
+[INFO] [1746115346.043931990] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115346.052881030] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1746115346.070265656] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1746115346.093657955] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746115346.093913544] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746115346.420406238] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115346.434996421] [amcl]: Creating
+[INFO] [1746115346.482674304] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1746115346.503848950] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746115346.504067577] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746115346.881961619] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115346.916992995] [smoother_server]: Creating smoother server
+[INFO] [1746115346.941763720] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1746115346.965311462] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746115346.965584329] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746115347.214287878] [lifecycle_manager_localization]: Creating
+[INFO] [1746115347.279144334] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1746115347.286215272] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746115347.286462009] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746115347.287792657] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746115347.468088856] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746115347.472836918] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1746115347.477681924] [map_server]: Configuring
+[INFO] [1746115347.478235565] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1746115347.480218611] [map_io]: resolution: 0.05
+[INFO] [1746115347.480428108] [map_io]: origin[0]: -5.72
+[INFO] [1746115347.480508144] [map_io]: origin[1]: -8.08
+[INFO] [1746115347.480575180] [map_io]: origin[2]: 0
+[INFO] [1746115347.480642457] [map_io]: free_thresh: 0.25
+[INFO] [1746115347.480709011] [map_io]: occupied_thresh: 0.65
+[INFO] [1746115347.480788047] [map_io]: mode: trinary
+[INFO] [1746115347.480859546] [map_io]: negate: 0
+[INFO] [1746115347.482532134] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1746115347.715341426] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115347.783362522] [planner_server]: Creating
+[INFO] [1746115348.034218449] [map_io]: Read map /home/amr/amr_map.pgm: 775 X 349 map @ 0.05 m/cell
+[INFO] [1746115348.176789976] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1746115348.177970682] [amcl]: Configuring
+[INFO] [1746115348.178646487] [amcl]: initTransforms
+[INFO] [1746115348.244657223] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115348.274210658] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1746115348.418181944] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1746115348.453926829] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746115348.460073353] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746115348.570603276] [amcl]: initPubSub
+[INFO] [1746115348.760361046] [amcl]: Subscribed to map topic.
+[INFO] [1746115348.872041879] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1746115348.878146830] [map_server]: Activating
+[INFO] [1746115348.886751912] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1746115348.888904623] [amcl]: Received a 775 X 349 map @ 0.050 m/pix
+[INFO] [1746115349.150196884] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746115349.184906117] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1746115349.185135003] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1746115349.186195895] [amcl]: Activating
+[INFO] [1746115349.186450262] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1746115349.218992377] [amcl]: createLaserObject
+[INFO] [1746115349.308503727] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1746115349.339641566] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746115349.339913765] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746115349.346436988] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1746115349.374217800] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746115349.374360965] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746115349.949693078] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on ex

@@ -1,0 +1,561 @@
+[INFO] [1746117955.047217612] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1746117956.863085029] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1746117956.867713673] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1746117956.871952564] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746117956.872158997] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746117961.139980594] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746117961.148593378] [map_server]: Creating
+[INFO] [1746117961.196279384] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1746117961.347959499] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746117961.348233304] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746117963.241096982] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746117963.739609806] [controller_server]: Creating controller server
+[INFO] [1746117965.230764179] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746117965.284096844] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1746117965.676145260] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1746117965.732782397] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746117965.733049812] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746117966.644167388] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746117966.650836850] [amcl]: Creating
+[INFO] [1746117967.441543322] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1746117967.778230040] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746117967.778485974] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746117975.637301455] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746117975.735866123] [smoother_server]: Creating smoother server
+[INFO] [1746117975.770322671] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1746117975.795764821] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746117975.796036847] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746117976.449708154] [lifecycle_manager_localization]: Creating
+[INFO] [1746117976.881372621] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1746117976.890673454] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746117976.921445668] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746117976.929335052] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746117978.284828919] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746117978.285365083] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1746117978.297856269] [map_server]: Configuring
+[INFO] [1746117978.300360602] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1746117978.304940664] [map_io]: resolution: 0.05
+[INFO] [1746117978.305228191] [map_io]: origin[0]: -5.72
+[INFO] [1746117978.305314213] [map_io]: origin[1]: -8.08
+[INFO] [1746117978.305432198] [map_io]: origin[2]: 0
+[INFO] [1746117978.305519015] [map_io]: free_thresh: 0.25
+[INFO] [1746117978.305662149] [map_io]: occupied_thresh: 0.65
+[INFO] [1746117978.306119588] [map_io]: mode: trinary
+[INFO] [1746117978.306612492] [map_io]: negate: 0
+[INFO] [1746117978.310145467] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1746117979.417993899] [map_io]: Read map /home/amr/amr_map.pgm: 775 X 349 map @ 0.05 m/cell
+[INFO] [1746117980.486423939] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746117980.652081042] [planner_server]: Creating
+[INFO] [1746117980.871070777] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1746117981.092027954] [amcl]: Configuring
+[INFO] [1746117981.092678399] [amcl]: initTransforms
+[INFO] [1746117983.609266838] [amcl]: initPubSub
+[INFO] [1746117984.284242931] [amcl]: Subscribed to map topic.
+[INFO] [1746117985.391838253] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1746117985.395931928] [map_server]: Activating
+[INFO] [1746117985.447158334] [amcl]: Received a 775 X 349 map @ 0.050 m/pix
+[INFO] [1746117985.595621974] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1746117986.726628724] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117983.951 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117986.751654121] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117984.032 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117987.243904904] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117984.436 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117987.489764807] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746117987.510936461] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1746117987.727859280] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1746117987.728139807] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1746117987.729611998] [amcl]: Activating
+[INFO] [1746117987.729886673] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1746117987.924331300] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117984.685 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117988.353522264] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117985.710 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117988.544134898] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117985.947 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117988.632224662] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1746117988.632511967] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746117988.632655323] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746117988.711863200] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117986.193 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117988.916835603] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117986.526 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117989.474655790] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117987.110 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117989.950491537] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117987.276 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117990.474726141] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117987.610 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117990.563799924] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117987.693 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117990.715947624] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1746117990.851645163] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117987.860 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117990.880519443] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746117990.881864575] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746117991.179721741] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117988.443 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117991.535099655] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117988.526 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117991.714418982] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117988.860 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117991.875114235] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117989.110 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117993.011752485] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117989.860 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117993.018775057] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117989.943 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117993.019912535] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117990.030 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117993.484864389] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117990.451 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117994.315664245] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117990.945 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117994.653359456] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117991.050 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117994.827639939] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117991.443 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117995.719710701] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117991.993 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117995.724598841] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117992.001 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117995.939929248] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117992.640 for reason 'discarding message because the queue is full'
+[INFO] [1746117995.947745268] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117993.158 for reason 'discarding message because the queue is full'
+[INFO] [1746117995.948550773] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117993.356 for reason 'discarding message because the queue is full'
+[INFO] [1746117995.949098566] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117993.358 for reason 'discarding message because the queue is full'
+[INFO] [1746117996.177849421] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117993.559 for reason 'discarding message because the queue is full'
+[INFO] [1746117996.621386207] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117993.610 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.913993273] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117994.687 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.925003921] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.027 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.925564103] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.111 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.928785899] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.361 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.941000285] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.437 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.949889447] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.528 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.950715267] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.611 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117996.951014312] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.696 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117997.178656140] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.777 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117998.834913355] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117995.854 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117998.835510483] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.194 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117999.324120923] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.278 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746117999.824161602] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.361 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118000.596119040] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.444 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118001.038185415] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.528 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118001.079960188] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.649 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118001.090132680] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.760 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118001.090682806] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.865 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118001.105880310] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117996.868 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118001.710059410] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117997.654 for reason 'discarding message because the queue is full'
+[INFO] [1746118001.722340535] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117997.820 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118001.756657653] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117998.437 for reason 'discarding message because the queue is full'
+[INFO] [1746118001.842667974] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117998.796 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.039439275] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117998.861 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.078930871] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117999.444 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.204350483] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746117999.944 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.261861865] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.027 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.498989277] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.103 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.503903434] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.195 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.710921996] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.278 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.744850917] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.354 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.757500644] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.436 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118002.966955442] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.611 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118003.148947215] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.693 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118003.696949568] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.779 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118004.016527860] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.879 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118004.023348107] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118000.956 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118004.051391247] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118001.032 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118004.052070599] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118001.110 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118004.057873817] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118001.198 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118004.493945437] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118001.444 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118004.693571286] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118001.519 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118005.599616405] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118002.574 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118006.018956454] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118002.776 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118006.020219008] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118002.860 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118006.291547171] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118002.942 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118006.564665292] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118003.028 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118007.059804915] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118003.621 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118007.292629672] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118003.801 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118007.428046619] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118004.525 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118007.517434039] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118004.691 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118007.781753509] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118004.949 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118008.442388199] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118005.858 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118008.604058720] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118005.941 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118008.775858430] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118006.108 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118009.061113890] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118006.268 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118009.070104214] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118006.358 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118009.308919684] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118006.443 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118009.746297672] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118006.859 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118010.125040283] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118007.291 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118010.238545134] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118007.352 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118010.431300776] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118007.561 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118010.522358134] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118007.736 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118010.522845407] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118007.997 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118011.076893174] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118008.905 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118011.080459680] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118009.166 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118011.080872025] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118009.185 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118011.331318955] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118009.358 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118011.586056522] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118009.531 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118013.217663937] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118010.276 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118013.426587712] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118010.436 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118014.168405530] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118014.456060198] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118011.275 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118014.488495034] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118011.525 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118014.662808789] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118011.692 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118014.974544453] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118011.776 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118015.943407182] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118012.524 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118015.971530380] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118013.278 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118016.277815933] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118013.360 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118016.818402120] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118013.943 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118017.392456016] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118014.449 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118017.574854387] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118014.766 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118018.616060885] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118015.599 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118019.432421741] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118016.273 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118019.845726557] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118016.690 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118020.332157527] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118017.023 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118020.726666864] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118017.282 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118021.103931856] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118017.772 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118021.507941483] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118018.108 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118021.905961095] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118018.439 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118022.364197632] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118018.523 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118023.430602648] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118018.765 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118025.227344643] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118020.521 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118025.343369332] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118020.854 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118026.451623636] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118022.354 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118026.531187194] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118022.431 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118026.664474320] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118023.271 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118026.807556617] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118023.355 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118027.036813794] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118023.521 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118027.089651558] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118023.604 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118027.189953869] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118023.938 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118027.396574004] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118024.097 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118027.479706893] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118024.197 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118028.079343531] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118024.931 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118029.789708648] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118026.182 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118029.803697335] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118026.272 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118030.325836827] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118026.938 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118030.534584575] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118027.014 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118030.556204223] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118027.097 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118030.939951564] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118027.431 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118031.450880684] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1746118031.477104379] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746118031.477338477] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746118031.821907851] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118028.271 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118032.262616294] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118028.597 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118032.699042929] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118028.764 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118033.753746854] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118029.271 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118033.990839351] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118029.347 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118034.048825731] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118029.514 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118034.056078477] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118029.597 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118034.647590683] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118034.648024380] [bt_navigator]: Creating
+[INFO] [1746118034.693903884] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118029.848 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118035.843193545] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118031.264 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118037.618267690] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118033.704 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118038.938312580] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118036.180 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118039.561237756] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118036.606 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118039.714881017] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118036.683 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118040.108252721] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118037.514 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118040.300356530] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118037.604 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118042.619165012] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118038.680 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118043.329288632] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118039.014 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118044.363288057] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118039.604 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118044.724477531] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118040.680 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118045.698816045] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118041.681 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118046.235772932] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118042.271 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118046.488904242] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118042.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118047.106727866] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118043.183 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118047.152992903] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118043.264 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118049.942062392] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118045.026 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118050.007156255] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118045.180 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118050.469864580] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118045.431 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118050.818622192] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118046.013 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118051.172087285] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118046.346 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118051.175602560] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118046.429 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118052.033377052] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118046.763 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118052.393181924] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118047.262 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118053.356567508] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118048.855 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118053.767204978] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1746118053.774369511] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746118053.774621295] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746118054.576327247] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118050.265 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118055.156861786] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118051.222 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118055.818919648] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118051.448 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118056.564209112] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118052.427 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118058.475095467] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118053.685 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118059.283731796] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118054.343 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118059.851762540] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118054.769 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118059.909068192] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118059.929221787] [waypoint_follower]: Creating
+[INFO] [1746118060.362710618] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118055.013 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118061.183932642] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118055.759 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118061.290286543] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118055.926 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118061.298958869] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118056.562 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118062.340792079] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118058.776 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118062.435761358] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118059.426 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118063.280816416] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118060.094 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118063.375047672] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118060.176 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118063.896048408] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118060.512 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118065.009136879] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118061.092 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118065.207858105] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118061.176 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118065.873645739] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118061.676 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118065.892119860] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118061.759 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118066.378288385] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118063.259 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118066.636156739] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118063.676 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118070.072126579] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118065.079 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118070.074999094] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118065.252 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118071.937971417] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118066.261 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118072.609579985] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118067.427 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118073.200285799] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118068.011 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118073.959697507] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118069.094 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118074.336257083] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118069.178 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118074.465779692] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118069.275 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118074.882674794] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118069.348 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118075.891123966] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118071.595 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118076.018835246] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118071.762 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118076.711986816] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118072.512 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118077.070459948] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118072.678 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118077.076350978] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118072.777 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118077.759132393] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118073.762 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118077.863150610] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118073.932 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118078.243870045] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118074.429 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118078.388760568] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118074.512 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118078.737655345] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118074.678 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118079.530098821] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118075.013 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118079.970091755] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118075.261 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118081.843320723] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118076.351 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118082.757281583] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118076.678 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118083.293472661] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118077.178 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118084.828190989] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118078.844 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118084.874355006] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118080.101 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118084.877393522] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118080.344 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118084.974201827] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118080.938 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118085.672471307] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118081.094 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118085.728737985] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118081.264 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118085.729428297] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118081.348 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.137698539] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118082.168 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.139523785] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118082.364 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.280529854] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118082.367 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.624362904] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118082.684 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.628165901] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118083.098 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.656879501] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118083.775 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.771846866] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118083.857 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118087.857609730] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118083.950 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118088.069946469] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118084.011 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118088.396869736] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118084.094 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118088.621423791] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118084.177 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118088.637979049] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118084.261 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118088.668213072] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118084.345 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118088.682728042] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118084.594 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118089.077289574] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118084.855 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118089.078992558] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118085.001 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118089.683826635] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118085.370 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118090.312844299] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.095 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118090.531770181] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.261 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118091.052608804] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.428 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118091.202116708] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.596 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118091.205460248] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.678 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118091.427681548] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.765 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118091.447035739] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.852 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118091.447792720] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118086.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118091.590315480] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118087.376 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118092.332638992] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118087.434 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118092.641253415] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118087.538 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118092.805413726] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118087.621 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118093.287363640] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118087.678 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118093.928299931] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118088.012 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118094.760555318] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118088.428 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118094.812094750] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118088.594 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118095.092286203] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118089.011 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118096.275102874] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118089.928 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118096.301268773] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118090.011 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118096.354372939] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118090.094 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118096.443595400] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118090.179 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118096.466791841] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118090.348 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118096.518868761] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118090.594 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118096.573078805] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118091.588 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118097.050407602] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118092.511 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118097.398168586] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118092.845 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118097.457985886] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118093.595 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118097.570146554] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118094.012 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118097.742934891] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118094.428 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118098.286292557] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118095.261 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118098.742899333] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118095.344 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118099.034947448] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118095.429 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118099.463622211] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118095.511 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118099.491838097] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118095.594 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118099.903806274] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118095.678 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118100.188371418] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118096.178 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118101.119699971] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118096.762 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118101.572049360] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118096.936 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118103.789665483] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118098.261 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118103.797413566] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118098.359 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118103.950671595] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118098.426 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118104.409285486] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118098.926 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118104.527536604] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118099.176 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118105.800708834] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118102.174 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118106.108375845] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118102.507 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118106.996557895] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118103.590 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118107.718664912] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118103.757 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118108.807817098] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118104.422 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118108.963763037] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118104.755 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118109.690471255] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118105.588 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118111.181796245] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118105.922 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118111.267288333] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118106.254 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118113.207887012] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118108.417 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118113.208614768] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118108.508 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118114.334233558] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118109.582 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118114.754320702] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118110.081 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118114.768130526] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118110.247 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118116.346734029] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118111.828 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118116.678203181] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118112.244 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118116.926059788] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118112.493 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118117.972037758] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118113.159 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118118.198091809] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118113.325 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118118.500166413] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118113.658 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118118.780233980] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118113.824 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118120.743717116] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118116.409 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118120.873486819] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118116.990 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118121.364215977] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118117.332 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118122.264231421] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118117.837 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118124.492394771] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118120.815 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118125.039298159] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118121.564 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118125.460032484] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118121.896 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118125.921499762] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118122.479 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118126.669571548] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118123.485 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118128.007614085] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118124.061 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118128.469802980] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118124.393 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118128.699590001] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118124.644 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118130.090433295] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118125.559 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118130.229164368] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1746118130.238906224] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118127.140 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118130.243622547] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746118130.243867571] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746118130.343680573] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118128.972 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118130.471782456] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118129.056 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118130.551983151] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118129.139 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118130.918299991] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118129.305 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.145330240] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118129.639 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.215405492] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118129.972 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.245357223] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.055 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.257855508] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.145 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.343107343] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.221 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.393333802] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.305 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.476306218] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.388 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.598580805] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.471 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118131.843767325] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.555 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118132.602561946] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118133.140832438] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.637 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118134.127845814] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.721 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118134.685805420] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118130.812 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118135.833309465] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118131.895 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118135.919228817] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118132.061 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118136.258182297] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118132.804 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118136.307786194] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118133.052 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118136.993170859] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118134.219 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118137.072092426] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118134.302 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118138.965351726] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746118138.965640658] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746118139.241318930] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118136.051 for reason 'discarding message because the queue is full'
+[INFO] [1746118139.307698246] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118137.135 for reason 'discarding message because the queue is full'
+[INFO] [1746118139.427099171] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118137.467 for reason 'discarding message because the queue is full'
+[INFO] [1746118139.503706608] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118138.383 for reason 'discarding message because the queue is full'
+[INFO] [1746118139.682622687] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118138.640 for reason 'discarding message because the queue is full'
+[INFO] [1746118139.944543466] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118138.716 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118139.950056155] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118138.799 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.080064910] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118138.883 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.104272082] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118138.977 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.151767352] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118139.050 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.254378921] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118139.133 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.323722796] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118139.216 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.427996807] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118139.299 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.504620926] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118139.382 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118140.694548485] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118139.466 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118141.297045630] [lifecycle_manager_navigation]: Creating
+[INFO] [1746118142.320593743] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746118142.735071066] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118139.549 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118143.879929239] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118140.881 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118144.944847995] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118141.131 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118146.081436861] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746118146.089645105] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1746118146.115966203] [controller_server]: Configuring controller interface
+[INFO] [1746118146.162381567] [controller_server]: getting goal checker plugins..
+[INFO] [1746118146.209233903] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1746118146.241658368] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118141.716 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118146.251129600] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118141.965 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118146.347057447] [local_costmap.local_costmap]: Configuring
+[INFO] [1746118146.758655079] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118142.547 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118147.323418334] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1746118147.386619282] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1746118147.582481125] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118142.797 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118147.754397142] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118142.964 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118148.422190838] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1746118148.427296424] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1746118148.728342879] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746118149.281925152] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118144.130 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118149.957006510] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1746118150.010599070] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1746118150.039197136] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1746118150.089851282] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1746118150.146410011] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1746118150.198227015] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118144.296 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118150.762696231] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118145.130 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118150.931182284] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1746118150.989681776] [controller_server]: Critic plugin initialized
+[INFO] [1746118150.992961046] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1746118151.006952869] [controller_server]: Critic plugin initialized
+[INFO] [1746118151.010095878] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1746118151.015570915] [controller_server]: Critic plugin initialized
+[INFO] [1746118151.018907150] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1746118151.033212941] [controller_server]: Critic plugin initialized
+[INFO] [1746118151.036214947] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1746118151.052588429] [controller_server]: Critic plugin initialized
+[INFO] [1746118151.055729382] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1746118151.063037494] [controller_server]: Critic plugin initialized
+[INFO] [1746118151.066415155] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1746118151.073359112] [controller_server]: Critic plugin initialized
+[INFO] [1746118151.073619932] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1746118151.741353283] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1746118151.743976818] [smoother_server]: Configuring smoother server
+[INFO] [1746118151.928122090] [amcl]: initialPoseReceived
+[INFO] [1746118151.928766214] [amcl]: Setting pose (1746118151.928760): 0.003 -0.020 0.062
+[INFO] [1746118152.659819771] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118145.970 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118153.231692948] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118146.380 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118153.673994849] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1746118153.793930894] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1746118154.344376271] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1746118154.348055809] [planner_server]: Configuring
+[INFO] [1746118154.348828473] [global_costmap.global_costmap]: Configuring
+[INFO] [1746118155.237202024] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118146.796 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118155.784521989] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1746118156.242917777] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1746118156.370980006] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1746118156.371258771] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1746118156.406194383] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1746118156.733062861] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1746118156.733331440] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1746118157.001856353] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746118158.660233995] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1746118158.660569372] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1746118158.697153125] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1746118158.932835206] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1746118159.489271296] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1746118159.491112852] [behavior_server]: Configuring
+[INFO] [1746118160.105506632] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118151.546 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118160.723851671] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118152.568 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118161.904568259] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1746118162.058269654] [behavior_server]: Configuring spin
+[INFO] [1746118163.249547672] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118154.396 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118163.494875726] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118154.709 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118163.923333193] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118155.458 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118164.126421347] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1746118164.375324610] [behavior_server]: Configuring backup
+[INFO] [1746118164.643977689] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118156.042 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118164.671113930] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118156.388 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118165.370260074] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118157.378 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118165.921470631] [amcl]: Message Filte

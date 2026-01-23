@@ -1,0 +1,55 @@
+1743487147.2961912 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-01-05-59-07-292937-raspberrypi-1366
+1743487147.2967405 [INFO] [launch]: Default logging verbosity is set to INFO
+1743487147.6967888 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1743487147.7043571 [INFO] [pub-2]: process started with pid [1368]
+1743487147.7057776 [INFO] [ydlidar_ros2_driver_node-3]: process started with pid [1370]
+1743487147.7136989 [INFO] [static_transform_publisher-4]: process started with pid [1372]
+1743487147.7152028 [INFO] [joint_state_publisher-5]: process started with pid [1374]
+1743487147.7166142 [INFO] [amr_camera_node-6]: process started with pid [1376]
+1743487147.7764204 [static_transform_publisher-4] [WARN] [1743487147.694728668] []: Old-style arguments are deprecated; see --help for new-style arguments
+1743487147.8749783 [static_transform_publisher-4] [INFO] [1743487147.874031580] [lidar_transform_publisher]: Spinning until stopped - publishing transform
+1743487147.8759844 [static_transform_publisher-4] translation: ('0.160000', '0.000000', '0.050000')
+1743487147.8767970 [static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+1743487147.8777826 [static_transform_publisher-4] from 'base_footprint' to 'lidar_link'
+1743487149.5163550 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743487149.5186708 [static_transform_publisher-4] [INFO] [1743487149.515670400] [rclcpp]: signal_handler(signum=2)
+1743487149.5246830 [joint_state_publisher-5] Traceback (most recent call last):
+1743487149.5271213 [joint_state_publisher-5]   File "/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher", line 33, in <module>
+1743487149.5346425 [joint_state_publisher-5]     sys.exit(load_entry_point('joint-state-publisher==2.4.0', 'console_scripts', 'joint_state_publisher')())
+1743487149.5357130 [joint_state_publisher-5]   File "/opt/ros/humble/lib/python3.10/site-packages/joint_state_publisher/joint_state_publisher.py", line 463, in main
+1743487149.5367053 [joint_state_publisher-5]     jsp = JointStatePublisher(parsed_args.description_file)
+1743487149.5376546 [joint_state_publisher-5]   File "/opt/ros/humble/lib/python3.10/site-packages/joint_state_publisher/joint_state_publisher.py", line 308, in __init__
+1743487149.5387347 [joint_state_publisher-5]     self.get_logger().info('Waiting for robot_description to be published on the robot_description topic...')
+1743487149.5396104 [joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/impl/rcutils_logger.py", line 329, in info
+1743487149.5407939 [joint_state_publisher-5]     return self.log(message, LoggingSeverity.INFO, **kwargs)
+1743487149.5423954 [joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/impl/rcutils_logger.py", line 287, in log
+1743487149.5592806 [joint_state_publisher-5]     caller_id = CallerId()
+1743487149.5603068 [joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/impl/rcutils_logger.py", line 59, in __new__
+1743487149.5625401 [joint_state_publisher-5]     frame = _find_caller(inspect.currentframe())
+1743487149.5636373 [joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/impl/rcutils_logger.py", line 47, in _find_caller
+1743487149.5678108 [joint_state_publisher-5]     file_path = os.path.realpath(inspect.getframeinfo(frame).filename)
+1743487149.5704618 [joint_state_publisher-5]   File "/usr/lib/python3.10/inspect.py", line 1624, in getframeinfo
+1743487149.5772653 [joint_state_publisher-5]     lines, lnum = findsource(frame)
+1743487149.5781391 [joint_state_publisher-5]   File "/usr/lib/python3.10/inspect.py", line 952, in findsource
+1743487149.5806229 [joint_state_publisher-5]     module = getmodule(object, file)
+1743487149.5814800 [joint_state_publisher-5]   File "/usr/lib/python3.10/inspect.py", line 878, in getmodule
+1743487149.5821068 [joint_state_publisher-5]     os.path.realpath(f)] = module.__name__
+1743487149.5829890 [joint_state_publisher-5]   File "/usr/lib/python3.10/posixpath.py", line 396, in realpath
+1743487149.5854340 [joint_state_publisher-5]     path, ok = _joinrealpath(filename[:0], filename, strict, {})
+1743487149.5861022 [joint_state_publisher-5]   File "/usr/lib/python3.10/posixpath.py", line 431, in _joinrealpath
+1743487149.5898213 [joint_state_publisher-5]     st = os.lstat(newpath)
+1743487149.5980306 [joint_state_publisher-5] KeyboardInterrupt
+1743487149.7548904 [INFO] [static_transform_publisher-4]: process has finished cleanly [pid 1372]
+1743487149.8159695 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743487149.8287888 [ERROR] [joint_state_publisher-5]: process has died [pid 1374, exit code -2, cmd '/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher --params-file /tmp/launch_params_n9ymq80o'].
+1743487149.8297627 [ERROR] [pub-2]: process has died [pid 1368, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/pub --ros-args -r __node:=arduino_robot_controller --params-file /tmp/launch_params_42xg_1mh'].
+1743487149.9870238 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743487150.1247585 [INFO] [ydlidar_ros2_driver_node-3]: process has finished cleanly [pid 1370]
+1743487152.7486928 [ERROR] [amr_camera_node-6]: process[amr_camera_node-6] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1743487152.7514091 [INFO] [amr_camera_node-6]: sending signal 'SIGTERM' to process[amr_camera_node-6]
+1743487153.3111351 [ERROR] [amr_camera_node-6]: process has died [pid 1376, exit code 1, cmd '/home/amr/amr_ws/install/amr_camera/lib/amr_camera/amr_camera_node --ros-args'].
+1743487163.2457242 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743487163.3996506 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743487163.5561430 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743487163.6988609 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743487163.8244696 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...

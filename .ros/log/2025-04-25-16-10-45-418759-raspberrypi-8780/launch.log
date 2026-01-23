@@ -1,0 +1,20 @@
+1745577645.4222889 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-25-16-10-45-418759-raspberrypi-8780
+1745577645.4230895 [INFO] [launch]: Default logging verbosity is set to INFO
+1745577653.4492028 [INFO] [component_container_isolated-1]: process started with pid [8817]
+1745577655.6552768 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1745577655.9291763 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1745577656.8358109 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1745577657.2528915 [ERROR] [launch_ros.actions.load_composable_nodes]: Failed to load node 'amcl' of type 'nav2_amcl::AmclNode' in container '/nav2_container': Component constructor threw an exception: parameter 'initial_pose.x' has invalid type: Wrong parameter type, parameter {initial_pose.x} is of type {double}, setting it to {integer} is not allowed.
+1745577657.6070623 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1745577657.8933129 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
+1745577658.2419348 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1745577658.5460467 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1745577658.8194702 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1745577659.0822194 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1745577659.3450143 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+1745577757.0589321 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1745577762.5498407 [ERROR] [component_container_isolated-1]: process[component_container_isolated-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745577762.5516984 [INFO] [component_container_isolated-1]: sending signal 'SIGTERM' to process[component_container_isolated-1]
+1745577767.5506151 [ERROR] [component_container_isolated-1]: process[component_container_isolated-1] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1745577767.5529163 [INFO] [component_container_isolated-1]: sending signal 'SIGKILL' to process[component_container_isolated-1]
+1745577767.5750811 [ERROR] [component_container_isolated-1]: process has died [pid 8817, exit code -9, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_yha1gup3 --params-file /tmp/launch_params_g7k6rqjt -r /tf:=tf -r /tf_static:=tf_static'].

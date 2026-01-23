@@ -1,0 +1,54 @@
+1745595308.0930893 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-25-21-05-08-085537-raspberrypi-1792
+1745595308.0942948 [INFO] [launch]: Default logging verbosity is set to INFO
+1745595309.1361444 [INFO] [robot_state_publisher-1]: process started with pid [1806]
+1745595309.1452310 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [1808]
+1745595309.1489823 [INFO] [joint_state_publisher-3]: process started with pid [1810]
+1745595309.1599560 [INFO] [diff-4]: process started with pid [1812]
+1745595309.1642978 [INFO] [imucontrol-5]: process started with pid [1814]
+1745595313.7696137 [joint_state_publisher-3] [INFO] [1745595313.767945647] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1745595314.4997563 [diff-4] [INFO] [1745595314.498280310] [diff_tf]: -I- diff_tf started
+1745595314.5949373 [diff-4] [INFO] [1745595314.593636520] [diff_tf]: Subscribed to /left_encoder_ticks and /right_encoder_ticks topics
+1745595316.5449035 [imucontrol-5] [INFO] [1745595316.543656628] [robot_controller_node]: Connected to Arduino on /dev/arduino
+1745595316.5592849 [imucontrol-5] [INFO] [1745595316.558047993] [robot_controller_node]: Robot controller node initialized
+1745595316.5685580 [imucontrol-5] [INFO] [1745595316.567357749] [robot_controller_node]: Listening for cmd_vel input on /cmd_vel
+1745595316.5868678 [imucontrol-5] [INFO] [1745595316.585688877] [robot_controller_node]: Max linear velocity: 0.5 m/s
+1745595316.6010931 [imucontrol-5] [INFO] [1745595316.599885018] [robot_controller_node]: Max angular velocity: 0.6 rad/s
+1745595316.6144693 [imucontrol-5] [INFO] [1745595316.613316223] [robot_controller_node]: Speed scale: 1.0
+1745595351.0128245 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1745595351.0768564 [diff-4] Traceback (most recent call last):
+1745595351.0782158 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1745595351.0792210 [diff-4]     sys.exit(load_entry_point('amr-bringup==0.0.0', 'console_scripts', 'diff')())
+1745595351.0801136 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/diff.py", line 179, in main
+1745595351.0810435 [diff-4]     rclpy.spin(diff_tf)
+1745595351.0819058 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1745595351.0828216 [diff-4]     executor.spin_once()
+1745595351.0844531 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1745595351.0855975 [diff-4]     self._spin_once_impl(timeout_sec)
+1745595351.0863717 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 728, in _spin_once_impl
+1745595351.0872307 [diff-4]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+1745595351.0898819 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 711, in wait_for_ready_callbacks
+1745595351.0960963 [diff-4]     return next(self._cb_iter)
+1745595351.0978370 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 608, in _wait_for_ready_callbacks
+1745595351.0997663 [diff-4]     wait_set.wait(timeout_nsec)
+1745595351.1006894 [diff-4] KeyboardInterrupt
+1745595351.1032121 [imucontrol-5] [INFO] [1745595351.042344356] [robot_controller_node]: Shutting down robot controller node
+1745595351.1043134 [imucontrol-5] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1745595351.1317558 [imucontrol-5] [INFO] [1745595351.129810972] [robot_controller_node]: Serial connection closed
+1745595351.1339843 [imucontrol-5] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1745595351.4256644 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 1806]
+1745595351.6972234 [ERROR] [diff-4]: process has died [pid 1812, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1745595351.8384705 [INFO] [joint_state_publisher-3]: process has finished cleanly [pid 1810]
+1745595351.8603244 [imucontrol-5] Traceback (most recent call last):
+1745595351.8614519 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1745595351.8655851 [imucontrol-5]     sys.exit(load_entry_point('amr-bringup==0.0.0', 'console_scripts', 'imucontrol')())
+1745595351.8682575 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 389, in main
+1745595351.8699751 [imucontrol-5]     rclpy.shutdown()
+1745595351.8716226 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+1745595351.8734806 [imucontrol-5]     _shutdown(context=context)
+1745595351.8751621 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+1745595351.8766246 [imucontrol-5]     return context.shutdown()
+1745595351.8780217 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+1745595351.8832579 [imucontrol-5]     self.__context.shutdown()
+1745595351.8849773 [imucontrol-5] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+1745595352.3396604 [ERROR] [imucontrol-5]: process has died [pid 1814, exit code 1, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].
+1745595352.3482971 [INFO] [ydlidar_ros2_driver_node-2]: process has finished cleanly [pid 1808]

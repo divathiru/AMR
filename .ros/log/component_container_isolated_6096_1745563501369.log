@@ -1,0 +1,55 @@
+[INFO] [1745563503.737930682] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745563503.853867302] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745563503.861261249] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745563504.060698086] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745563504.158124216] [controller_server]: Creating controller server
+[INFO] [1745563504.297367253] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745563504.309803419] [local_costmap.local_costmap]: Creating Costmap
+[WARN] [1745563504.447846135] [nav2_container.rclcpp]: failed to send response to /nav2_container/_container/load_node (timeout): client will not receive response, at ./src/rmw_response.cpp:154, at ./src/rcl/service.c:314
+[INFO] [1745563504.449788274] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745563504.540555883] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745563504.540791929] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745563504.540886844] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745563504.540973426] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745563504.687134990] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745563504.687537609] [map_server]: Creating
+[INFO] [1745563504.744816598] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745563504.761170704] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745563504.761409491] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745563504.971579593] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745563504.977937613] [amcl]: Creating
+[INFO] [1745563505.028719469] [amcl]: Destroying
+[ERROR] [1745563505.190019138] [nav2_container]: Component constructor threw an exception: parameter 'initial_pose.yaw' has invalid type: Wrong parameter type, parameter {initial_pose.yaw} is of type {double}, setting it to {integer} is not allowed.
+[INFO] [1745563505.209959387] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745563505.215857985] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745563505.216078977] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745563505.360668830] [lifecycle_manager_localization]: Creating
+[INFO] [1745563505.415727308] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745563507.479820838] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563509.480421899] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563511.481083881] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563513.481596912] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563515.482111173] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563517.483035416] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563519.483653881] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563521.484159993] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563522.124900079] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745563522.125480387] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745563522.152757590] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1745563522.153038634] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745563522.153141290] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745563522.153277719] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745563522.153591982] [lifecycle_manager_localization]: Waiting for service amcl/get_state...
+[INFO] [1745563522.153753946] [lifecycle_manager_localization]: Waiting for service amcl/get_state...

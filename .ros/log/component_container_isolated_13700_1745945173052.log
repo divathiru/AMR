@@ -1,0 +1,712 @@
+[INFO] [1745945173.706796356] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745945174.229243608] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745945174.229510002] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745945174.229884361] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745945174.229986641] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745945174.758129433] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945174.758475384] [map_server]: Creating
+[INFO] [1745945174.765405401] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745945174.799956005] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745945174.800196713] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745945175.018400241] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945175.125706178] [controller_server]: Creating controller server
+[INFO] [1745945175.350136623] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945175.359349480] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745945175.403642913] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745945175.420780194] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745945175.421053255] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745945175.646545794] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945175.654188307] [amcl]: Creating
+[INFO] [1745945175.778553579] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1745945175.790890567] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745945175.791168776] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745945176.000304604] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945176.041534778] [smoother_server]: Creating smoother server
+[INFO] [1745945176.057580021] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745945176.062674005] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745945176.062902731] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745945176.257027749] [lifecycle_manager_localization]: Creating
+[INFO] [1745945176.304060587] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745945176.305513558] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1745945176.317274981] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745945176.317523430] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745945176.417230654] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745945176.421773998] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745945176.425162469] [map_server]: Configuring
+[INFO] [1745945176.425660793] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1745945176.429339491] [map_io]: resolution: 0.05
+[INFO] [1745945176.430138228] [map_io]: origin[0]: -27.5
+[INFO] [1745945176.430266082] [map_io]: origin[1]: -68
+[INFO] [1745945176.430338157] [map_io]: origin[2]: 0
+[INFO] [1745945176.430408251] [map_io]: free_thresh: 0.25
+[INFO] [1745945176.431827333] [map_io]: occupied_thresh: 0.65
+[INFO] [1745945176.432791870] [map_io]: mode: trinary
+[INFO] [1745945176.432875927] [map_io]: negate: 0
+[INFO] [1745945176.486085268] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1745945176.668353806] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945176.708753873] [planner_server]: Creating
+[INFO] [1745945176.982323275] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945176.993302720] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1745945177.113083081] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1745945177.138192345] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745945177.138430756] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745945177.439430807] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945177.549380448] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1745945177.563798883] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745945177.564036758] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745945177.875366205] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945177.879009254] [bt_navigator]: Creating
+[INFO] [1745945177.910099704] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1745945177.917366654] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745945177.917606825] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745945178.196970830] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945178.204777161] [waypoint_follower]: Creating
+[INFO] [1745945178.243943429] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1745945178.251252065] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745945178.251510107] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745945178.514305305] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745945178.544122232] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745945178.544380329] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745945178.789538569] [lifecycle_manager_navigation]: Creating
+[INFO] [1745945178.839199903] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745945179.141552232] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745945179.142413304] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745945179.143673957] [controller_server]: Configuring controller interface
+[INFO] [1745945179.145936518] [controller_server]: getting goal checker plugins..
+[INFO] [1745945179.158790073] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745945179.159205359] [local_costmap.local_costmap]: Configuring
+[INFO] [1745945179.344446282] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745945179.413519647] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745945179.550932121] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745945179.552293369] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745945179.575610823] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745945179.692553082] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745945179.692790179] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745945179.714831313] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745945179.876071677] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745945179.904453152] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745945179.929992036] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745945179.956610737] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745945180.044790590] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745945180.224067648] [map_io]: Read map /home/amr/amr_map.pgm: 1799 X 1590 map @ 0.05 m/cell
+[INFO] [1745945180.420553361] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745945180.439423047] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745945180.440893019] [amcl]: Configuring
+[INFO] [1745945180.443197099] [amcl]: initTransforms
+[INFO] [1745945180.461170176] [controller_server]: Critic plugin initialized
+[INFO] [1745945180.487037160] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745945180.514376098] [controller_server]: Critic plugin initialized
+[INFO] [1745945180.521405729] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745945180.540628922] [controller_server]: Critic plugin initialized
+[INFO] [1745945180.551585387] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745945180.589621450] [controller_server]: Critic plugin initialized
+[INFO] [1745945180.602882661] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745945180.635047319] [controller_server]: Critic plugin initialized
+[INFO] [1745945180.643448031] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745945180.665517111] [controller_server]: Critic plugin initialized
+[INFO] [1745945180.675910861] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745945180.688489393] [controller_server]: Critic plugin initialized
+[INFO] [1745945180.692776158] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745945180.759256291] [amcl]: initPubSub
+[INFO] [1745945180.877032735] [amcl]: Subscribed to map topic.
+[INFO] [1745945180.928037115] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745945180.929175044] [smoother_server]: Configuring smoother server
+[INFO] [1745945180.991485710] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745945180.995144649] [map_server]: Activating
+[INFO] [1745945181.040259216] [amcl]: Received a 1799 X 1590 map @ 0.050 m/pix
+[INFO] [1745945181.624711890] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745945182.346095139] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745945182.353727004] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745945182.353965323] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745945182.357569595] [amcl]: Activating
+[INFO] [1745945182.357828766] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745945182.362054123] [amcl]: createLaserObject
+[INFO] [1745945182.452095517] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1745945182.506036103] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745945182.506300034] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745945182.506450407] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745945182.660724487] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745945182.662532873] [planner_server]: Configuring
+[INFO] [1745945182.663075383] [global_costmap.global_costmap]: Configuring
+[INFO] [1745945182.914812255] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745945182.962896676] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745945182.993348840] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745945182.993610197] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745945183.057170873] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745945183.140909502] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745945183.141182211] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1745945183.217006247] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745945183.555077637] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745945183.555346679] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745945183.631993305] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745945183.861774827] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745945183.868433860] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745945183.885650294] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 1799 X 1590 at 0.050000 m/pix
+[INFO] [1745945184.039367962] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1745945184.555377618] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745945184.557006889] [behavior_server]: Configuring
+[INFO] [1745945184.798166021] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745945184.826889228] [behavior_server]: Configuring spin
+[INFO] [1745945185.041991536] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745945185.055281639] [behavior_server]: Configuring backup
+[INFO] [1745945185.246489261] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745945185.253692212] [behavior_server]: Configuring drive_on_heading
+[INFO] [1745945185.443359712] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745945185.449705202] [behavior_server]: Configuring wait
+[INFO] [1745945185.635866526] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745945185.639645468] [bt_navigator]: Configuring
+[INFO] [1745945187.848650361] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745945187.849969923] [waypoint_follower]: Configuring
+[INFO] [1745945188.174350133] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745945188.192567978] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745945188.193921985] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1745945188.339632299] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745945188.341021807] [controller_server]: Activating
+[INFO] [1745945188.341355276] [local_costmap.local_costmap]: Activating
+[INFO] [1745945188.341537946] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745945188.342315479] [local_costmap.local_costmap]: start
+[INFO] [1745945188.586339895] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745945188.737570202] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745945188.741039267] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745945188.742297847] [smoother_server]: Activating
+[INFO] [1745945188.742565519] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1745945188.925290403] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745945188.925529297] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745945188.926854229] [planner_server]: Activating
+[INFO] [1745945188.927210143] [global_costmap.global_costmap]: Activating
+[INFO] [1745945188.927347479] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745945188.927486426] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945189.427617720] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945189.927634624] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945190.427657355] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945190.927670550] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945191.427616070] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945191.927623834] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945192.427604498] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945192.927618905] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945193.427594379] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945193.927605132] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945194.427591415] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945194.927595812] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945195.427602016] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945195.927602722] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945196.427600031] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945196.927840754] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945197.427615795] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945197.927610304] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945198.427596455] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945198.927598070] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945199.427600770] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945199.927602491] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945200.427595630] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945200.927636179] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945201.427582867] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945201.927623059] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945202.427638928] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945202.927703651] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945203.427659402] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945203.927611692] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945204.427601882] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945204.927613240] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945205.427624907] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945205.938266799] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945206.427600122] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945206.927620581] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945207.427630809] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945207.928063066] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945208.427594964] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945208.927641485] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945209.427626478] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945209.927612511] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945210.436269982] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945210.927621821] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945211.427610061] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945211.928020127] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945212.427618464] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945212.927622293] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945213.430732249] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945213.929280284] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945214.427620066] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945214.927620474] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945215.427755026] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945215.927619296] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945216.428530541] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945216.927602271] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945217.427743754] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945217.927607604] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745945218.428276091] [global_costmap.global_costmap]: start
+[INFO] [1745945220.327807481] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1745945220.427978477] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1745945220.868922495] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745945220.869252243] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745945220.871285394] [behavior_server]: Activating
+[INFO] [1745945220.871520047] [behavior_server]: Activating spin
+[INFO] [1745945220.871726292] [behavior_server]: Activating backup
+[INFO] [1745945220.871884832] [behavior_server]: Activating drive_on_heading
+[INFO] [1745945220.872013834] [behavior_server]: Activating wait
+[INFO] [1745945220.872155874] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1745945221.353776297] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745945221.354091211] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1745945221.355694761] [bt_navigator]: Activating
+[INFO] [1745945225.415154967] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745945225.787805126] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745945225.788066205] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745945225.791096654] [waypoint_follower]: Activating
+[INFO] [1745945225.791439772] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745945226.164943526] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745945226.165284681] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745945226.168001624] [velocity_smoother]: Activating
+[INFO] [1745945226.168454466] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745945226.755201316] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745945226.755481766] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745945226.755601454] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745945226.988953315] [amcl]: Received a 175 X 156 map @ 0.050 m/pix
+[INFO] [1745945227.059514738] [amcl]: createLaserObject
+[INFO] [1745945227.431313879] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 175 X 156 at 0.050000 m/pix
+[INFO] [1745945231.220411511] [amcl]: Received a 176 X 156 map @ 0.050 m/pix
+[INFO] [1745945231.431681624] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 176 X 156 at 0.050000 m/pix
+[INFO] [1745945231.461961878] [amcl]: Received a 176 X 156 map @ 0.050 m/pix
+[INFO] [1745945231.828964105] [amcl]: Received a 176 X 156 map @ 0.050 m/pix
+[INFO] [1745945231.838251791] [amcl]: Received a 177 X 156 map @ 0.050 m/pix
+[INFO] [1745945231.850254327] [amcl]: Received a 177 X 156 map @ 0.050 m/pix
+[INFO] [1745945232.191464858] [amcl]: createLaserObject
+[INFO] [1745945235.903820525] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945231.229 for reason 'discarding message because the queue is full'
+[INFO] [1745945236.072080499] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945231.400 for reason 'discarding message because the queue is full'
+[INFO] [1745945236.340372597] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945231.487 for reason 'discarding message because the queue is full'
+[INFO] [1745945238.431221887] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 177 X 157 at 0.050000 m/pix
+[INFO] [1745945239.430819689] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 177 X 158 at 0.050000 m/pix
+[INFO] [1745945239.618531069] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945233.810 for reason 'discarding message because the queue is full'
+[INFO] [1745945239.996365747] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945233.984 for reason 'discarding message because the queue is full'
+[INFO] [1745945240.068001824] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945240.094354523] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945234.060 for reason 'discarding message because the queue is full'
+[INFO] [1745945240.332763727] [amcl]: createLaserObject
+[INFO] [1745945240.441374328] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945234.726 for reason 'discarding message because the queue is full'
+[INFO] [1745945241.459400140] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945235.154 for reason 'discarding message because the queue is full'
+[INFO] [1745945242.995991767] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945243.038042045] [amcl]: createLaserObject
+[INFO] [1745945243.591340941] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945243.773911456] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945243.815945215] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945243.842133283] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945243.869263184] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945244.116880389] [amcl]: createLaserObject
+[INFO] [1745945246.338529657] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945239.063 for reason 'discarding message because the queue is full'
+[INFO] [1745945246.422548328] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945239.316 for reason 'discarding message because the queue is full'
+[INFO] [1745945246.772920802] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945239.649 for reason 'discarding message because the queue is full'
+[INFO] [1745945246.854821170] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945240.055 for reason 'discarding message because the queue is full'
+[INFO] [1745945247.111486020] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945240.221 for reason 'discarding message because the queue is full'
+[INFO] [1745945247.311150731] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945240.566 for reason 'discarding message because the queue is full'
+[INFO] [1745945247.492954542] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945240.645 for reason 'discarding message because the queue is full'
+[INFO] [1745945247.709283944] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945240.804 for reason 'discarding message because the queue is full'
+[INFO] [1745945247.834096650] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945240.887 for reason 'discarding message because the queue is full'
+[INFO] [1745945248.104929941] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945241.054 for reason 'discarding message because the queue is full'
+[INFO] [1745945248.702892233] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945241.470 for reason 'discarding message because the queue is full'
+[INFO] [1745945248.765497453] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945241.561 for reason 'discarding message because the queue is full'
+[INFO] [1745945248.927420881] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945241.648 for reason 'discarding message because the queue is full'
+[INFO] [1745945249.194419417] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945241.732 for reason 'discarding message because the queue is full'
+[INFO] [1745945249.724943624] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945241.803 for reason 'discarding message because the queue is full'
+[INFO] [1745945250.199978352] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945241.969 for reason 'discarding message because the queue is full'
+[INFO] [1745945250.290902263] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945242.148 for reason 'discarding message because the queue is full'
+[INFO] [1745945250.536694244] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945242.385 for reason 'discarding message because the queue is full'
+[INFO] [1745945250.889659078] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945242.468 for reason 'discarding message because the queue is full'
+[INFO] [1745945251.151615688] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945242.551 for reason 'discarding message because the queue is full'
+[INFO] [1745945251.157085207] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945242.725 for reason 'discarding message because the queue is full'
+[INFO] [1745945251.281559547] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945242.801 for reason 'discarding message because the queue is full'
+[INFO] [1745945251.718303805] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945242.974 for reason 'discarding message because the queue is full'
+[INFO] [1745945251.765191189] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945243.217 for reason 'discarding message because the queue is full'
+[INFO] [1745945251.939757996] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945243.549 for reason 'discarding message because the queue is full'
+[INFO] [1745945252.488185065] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945243.969 for reason 'discarding message because the queue is full'
+[INFO] [1745945252.717113655] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.050 for reason 'discarding message because the queue is full'
+[INFO] [1745945253.015623095] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.223 for reason 'discarding message because the queue is full'
+[INFO] [1745945253.052284512] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.717 for reason 'discarding message because the queue is full'
+[INFO] [1745945254.756520609] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from controller_server.[0m[0m
+[ERROR] [1745945254.756831300] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER controller_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[INFO] [1745945254.757086898] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745945254.757228827] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1745945254.757337885] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[INFO] [1745945254.776884322] [velocity_smoother]: Deactivating
+[INFO] [1745945254.777700265] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745945255.278908655] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[INFO] [1745945255.283818441] [waypoint_follower]: Deactivating
+[INFO] [1745945255.284245209] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745945255.319956053] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.891 for reason 'discarding message because the queue is full'
+[INFO] [1745945255.928264978] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[INFO] [1745945255.940818921] [bt_navigator]: Deactivating
+[INFO] [1745945255.941110779] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745945256.277206847] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.968 for reason 'discarding message because the queue is full'
+[INFO] [1745945256.327315969] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945256.336998483] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[INFO] [1745945256.359648374] [behavior_server]: Deactivating
+[INFO] [1745945256.374979744] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745945256.435859291] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 177 X 158 at 0.050000 m/pix
+[INFO] [1745945256.568319863] [amcl]: createLaserObject
+[INFO] [1745945256.688645871] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[INFO] [1745945256.695584940] [planner_server]: Deactivating
+[INFO] [1745945256.696036523] [global_costmap.global_costmap]: Deactivating
+[INFO] [1745945257.156686117] [amcl]: Received a 177 X 158 map @ 0.050 m/pix
+[INFO] [1745945257.348287186] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.640 for reason 'discarding message because the queue is full'
+[INFO] [1745945257.419112123] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.716 for reason 'discarding message because the queue is full'
+[INFO] [1745945257.431569120] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745945257.431942480] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745945257.622916536] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.890 for reason 'discarding message because the queue is full'
+[INFO] [1745945257.721617898] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.977 for reason 'discarding message because the queue is full'
+[INFO] [1745945257.729030958] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[INFO] [1745945257.741919019] [smoother_server]: Deactivating
+[INFO] [1745945257.742196136] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745945257.749361135] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945248.627 for reason 'discarding message because the queue is full'
+[INFO] [1745945257.782388647] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945249.542 for reason 'discarding message because the queue is full'
+[INFO] [1745945257.884866865] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945250.457 for reason 'discarding message because the queue is full'
+[INFO] [1745945258.010484189] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[INFO] [1745945258.017460832] [controller_server]: Deactivating
+[INFO] [1745945258.017918527] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745945258.116661874] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945250.551 for reason 'discarding message because the queue is full'
+[INFO] [1745945258.148925927] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745945258.518443402] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945250.791 for reason 'discarding message because the queue is full'
+[INFO] [1745945258.523511358] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[INFO] [1745945258.525675662] [velocity_smoother]: Cleaning up
+[INFO] [1745945258.661890502] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[INFO] [1745945258.666327186] [waypoint_follower]: Cleaning up
+[INFO] [1745945258.867305248] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945250.881 for reason 'discarding message because the queue is full'
+[INFO] [1745945259.461813473] [amcl]: Received a 292 X 328 map @ 0.050 m/pix
+[INFO] [1745945259.781691488] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[INFO] [1745945259.783549416] [bt_navigator]: Cleaning up
+[INFO] [1745945259.818193296] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945251.380 for reason 'discarding message because the queue is full'
+[INFO] [1745945260.191990537] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945251.540 for reason 'discarding message because the queue is full'
+[INFO] [1745945260.306038129] [amcl]: Received a 292 X 328 map @ 0.050 m/pix
+[INFO] [1745945260.485724983] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945251.873 for reason 'discarding message because the queue is full'
+[INFO] [1745945261.338258439] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945252.122 for reason 'discarding message because the queue is full'
+[INFO] [1745945261.942663118] [amcl]: createLaserObject
+[INFO] [1745945268.336661580] [bt_navigator]: Completed Cleaning up
+[INFO] [1745945268.347601919] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[INFO] [1745945268.349407845] [behavior_server]: Cleaning up
+[INFO] [1745945270.528051529] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[INFO] [1745945270.529370408] [planner_server]: Cleaning up
+[INFO] [1745945270.665174180] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.890 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.665714969] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.890 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.666407187] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.308 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.666914901] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.308 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.667316373] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.391 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.667638009] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.391 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.667946663] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.467 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.668255633] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.467 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.668739458] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.640 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.671059136] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.640 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.671454699] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.716 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.671775725] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.968 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.672088287] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.968 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.672674151] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.891 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.672985102] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945244.891 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.673265422] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.051 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.673507483] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.051 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.673834805] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.716 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.746696970] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945263.533 for reason 'discarding message because the queue is full'
+[INFO] [1745945270.763758269] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.977 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.764229631] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745945245.977 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745945270.841360607] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945263.617 for reason 'discarding message because the queue is full'
+[INFO] [1745945271.039740108] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945264.199 for reason 'discarding message because the queue is full'
+[INFO] [1745945271.101397264] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945264.365 for reason 'discarding message because the queue is full'
+[INFO] [1745945271.201320790] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945265.447 for reason 'discarding message because the queue is full'
+[INFO] [1745945271.552327864] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745945271.943964544] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745945271.944635669] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1745945272.332756301] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945265.947 for reason 'discarding message because the queue is full'
+[INFO] [1745945272.504006910] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[INFO] [1745945272.505312048] [smoother_server]: Cleaning up
+[INFO] [1745945272.881289298] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945266.202 for reason 'discarding message because the queue is full'
+[INFO] [1745945272.979079153] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945266.945 for reason 'discarding message because the queue is full'
+[INFO] [1745945273.474121228] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945268.608 for reason 'discarding message because the queue is full'
+[INFO] [1745945273.694054598] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945268.785 for reason 'discarding message because the queue is full'
+[INFO] [1745945273.735010860] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[INFO] [1745945273.736468168] [controller_server]: Cleaning up
+[INFO] [1745945274.330559467] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945269.439 for reason 'discarding message because the queue is full'
+[INFO] [1745945274.559028093] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745945275.371140386] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945269.606 for reason 'discarding message because the queue is full'
+[INFO] [1745945275.742907940] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945269.855 for reason 'discarding message because the queue is full'
+[INFO] [1745945275.748005231] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945269.938 for reason 'discarding message because the queue is full'
+[INFO] [1745945275.958276333] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945270.021 for reason 'discarding message because the queue is full'
+[INFO] [1745945275.959032868] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945270.770 for reason 'discarding message because the queue is full'
+[INFO] [1745945275.978748965] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945271.030 for reason 'discarding message because the queue is full'
+[INFO] [1745945275.979592335] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945271.102 for reason 'discarding message because the queue is full'
+[INFO] [1745945275.980342999] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945271.519 for reason 'discarding message because the queue is full'
+[INFO] [1745945276.219478319] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945272.017 for reason 'discarding message because the queue is full'
+[INFO] [1745945276.370388405] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945272.516 for reason 'discarding message because the queue is full'
+[INFO] [1745945276.636545903] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945273.099 for reason 'discarding message because the queue is full'
+[INFO] [1745945277.128021731] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945273.763 for reason 'discarding message because the queue is full'
+[INFO] [1745945277.229430782] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945273.848 for reason 'discarding message because the queue is full'
+[INFO] [1745945277.260546916] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945274.521 for reason 'discarding message because the queue is full'
+[INFO] [1745945277.527418230] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945274.767 for reason 'discarding message because the queue is full'
+[INFO] [1745945277.776561858] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945274.844 for reason 'discarding message because the queue is full'
+[INFO] [1745945277.818784558] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945275.260 for reason 'discarding message because the queue is full'
+[INFO] [1745945277.906154500] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945275.346 for reason 'discarding message because the queue is full'
+[INFO] [1745945278.026963550] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945275.592 for reason 'discarding message because the queue is full'
+[INFO] [1745945278.263863482] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945275.676 for reason 'discarding message because the queue is full'
+[INFO] [1745945278.340883023] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945275.759 for reason 'discarding message because the queue is full'
+[INFO] [1745945278.525133036] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945275.926 for reason 'discarding message because the queue is full'
+[INFO] [1745945278.612890691] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945276.091 for reason 'discarding message because the queue is full'
+[INFO] [1745945278.640858944] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945276.182 for reason 'discarding message because the queue is full'
+[INFO] [1745945279.058910732] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945276.340 for reason 'discarding message because the queue is full'
+[INFO] [1745945279.565975895] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945276.598 for reason 'discarding message because the queue is full'
+[INFO] [1745945279.922963926] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945276.674 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.051121395] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945276.847 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.073498976] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945276.923 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.092231685] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945277.588 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.114839549] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945278.011 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.167495692] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945278.087 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.235617123] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945278.170 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.263354262] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945278.261 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.322874827] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945278.427 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.349345235] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945278.760 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.382948293] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945278.918 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.398530269] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945279.257 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.465957630] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945279.340 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.797244535] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945279.424 for reason 'discarding message because the queue is full'
+[INFO] [1745945280.950386123] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945279.506 for reason 'discarding message because the queue is full'
+[INFO] [1745945281.027689748] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945279.750 for reason 'discarding message because the queue is full'
+[INFO] [1745945281.348289694] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945279.841 for reason 'discarding message because the queue is full'
+[INFO] [1745945281.793735839] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945279.916 for reason 'discarding message because the queue is full'
+[INFO] [1745945282.072773505] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.000 for reason 'discarding message because the queue is full'
+[INFO] [1745945282.181668260] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.084 for reason 'discarding message because the queue is full'
+[INFO] [1745945282.354787478] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1745945282.489384793] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.173 for reason 'discarding message because the queue is full'
+[INFO] [1745945282.632239115] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.257 for reason 'discarding message because the queue is full'
+[INFO] [1745945282.768996234] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.334 for reason 'discarding message because the queue is full'
+[INFO] [1745945282.868633350] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.420 for reason 'discarding message because the queue is full'
+[INFO] [1745945283.061557597] [amcl]: Received a 333 X 342 map @ 0.050 m/pix
+[INFO] [1745945283.364186620] [lifecycle_manager_navigation]: [34m[1mSuccessfully re-established connections from server respawns, starting back up.[0m[0m
+[INFO] [1745945283.368792255] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745945283.368965962] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745945283.392871725] [controller_server]: Configuring controller interface
+[INFO] [1745945283.393152805] [controller_server]: getting goal checker plugins..
+[INFO] [1745945283.393304475] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745945283.393513423] [local_costmap.local_costmap]: Configuring
+[INFO] [1745945283.583147437] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.499 for reason 'discarding message because the queue is full'
+[INFO] [1745945283.626760634] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745945283.627326497] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745945283.686092365] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745945283.686372593] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745945283.686797380] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745945283.785504922] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745945283.785812262] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745945283.787658764] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745945284.207586300] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.592 for reason 'discarding message because the queue is full'
+[INFO] [1745945284.366995569] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.673 for reason 'discarding message because the queue is full'
+[INFO] [1745945284.506198096] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945280.919 for reason 'discarding message because the queue is full'
+[INFO] [1745945284.614349636] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945281.343 for reason 'discarding message because the queue is full'
+[INFO] [1745945284.747427461] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745945284.747865914] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745945284.748062363] [controller_server]: Controller Server has general_goal_checker general_goal_checker  goal checkers available.
+[INFO] [1745945284.841450017] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745945284.858047571] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745945285.128381162] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945281.427 for reason 'discarding message because the queue is full'
+[INFO] [1745945285.308784229] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745945285.313843428] [controller_server]: Critic plugin initialized
+[INFO] [1745945285.352029475] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745945285.363717555] [controller_server]: Critic plugin initialized
+[INFO] [1745945285.373467335] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745945285.384157560] [controller_server]: Critic plugin initialized
+[INFO] [1745945285.384560532] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745945285.392591035] [controller_server]: Critic plugin initialized
+[INFO] [1745945285.395277832] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745945285.395599506] [controller_server]: Critic plugin initialized
+[INFO] [1745945285.395914272] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745945285.396181259] [controller_server]: Critic plugin initialized
+[INFO] [1745945285.396458431] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745945285.396694732] [controller_server]: Critic plugin initialized
+[INFO] [1745945285.396828976] [controller_server]: Controller Server has FollowPath FollowPath  controllers available.
+[INFO] [1745945285.407085174] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945281.677 for reason 'discarding message because the queue is full'
+[INFO] [1745945285.632155128] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945281.844 for reason 'discarding message because the queue is full'
+[INFO] [1745945285.682908810] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945281.915 for reason 'discarding message because the queue is full'
+[INFO] [1745945286.404623623] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745945286.405897520] [smoother_server]: Configuring smoother server
+[INFO] [1745945286.499916747] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945282.003 for reason 'discarding message because the queue is full'
+[INFO] [1745945286.662041153] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745945286.662414198] [smoother_server]: Smoother Server has simple_smoother simple_smoother  smoothers available.
+[INFO] [1745945287.009976317] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945282.918 for reason 'discarding message because the queue is full'
+[INFO] [1745945287.045427844] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745945287.046696056] [planner_server]: Configuring
+[INFO] [1745945287.047009563] [global_costmap.global_costmap]: Configuring
+[INFO] [1745945287.428636705] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945283.504 for reason 'discarding message because the queue is full'
+[INFO] [1745945287.613030751] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745945287.613634394] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745945287.720528468] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745945287.720778603] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745945287.721430673] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745945287.940294763] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745945287.940579010] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1745945287.944113214] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745945288.157683102] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945283.663 for reason 'discarding message because the queue is full'
+[INFO] [1745945288.201478455] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745945288.209033078] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745945288.214406488] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745945288.535013290] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945283.754 for reason 'discarding message because the queue is full'
+[INFO] [1745945288.776559327] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945283.838 for reason 'discarding message because the queue is full'
+[INFO] [1745945289.194569397] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745945289.198547741] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745945289.198922952] [planner_server]: Planner Server has GridBased GridBased  planners available.
+[INFO] [1745945289.220615301] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 1799 X 1590 at 0.050000 m/pix
+[INFO] [1745945289.523467677] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945284.253 for reason 'discarding message because the queue is full'
+[INFO] [1745945289.931802658] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745945289.933167891] [behavior_server]: Configuring
+[INFO] [1745945290.215686489] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945284.413 for reason 'discarding message because the queue is full'
+[INFO] [1745945290.254684834] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745945290.255180845] [behavior_server]: Configuring spin
+[INFO] [1745945290.477155290] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945284.588 for reason 'discarding message because the queue is full'
+[INFO] [1745945290.682765945] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745945290.683204232] [behavior_server]: Configuring backup
+[INFO] [1745945290.987480774] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745945290.993749869] [behavior_server]: Configuring drive_on_heading
+[INFO] [1745945290.995602316] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945284.670 for reason 'discarding message because the queue is full'
+[INFO] [1745945291.295077613] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745945291.315126039] [behavior_server]: Configuring wait
+[INFO] [1745945291.405669182] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945285.503 for reason 'discarding message because the queue is full'
+[INFO] [1745945291.553408353] [amcl]: Received a 339 X 348 map @ 0.050 m/pix
+[INFO] [1745945291.570415491] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945285.994 for reason 'discarding message because the queue is full'
+[INFO] [1745945291.789525343] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945286.335 for reason 'discarding message because the queue is full'
+[INFO] [1745945291.792363478] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745945291.794415428] [bt_navigator]: Configuring
+[INFO] [1745945292.653136249] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945286.584 for reason 'discarding message because the queue is full'
+[INFO] [1745945294.213434810] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945286.909 for reason 'discarding message because the queue is full'
+[INFO] [1745945294.919933113] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745945294.923760361] [waypoint_follower]: Configuring
+[INFO] [1745945295.043909899] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945287.249 for reason 'discarding message because the queue is full'
+[INFO] [1745945295.176195474] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945287.832 for reason 'discarding message because the queue is full'
+[INFO] [1745945295.939957805] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745945295.953118177] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945289.078 for reason 'discarding message because the queue is full'
+[INFO] [1745945295.975289335] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745945295.976811756] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1745945296.037965595] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745945296.039689428] [controller_server]: Activating
+[INFO] [1745945296.039974249] [local_costmap.local_costmap]: Activating
+[INFO] [1745945296.040149401] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745945296.040786785] [local_costmap.local_costmap]: start
+[INFO] [1745945296.268887477] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745945296.534424375] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945289.411 for reason 'discarding message because the queue is full'
+[INFO] [1745945296.712764952] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745945296.747046497] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745945296.754964554] [smoother_server]: Activating
+[INFO] [1745945296.755261894] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1745945297.173763275] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745945297.177156125] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745945297.179603492] [planner_server]: Activating
+[INFO] [1745945297.179919555] [global_costmap.global_costmap]: Activating
+[INFO] [1745945297.180051354] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745945297.180654737] [global_costmap.global_costmap]: start
+[INFO] [1745945297.995880840] [amcl]: createLaserObject
+[INFO] [1745945298.722647237] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745945298.724253068] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1745945298.915701949] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1745945299.043178299] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745945290.235 for reason 'discarding message because the queue is full'
+[INFO] [1745945299.170221068] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1745945299.629095571] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745945299.629325761] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745945299.630810552] [behavior_server]: Activating
+[INFO] [1745945299.631009983] [behavior_server]: Activating spin
+[INFO] [1745945299.631105503] [behavior_server]: Activating backup
+[INFO] [1745945299.631189135] [behavior_server]: Activating drive_on_heading
+[INFO] [1745945299.631272692] [behavior_server]: Activating wait
+[INFO] [1745945299.631354194] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1745945300.985203401] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745945300.985574409] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1745945300.988952073] [bt_navigator]: Activating
+[INFO] [1745945302.894735261] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745945303.039161965] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745945303.039536288] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745945303.045047128] [waypoint_follower]: Activating
+[INFO] [1745945303.045440099] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745945303.250437603] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745945303.250775832] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745945303.252179695] [velocity_smoother]: Activating
+[INFO] [1745945303.252435997] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745945303.391403697] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745945303.391650035] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745945303.391763334] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745945303.751487078] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1745945303.751929532] [velocity_smoother]: Deactivating
+[INFO] [1745945303.752058220] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745945303.762788654] [velocity_smoother]: Cleaning up
+[INFO] [1745945303.763078882] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745945303.763192125] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1745945303.763340740] [behavior_server]: Deactivating
+[INFO] [1745945303.763467113] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745945303.773992598] [behavior_server]: Cleaning up
+[INFO] [1745945303.945877891] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745945303.946095081] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1745945303.946267418] [bt_navigator]: Deactivating
+[INFO] [1745945303.946384087] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745945303.956907387] [bt_navigator]: Cleaning up
+[INFO] [1745945304.905147885] [rclcpp]: signal_handler(signum=15)
+[INFO] [1745945305.059856462] [bt_navigator]: Completed Cleaning up
+[INFO] [1745945305.060227415] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745945305.060363084] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745945305.060493883] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745945305.128523065] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1745945305.128832776] [smoother_server]: Deactivating
+[INFO] [1745945305.128941111] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745945305.139416170] [smoother_server]: Cleaning up
+[INFO] [1745945305.261827519] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745945305.262031171] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1745945305.262193712] [planner_server]: Deactivating
+[INFO] [1745945305.262356197] [global_costmap.global_costmap]: Deactivating
+[INFO] [1745945306.183373705] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745945306.183654877] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[WARN] [1745945306.189771453] [amcl]: New subscription discovered on topic '/particle_cloud', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1745945306.194215604] [planner_server]: Cleaning up
+[INFO] [1745945306.389808953] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745945307.070215918] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745945307.071512928] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1745945307.791582367] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745945307.791844317] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1745945307.792048748] [amcl]: Deactivating
+[INFO] [1745945307.792229622] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745945307.802903092] [amcl]: Cleaning up
+[INFO] [1745945307.844655156] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745945307.845118740] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1745945307.845328578] [waypoint_follower]: Deactivating
+[INFO] [1745945307.845434710] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745945307.855966344] [waypoint_follower]: Cleaning up
+[INFO] [1745945307.942903675] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745945307.943115124] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745945307.943308202] [controller_server]: Deactivating
+[INFO] [1745945307.943469132] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745945308.041730374] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745945308.052378566] [controller_server]: Cleaning up
+[INFO] [1745945308.055937402] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745945308.223517914] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745945308.223738770] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1745945308.223943849] [map_server]: Deactivating
+[INFO] [1745945308.224113741] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745945308.234731266] [map_server]: Cleaning up
+[INFO] [1745945308.236073851] [map_server]: Destroying bond (map_server) to lifecycle manager.

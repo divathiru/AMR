@@ -1,0 +1,44 @@
+1745940298.0534699 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-29-20-54-58-040559-raspberrypi-24654
+1745940298.0572829 [INFO] [launch]: Default logging verbosity is set to INFO
+1745940305.2189348 [INFO] [map_server-1]: process started with pid [24773]
+1745940305.4736362 [INFO] [lifecycle_manager-2]: process started with pid [24775]
+1745940305.5226207 [INFO] [amcl-4]: process started with pid [24779]
+1745940305.5779557 [INFO] [lifecycle_manager-5]: process started with pid [24805]
+1745940305.7778208 [INFO] [static_transform_publisher-3]: process started with pid [24777]
+1745940305.7813184 [INFO] [controller_server-6]: process started with pid [24810]
+1745940305.7899566 [INFO] [smoother_server-7]: process started with pid [24818]
+1745940305.7923992 [INFO] [planner_server-8]: process started with pid [24820]
+1745940305.7956583 [INFO] [behavior_server-9]: process started with pid [24822]
+1745940305.8013756 [INFO] [bt_navigator-10]: process started with pid [24824]
+1745940305.8042886 [INFO] [waypoint_follower-11]: process started with pid [24826]
+1745940305.8064439 [INFO] [velocity_smoother-12]: process started with pid [24828]
+1745940305.8138731 [INFO] [lifecycle_manager-13]: process started with pid [24837]
+1745940320.3150730 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1745940325.1306529 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1745940325.7913921 [ERROR] [lifecycle_manager-2]: process has died [pid 24775, exit code -2, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args -r __node:=lifecycle_manager_map --params-file /tmp/launch_params_4rv8wy9s --params-file /tmp/launch_params_sypvo2o7 --params-file /tmp/launch_params_zsvhmko9'].
+1745940325.7934771 [ERROR] [smoother_server-7]: process has died [pid 24818, exit code -2, cmd '/opt/ros/humble/lib/nav2_smoother/smoother_server --ros-args --log-level info --ros-args -r __node:=smoother_server --params-file /tmp/launch_params_3eqp5ex3 -r /tf:=tf -r /tf_static:=tf_static'].
+1745940325.7954266 [ERROR] [velocity_smoother-12]: process has died [pid 24828, exit code -2, cmd '/opt/ros/humble/lib/nav2_velocity_smoother/velocity_smoother --ros-args --log-level info --ros-args -r __node:=velocity_smoother --params-file /tmp/launch_params_3eqp5ex3 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav -r cmd_vel_smoothed:=cmd_vel'].
+1745940325.8027675 [ERROR] [behavior_server-9]: process has died [pid 24822, exit code -2, cmd '/opt/ros/humble/lib/nav2_behaviors/behavior_server --ros-args --log-level info --ros-args -r __node:=behavior_server --params-file /tmp/launch_params_3eqp5ex3 -r /tf:=tf -r /tf_static:=tf_static'].
+1745940325.8305922 [ERROR] [static_transform_publisher-3]: process has died [pid 24777, exit code -2, cmd '/opt/ros/humble/lib/tf2_ros/static_transform_publisher 0 0 0 0 0 0 map odom --ros-args -r __node:=static_map_to_odom_transform --params-file /tmp/launch_params_gudpdsfb'].
+1745940325.8360448 [ERROR] [map_server-1]: process has died [pid 24773, exit code -2, cmd '/opt/ros/humble/lib/nav2_map_server/map_server --ros-args -r __node:=map_server --params-file /tmp/launch_params_co1wbhlk --params-file /tmp/launch_params_rfic5ntb --params-file /tmp/launch_params_klaympin'].
+1745940325.8380928 [ERROR] [bt_navigator-10]: process has died [pid 24824, exit code -2, cmd '/opt/ros/humble/lib/nav2_bt_navigator/bt_navigator --ros-args --log-level info --ros-args -r __node:=bt_navigator --params-file /tmp/launch_params_3eqp5ex3 -r /tf:=tf -r /tf_static:=tf_static'].
+1745940325.8431094 [ERROR] [planner_server-8]: process has died [pid 24820, exit code -2, cmd '/opt/ros/humble/lib/nav2_planner/planner_server --ros-args --log-level info --ros-args -r __node:=planner_server --params-file /tmp/launch_params_3eqp5ex3 -r /tf:=tf -r /tf_static:=tf_static'].
+1745940325.8452647 [ERROR] [amcl-4]: process has died [pid 24779, exit code -2, cmd '/opt/ros/humble/lib/nav2_amcl/amcl --ros-args -r __node:=amcl --params-file /tmp/launch_params_tgtfz0ux --params-file /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/params/nav2_params.yaml'].
+1745940326.1406083 [ERROR] [lifecycle_manager-13]: process[lifecycle_manager-13] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745940326.1453464 [INFO] [lifecycle_manager-13]: sending signal 'SIGTERM' to process[lifecycle_manager-13]
+1745940326.1656327 [ERROR] [waypoint_follower-11]: process[waypoint_follower-11] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745940326.1746223 [ERROR] [controller_server-6]: process[controller_server-6] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745940326.1798260 [ERROR] [lifecycle_manager-5]: process[lifecycle_manager-5] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745940326.1869116 [INFO] [waypoint_follower-11]: sending signal 'SIGTERM' to process[waypoint_follower-11]
+1745940326.2147160 [INFO] [controller_server-6]: sending signal 'SIGTERM' to process[controller_server-6]
+1745940326.2325428 [INFO] [lifecycle_manager-5]: sending signal 'SIGTERM' to process[lifecycle_manager-5]
+1745940327.0170591 [ERROR] [controller_server-6]: process has died [pid 24810, exit code -15, cmd '/opt/ros/humble/lib/nav2_controller/controller_server --ros-args --log-level info --ros-args --params-file /tmp/launch_params_3eqp5ex3 -r /tf:=tf -r /tf_static:=tf_static -r cmd_vel:=cmd_vel_nav'].
+1745940331.1415768 [ERROR] [lifecycle_manager-13]: process[lifecycle_manager-13] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1745940331.1541345 [INFO] [lifecycle_manager-13]: sending signal 'SIGKILL' to process[lifecycle_manager-13]
+1745940331.2311199 [ERROR] [waypoint_follower-11]: process[waypoint_follower-11] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1745940331.2355168 [ERROR] [lifecycle_manager-13]: process has died [pid 24837, exit code -9, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args --log-level info --ros-args -r __node:=lifecycle_manager_navigation --params-file /tmp/launch_params_sangkb53 --params-file /tmp/launch_params_m06dft9w --params-file /tmp/launch_params_le3cexdu'].
+1745940331.2403793 [ERROR] [lifecycle_manager-5]: process[lifecycle_manager-5] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1745940331.2573688 [INFO] [waypoint_follower-11]: sending signal 'SIGKILL' to process[waypoint_follower-11]
+1745940331.3044922 [ERROR] [waypoint_follower-11]: process has died [pid 24826, exit code -9, cmd '/opt/ros/humble/lib/nav2_waypoint_follower/waypoint_follower --ros-args --log-level info --ros-args -r __node:=waypoint_follower --params-file /tmp/launch_params_3eqp5ex3 -r /tf:=tf -r /tf_static:=tf_static'].
+1745940331.3297484 [INFO] [lifecycle_manager-5]: sending signal 'SIGKILL' to process[lifecycle_manager-5]
+1745940331.3572028 [ERROR] [lifecycle_manager-5]: process has died [pid 24805, exit code -9, cmd '/opt/ros/humble/lib/nav2_lifecycle_manager/lifecycle_manager --ros-args -r __node:=lifecycle_manager_localization --params-file /tmp/launch_params_oo4i7slr --params-file /tmp/launch_params_p2mmvi_o --params-file /tmp/launch_params_xmu3wqbj'].

@@ -1,0 +1,553 @@
+[INFO] [1746086878.846096823] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1746086878.939397559] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1746086878.939647631] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1746086878.939741871] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746086878.939873926] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746086879.097444422] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086879.097829197] [map_server]: Creating
+[INFO] [1746086879.105366629] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1746086879.139724865] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746086879.140050770] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746086879.273163706] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086879.369424477] [controller_server]: Creating controller server
+[INFO] [1746086879.727851979] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086879.736959419] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1746086879.765997135] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1746086879.783187706] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746086879.783419501] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746086879.945476023] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086879.955967139] [amcl]: Creating
+[INFO] [1746086880.002179482] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1746086880.016658682] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746086880.016896495] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746086880.169680393] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086880.206752685] [smoother_server]: Creating smoother server
+[INFO] [1746086880.222708098] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1746086880.228255191] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746086880.228506041] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746086880.356203216] [lifecycle_manager_localization]: Creating
+[INFO] [1746086880.396728596] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746086880.398120143] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1746086880.408342631] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746086880.408633610] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746086880.489197522] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746086880.489530279] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1746086880.490870307] [map_server]: Configuring
+[INFO] [1746086880.492763702] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1746086880.495172353] [map_io]: resolution: 0.05
+[INFO] [1746086880.504062054] [map_io]: origin[0]: -27.5
+[INFO] [1746086880.504162534] [map_io]: origin[1]: -68
+[INFO] [1746086880.504231719] [map_io]: origin[2]: 0
+[INFO] [1746086880.504298848] [map_io]: free_thresh: 0.25
+[INFO] [1746086880.504368070] [map_io]: occupied_thresh: 0.65
+[INFO] [1746086880.504461810] [map_io]: mode: trinary
+[INFO] [1746086880.504530717] [map_io]: negate: 0
+[INFO] [1746086880.507258699] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1746086880.673492823] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086880.710065544] [planner_server]: Creating
+[INFO] [1746086880.920356432] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086880.928622766] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1746086880.992147680] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1746086881.019038854] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746086881.019300260] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746086881.227091330] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086881.302732478] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1746086881.319719181] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746086881.320854433] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746086881.595275581] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086881.595819707] [bt_navigator]: Creating
+[INFO] [1746086881.623099342] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1746086881.627850292] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746086881.628093827] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746086881.903384563] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086881.912916889] [waypoint_follower]: Creating
+[INFO] [1746086881.966120222] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1746086881.977355370] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746086881.977622369] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746086882.223997776] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746086882.244987767] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746086882.245210932] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746086882.435068547] [lifecycle_manager_navigation]: Creating
+[INFO] [1746086882.499086994] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746086882.705362778] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746086882.709075698] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1746086882.712875858] [controller_server]: Configuring controller interface
+[INFO] [1746086882.716934146] [controller_server]: getting goal checker plugins..
+[INFO] [1746086882.720962342] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1746086882.721404635] [local_costmap.local_costmap]: Configuring
+[INFO] [1746086882.798956919] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1746086882.845999200] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1746086883.001092156] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1746086883.001354488] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1746086883.028259550] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746086883.188884821] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1746086883.216042623] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1746086883.238703695] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1746086883.264700209] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1746086883.299935179] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1746086883.556727943] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1746086883.594391213] [controller_server]: Critic plugin initialized
+[INFO] [1746086883.602065329] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1746086883.639595562] [controller_server]: Critic plugin initialized
+[INFO] [1746086883.645495153] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1746086883.655149941] [map_io]: Read map /home/amr/amr_map.pgm: 1799 X 1590 map @ 0.05 m/cell
+[INFO] [1746086883.663356831] [controller_server]: Critic plugin initialized
+[INFO] [1746086883.673232451] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1746086883.712340433] [controller_server]: Critic plugin initialized
+[INFO] [1746086883.727833349] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1746086883.752434556] [controller_server]: Critic plugin initialized
+[INFO] [1746086883.762700174] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1746086883.770540048] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1746086883.771630966] [amcl]: Configuring
+[INFO] [1746086883.772248036] [amcl]: initTransforms
+[INFO] [1746086883.806587865] [controller_server]: Critic plugin initialized
+[INFO] [1746086883.810552116] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1746086883.817841698] [controller_server]: Critic plugin initialized
+[INFO] [1746086883.818212436] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1746086883.958983060] [amcl]: initPubSub
+[INFO] [1746086884.021000057] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1746086884.022171679] [smoother_server]: Configuring smoother server
+[INFO] [1746086884.057330836] [amcl]: Subscribed to map topic.
+[INFO] [1746086884.131768343] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1746086884.138764241] [map_server]: Activating
+[INFO] [1746086884.184138811] [amcl]: Received a 1799 X 1590 map @ 0.050 m/pix
+[INFO] [1746086884.863181300] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1746086884.921162712] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1746086885.091123569] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1746086885.731104722] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1746086885.734448052] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1746086885.736804092] [amcl]: Activating
+[INFO] [1746086885.737093349] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1746086885.744606355] [amcl]: createLaserObject
+[INFO] [1746086885.854032964] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1746086885.855238956] [planner_server]: Configuring
+[INFO] [1746086885.855652749] [global_costmap.global_costmap]: Configuring
+[INFO] [1746086885.890730036] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1746086885.914846654] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746086885.915077245] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746086886.014530698] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1746086886.078453219] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1746086886.097483648] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1746086886.098730751] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1746086886.150548353] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1746086886.232941178] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1746086886.233191731] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1746086886.272331157] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746086886.421306727] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1746086886.427056892] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1746086886.445994174] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 1799 X 1590 at 0.050000 m/pix
+[INFO] [1746086886.508974628] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1746086886.725349640] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1746086886.726800741] [behavior_server]: Configuring
+[INFO] [1746086886.902571337] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1746086886.917832291] [behavior_server]: Configuring spin
+[INFO] [1746086887.080703324] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1746086887.087909017] [behavior_server]: Configuring backup
+[INFO] [1746086887.183131330] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1746086887.192903618] [behavior_server]: Configuring drive_on_heading
+[INFO] [1746086887.292786715] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1746086887.309580326] [behavior_server]: Configuring assisted_teleop
+[INFO] [1746086887.484094134] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1746086887.492381782] [behavior_server]: Configuring wait
+[INFO] [1746086887.616379831] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1746086887.617922044] [bt_navigator]: Configuring
+[INFO] [1746086889.109750253] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1746086889.112630845] [waypoint_follower]: Configuring
+[INFO] [1746086889.366790995] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1746086889.393375207] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1746086889.395179955] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1746086889.519218984] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1746086889.520648142] [controller_server]: Activating
+[INFO] [1746086889.520966251] [local_costmap.local_costmap]: Activating
+[INFO] [1746086889.521119176] [local_costmap.local_costmap]: Checking transform
+[INFO] [1746086889.521770819] [local_costmap.local_costmap]: start
+[INFO] [1746086889.892977619] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[WARN] [1746086889.930944256] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086890.047011802] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1746086890.047285078] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1746086890.048804104] [smoother_server]: Activating
+[INFO] [1746086890.049078473] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1746086890.208359102] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1746086890.208582545] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1746086890.209729019] [planner_server]: Activating
+[INFO] [1746086890.210082109] [global_costmap.global_costmap]: Activating
+[INFO] [1746086890.210211535] [global_costmap.global_costmap]: Checking transform
+[INFO] [1746086890.210340978] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086890.710427126] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086891.210452607] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086891.710476533] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086892.012584566] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086892.210485143] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086892.710461012] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086893.210447362] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086893.710456415] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086894.019761436] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086894.210453393] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086894.710457704] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086895.210445349] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086895.710467788] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086896.027341870] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086896.210452024] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086896.710473426] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086897.210447495] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086897.710454062] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086898.043270129] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086898.210540888] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086898.710455678] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086899.210445448] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086899.710450976] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086900.043666650] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086900.210547559] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086900.710451532] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086901.210448041] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086901.710454845] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086902.053061882] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086902.210461686] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086902.710464397] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086903.210465182] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086903.710677742] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086904.067602701] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086904.210453954] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086904.710453866] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086905.210447279] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086905.710454450] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086906.068577824] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086906.210446028] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086906.710462309] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086907.210453756] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086907.710536480] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086908.077008150] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086908.210448131] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086908.710452114] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086909.210460615] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086909.710468208] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086910.086228704] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086910.210471116] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086910.710467060] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086911.210447411] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086911.710472558] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086912.093362763] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086912.210451482] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086912.710460906] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086913.210445348] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086913.710454955] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086914.104234087] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086914.210448637] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086914.710461522] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086915.210456202] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086915.710482123] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086916.110081307] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086916.210451340] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086916.710452556] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086917.210446735] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086917.710453876] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086918.121877868] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086918.210430517] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086918.710450213] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086919.210452445] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086919.710443251] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086920.135436280] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086920.210461871] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086920.710470676] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086921.210477796] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086921.710476952] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086922.136980951] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086922.210468978] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086922.710463151] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086923.210465195] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086923.710438331] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086924.146408191] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086924.210435392] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086924.710457952] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086925.210451309] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086925.710455332] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086926.155422315] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086926.210452409] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086926.710522375] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086927.210457712] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086927.710463751] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086928.164889966] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086928.210447457] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086928.710523606] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086929.210460200] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086929.710465108] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086930.176120282] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086930.210444349] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086930.710471848] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086931.210472718] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086931.711247785] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086932.183043917] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086932.210461474] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086932.710819117] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086933.210428339] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086933.710477336] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086934.193371836] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086934.210454647] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086934.710466458] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086935.210447343] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086935.710441486] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086936.203395176] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086936.210466203] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086936.712624256] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086937.210563153] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086937.710454295] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086938.210458140] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086938.214102893] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086938.710472539] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086939.210424680] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086939.710468393] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086940.210536180] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086940.223169706] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086940.710459060] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086941.210449106] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086941.710542391] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086942.210496140] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086942.233813576] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086942.710503536] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086943.210476432] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086943.710480327] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086944.210596258] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086944.247255234] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086944.710469394] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086945.210471936] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086945.710485478] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086946.210475945] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086946.256644134] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086946.711875403] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086947.210521193] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086947.714035876] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086948.210462495] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086948.268323272] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086948.710551126] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086949.210458461] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086949.710591906] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086950.210575648] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086950.273845258] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086950.710462778] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086951.210444815] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086951.710467426] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086952.210454480] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746086952.286142562] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1746086952.710556867] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086953.210430755] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746086953.525004281] [amcl]: initialPoseReceived
+[WARN] [1746086953.525703961] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1746086953.525317 but the latest data is at time 1746086953.490870, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1746086953.526155347] [amcl]: Setting pose (1746086953.526149): 4.007 -1.542 -1.571
+[INFO] [1746086953.710545696] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1746086953.693104 but the earliest data is at time 1746086954.455287, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1746086953.725747982] [amcl]: initialPoseReceived
+[WARN] [1746086953.726219016] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the past.  Requested time 1746086953.725957 but the earliest data is at time 1746086954.455287, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1746086953.726367256] [amcl]: Setting pose (1746086953.726362): 4.007 -1.542 -1.571
+[INFO] [1746086953.926603424] [amcl]: initialPoseReceived
+[WARN] [1746086953.927132531] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the past.  Requested time 1746086953.926816 but the earliest data is at time 1746086954.455287, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1746086953.927289734] [amcl]: Setting pose (1746086953.927284): 4.007 -1.542 -1.571
+[INFO] [1746086954.127707678] [amcl]: initialPoseReceived
+[WARN] [1746086954.128217971] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the past.  Requested time 1746086954.127962 but the earliest data is at time 1746086954.455287, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1746086954.128374340] [amcl]: Setting pose (1746086954.128369): 4.007 -1.542 -1.571
+[INFO] [1746086954.210542341] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1746086954.196847 but the earliest data is at time 1746086954.455287, when looking up transform from frame [base_footprint] to frame [map]
+[INFO] [1746086954.328447083] [amcl]: initialPoseReceived
+[WARN] [1746086954.328923320] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the past.  Requested time 1746086954.328670 but the earliest data is at time 1746086954.455287, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1746086954.329066782] [amcl]: Setting pose (1746086954.329062): 4.007 -1.542 -1.571
+[INFO] [1746086954.710877225] [global_costmap.global_costmap]: start
+[INFO] [1746086957.075404895] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1746086957.116802615] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1746086959.157273279] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1746086959.157576666] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1746086959.158846935] [behavior_server]: Activating
+[INFO] [1746086959.159161359] [behavior_server]: Activating spin
+[INFO] [1746086959.159350432] [behavior_server]: Activating backup
+[INFO] [1746086959.159488968] [behavior_server]: Activating drive_on_heading
+[INFO] [1746086959.159597208] [behavior_server]: Activating assisted_teleop
+[INFO] [1746086959.159702614] [behavior_server]: Activating wait
+[INFO] [1746086959.159830391] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1746086959.292681827] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1746086959.292970566] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1746086959.294705684] [bt_navigator]: Activating
+[INFO] [1746086960.633670989] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1746086960.782022208] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1746086960.782681111] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1746086960.784323341] [waypoint_follower]: Activating
+[INFO] [1746086960.784683987] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1746086962.802250719] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1746086962.802540920] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1746086962.803983225] [velocity_smoother]: Activating
+[INFO] [1746086962.804399445] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1746086963.178839913] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1746086963.179225373] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746086963.179349021] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746086966.058351267] [bt_navigator]: Begin navigating from current location (3.99, -1.51) to (4.10, -2.50)
+[WARN] [1746086966.131188441] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086966.406623966] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.0116 Hz
+[INFO] [1746086966.463233583] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746086966.467364221] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[WARN] [1746086967.849979529] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.9514 Hz
+[INFO] [1746086967.968311376] [controller_server]: Passing new path to controller.
+[WARN] [1746086969.277792194] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.1493 Hz
+[INFO] [1746086969.368271137] [controller_server]: Passing new path to controller.
+[WARN] [1746086970.658553452] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3789 Hz
+[INFO] [1746086970.668308331] [controller_server]: Passing new path to controller.
+[WARN] [1746086970.784433507] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086970.886987035] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086970.982511832] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746086970.982870218] [controller_server]: Controller patience exceeded
+[WARN] [1746086970.983400622] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746086971.060011381] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746086971.063481098] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746086971.226962823] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086971.227838540] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746086971.245226978] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086971.284638933] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086971.383386764] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746086971.383695798] [controller_server]: Controller patience exceeded
+[WARN] [1746086971.384050815] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746086971.459912986] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746086971.463735793] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1746086971.481260526] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to global_costmap/clear_entirely_global_costmap.
+[INFO] [1746086971.493377389] [behavior_server]: Running spin
+[INFO] [1746086971.498581298] [behavior_server]: Turning 1.57 for spin behavior.
+[WARN] [1746086973.289092884] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086973.476298022] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086973.846042534] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086977.071708081] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086977.093752820] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086977.327918712] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086977.731785342] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086978.137627458] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1746086978.339659216] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[INFO] [1746086978.701708981] [behavior_server]: spin completed successfully
+[WARN] [1746086979.134991076] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3972 Hz
+[INFO] [1746086979.191062159] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746086979.210452786] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086979.307099889] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086979.408320109] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746086979.506791089] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746086979.507194642] [controller_server]: Controller patience exceeded
+[WARN] [1746086979.507607176] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746086979.588765088] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746086979.594446938] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746086979.894188459] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746086979.896041594] [controller_server]: Controller patience exceeded
+[WARN] [1746086979.896792460] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746086979.992671772] [behavior_server]: Running wait
+[INFO] [1746086981.481616492] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1746086981.482174007] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1746086981.482330358] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[INFO] [1746086981.481616733] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1746086981.482982390] [lifecycle_manager_localization]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1746086981.483165259] [lifecycle_manager_localization]: [34m[1mDeactivating amcl[0m[0m
+[INFO] [1746086981.484151975] [velocity_smoother]: Deactivating
+[INFO] [1746086981.484816970] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1746086981.485999018] [amcl]: Deactivating
+[INFO] [1746086981.486348516] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1746086981.683850489] [lifecycle_manager_localization]: [34m[1mDeactivating map_server[0m[0m
+[INFO] [1746086981.685493274] [map_server]: Deactivating
+[INFO] [1746086981.685789976] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1746086981.722057748] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[INFO] [1746086981.724461213] [waypoint_follower]: Deactivating
+[INFO] [1746086981.724807470] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1746086981.877976800] [lifecycle_manager_localization]: [34m[1mCleaning up amcl[0m[0m
+[INFO] [1746086981.879444012] [amcl]: Cleaning up
+[INFO] [1746086982.004776327] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[INFO] [1746086982.015414162] [bt_navigator]: Deactivating
+[WARN] [1746086982.015687790] [bt_navigator]: [navigate_to_pose] [ActionServer] Requested to deactivate server but goal is still executing. Should check if action server is running before deactivating.
+[ERROR] [1746086982.060171025] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for wait in node halt!
+[WARN] [1746086982.060800428] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[INFO] [1746086982.067329939] [bt_navigator]: Goal canceled
+[WARN] [1746086982.067583326] [bt_navigator]: [navigate_to_pose] [ActionServer] Stopping the thread per request.
+[INFO] [1746086982.068316099] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1746086982.196297100] [behavior_server]: Canceling wait
+[INFO] [1746086982.198443308] [behavior_server]: [wait] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1746086982.402546402] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[INFO] [1746086982.420320763] [behavior_server]: Deactivating
+[INFO] [1746086982.420679464] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1746086982.537407467] [lifecycle_manager_localization]: [34m[1mCleaning up map_server[0m[0m
+[INFO] [1746086982.539776192] [map_server]: Cleaning up
+[INFO] [1746086982.601301774] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[INFO] [1746086982.602768264] [planner_server]: Deactivating
+[INFO] [1746086982.604701788] [global_costmap.global_costmap]: Deactivating
+[INFO] [1746086982.651760542] [lifecycle_manager_localization]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1746086982.711546692] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1746086982.711814597] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1746086982.712463630] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746086982.334 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746086982.809540767] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746086982.410 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746086982.852409179] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[INFO] [1746086982.854044464] [smoother_server]: Deactivating
+[INFO] [1746086982.854774181] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1746086982.881384278] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746086982.501 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746086982.998708537] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[INFO] [1746086983.000208675] [controller_server]: Deactivating
+[INFO] [1746086983.000712319] [local_costmap.local_costmap]: Deactivating
+[INFO] [1746086983.203248091] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1746086983.343386768] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[INFO] [1746086983.344747481] [velocity_smoother]: Cleaning up
+[INFO] [1746086983.384927393] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[INFO] [1746086983.385978960] [waypoint_follower]: Cleaning up
+[INFO] [1746086983.605342432] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[INFO] [1746086983.610054993] [bt_navigator]: Cleaning up
+[INFO] [1746086985.206142384] [bt_navigator]: Completed Cleaning up
+[INFO] [1746086985.207930168] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[INFO] [1746086985.209228048] [behavior_server]: Cleaning up
+[INFO] [1746086985.740239604] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[INFO] [1746086985.741364060] [planner_server]: Cleaning up
+[INFO] [1746086985.905395555] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1746086985.959402114] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1746086985.959938222] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1746086986.096364405] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[INFO] [1746086986.098025320] [smoother_server]: Cleaning up
+[INFO] [1746086986.258817337] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[INFO] [1746086986.259778608] [controller_server]: Cleaning up
+[INFO] [1746086986.334619784] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1746086986.625315122] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1746087025.358977208] [rclcpp]: signal_handler(signum=2)
+[INFO] [1746087025.359382095] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1746087025.359671852] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1746087025.359763110] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1746087025.359856499] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1746087025.359918832] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1746087025.529217670] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1746087025.529500631] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1746087025.529611704] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1746087025.529795592] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1746087025.529903813] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1746087025.584500050] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1746087025.584763566] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1746087025.584863769] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1746087025.584997268] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1746087025.585095083] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1746087025.585219934] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1746087025.585312377] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1746087025.585435302] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1746087025.585528654] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1746087025.585651671] [map_server]: Destroying bond (map_server) to lifecycle manager.

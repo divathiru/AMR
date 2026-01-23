@@ -1,0 +1,47 @@
+1743490919.2239335 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-01-07-01-59-220474-raspberrypi-3017
+1743490919.2245300 [INFO] [launch]: Default logging verbosity is set to INFO
+1743490920.7420347 [INFO] [robot_state_publisher-1]: process started with pid [3034]
+1743490920.7436843 [INFO] [pub-2]: process started with pid [3036]
+1743490920.7452629 [INFO] [ydlidar_ros2_driver_node-3]: process started with pid [3038]
+1743490920.7465189 [INFO] [static_transform_publisher-4]: process started with pid [3040]
+1743490920.7477655 [INFO] [joint_state_publisher-5]: process started with pid [3044]
+1743490920.7491138 [INFO] [amr_camera_node-6]: process started with pid [3048]
+1743490920.9108572 [static_transform_publisher-4] [WARN] [1743490920.909575552] []: Old-style arguments are deprecated; see --help for new-style arguments
+1743490921.2636316 [static_transform_publisher-4] [INFO] [1743490921.262595900] [lidar_transform_publisher]: Spinning until stopped - publishing transform
+1743490921.2654877 [static_transform_publisher-4] translation: ('0.160000', '0.000000', '0.050000')
+1743490921.2672219 [static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+1743490921.2707705 [static_transform_publisher-4] from 'base_footprint' to 'lidar_link'
+1743490923.2259078 [joint_state_publisher-5] [INFO] [1743490923.224581518] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1743490930.7570267 [INFO] [webserver_pub-7]: process started with pid [3169]
+1743490943.6197729 [INFO] [component_container_isolated-8]: process started with pid [3279]
+1743490943.6227121 [INFO] [amcl-9]: process started with pid [3281]
+1743490943.6262608 [INFO] [static_transform_publisher-10]: process started with pid [3283]
+1743490944.6459668 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1743490945.1559470 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1743490945.2862444 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+1743490947.0245197 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1743490947.5799797 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
+1743490948.3461678 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1743490949.1186728 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1743490950.2223914 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1743490950.4291461 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1743490950.5822730 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1743490950.7554388 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+1743490950.7637382 [INFO] [waypoint_follower-11]: process started with pid [3411]
+1743490972.1575928 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1743490973.1922209 [INFO] [static_transform_publisher-4]: process has finished cleanly [pid 3040]
+1743490973.2185760 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 3034]
+1743490973.2199199 [INFO] [static_transform_publisher-10]: process has finished cleanly [pid 3283]
+1743490973.2249365 [INFO] [amcl-9]: process has finished cleanly [pid 3281]
+1743490973.2324505 [static_transform_publisher-4] [INFO] [1743490972.060694206] [rclcpp]: signal_handler(signum=2)
+1743490973.3387563 [INFO] [joint_state_publisher-5]: process has finished cleanly [pid 3044]
+1743490973.6483843 [INFO] [ydlidar_ros2_driver_node-3]: process has finished cleanly [pid 3038]
+1743490973.6516159 [ERROR] [waypoint_follower-11]: process has died [pid 3411, exit code -2, cmd '/home/amr/amr_ws/install/amr_navigation/lib/amr_navigation/waypoint_follower --ros-args -r __node:=waypoint_follower'].
+1743490974.2210035 [ERROR] [pub-2]: process has died [pid 3036, exit code 1, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/pub --ros-args -r __node:=arduino_robot_controller --params-file /tmp/launch_params_0vgzu5ie'].
+1743490974.9358768 [ERROR] [amr_camera_node-6]: process has died [pid 3048, exit code 1, cmd '/home/amr/amr_ws/install/amr_camera/lib/amr_camera/amr_camera_node --ros-args'].
+1743490975.0512240 [ERROR] [webserver_pub-7]: process has died [pid 3169, exit code -2, cmd 'ros2 run amr_web webserver_pub'].
+1743490978.1498153 [ERROR] [component_container_isolated-8]: process[component_container_isolated-8] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1743490978.1551487 [INFO] [component_container_isolated-8]: sending signal 'SIGTERM' to process[component_container_isolated-8]
+1743490983.1540613 [ERROR] [component_container_isolated-8]: process[component_container_isolated-8] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1743490983.1596644 [INFO] [component_container_isolated-8]: sending signal 'SIGKILL' to process[component_container_isolated-8]
+1743490983.1827402 [ERROR] [component_container_isolated-8]: process has died [pid 3279, exit code -9, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_y6jl_6p_ --params-file /tmp/launch_params_ovfk_kf1 -r /tf:=tf -r /tf_static:=tf_static'].

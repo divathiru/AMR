@@ -1,0 +1,52 @@
+1744897574.6231406 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-17-13-46-14-619761-raspberrypi-21777
+1744897574.6237350 [INFO] [launch]: Default logging verbosity is set to INFO
+1744897575.1063476 [INFO] [robot_state_publisher-1]: process started with pid [21782]
+1744897575.1150310 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [21784]
+1744897575.1294096 [INFO] [static_transform_publisher-3]: process started with pid [21786]
+1744897575.1385636 [INFO] [joint_state_publisher-4]: process started with pid [21788]
+1744897575.1451595 [INFO] [diff-5]: process started with pid [21790]
+1744897575.1669126 [INFO] [imucontrol-6]: process started with pid [21797]
+1744897575.2052045 [static_transform_publisher-3] [WARN] [1744897575.067724415] []: Old-style arguments are deprecated; see --help for new-style arguments
+1744897575.8055189 [static_transform_publisher-3] [INFO] [1744897575.803940979] [lidar_transform_publisher]: Spinning until stopped - publishing transform
+1744897575.8087156 [static_transform_publisher-3] translation: ('0.160000', '0.000000', '0.050000')
+1744897575.8160830 [static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+1744897575.8217571 [static_transform_publisher-3] from 'base_footprint' to 'lidar_link'
+1744897576.7125466 [INFO] [ydlidar_ros2_driver_node-2]: process has finished cleanly [pid 21784]
+1744897579.4876518 [joint_state_publisher-4] [INFO] [1744897579.486174167] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1744897580.0495152 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1744897580.1057720 [static_transform_publisher-3] [INFO] [1744897580.048042444] [rclcpp]: signal_handler(signum=2)
+1744897580.1085050 [imucontrol-6] Traceback (most recent call last):
+1744897580.1097560 [imucontrol-6]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1744897580.1113498 [imucontrol-6]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'imucontrol')())
+1744897580.1122115 [imucontrol-6]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/imucontrol.py", line 305, in main
+1744897580.1160324 [imucontrol-6]     robot_controller_node = RobotControllerNode()
+1744897580.1177347 [imucontrol-6]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/imucontrol.py", line 18, in __init__
+1744897580.1197298 [imucontrol-6]     super().__init__('robot_controller_node')
+1744897580.1214831 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 199, in __init__
+1744897580.1258013 [imucontrol-6]     self._parameter_event_publisher = self.create_publisher(
+1744897580.1276085 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1293, in create_publisher
+1744897580.1292598 [imucontrol-6]     publisher_object = _rclpy.Publisher(
+1744897580.1310201 [imucontrol-6] KeyboardInterrupt
+1744897580.1845152 [diff-5] Traceback (most recent call last):
+1744897580.1989121 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 175, in __init__
+1744897580.2134466 [diff-5]     self.__node = _rclpy.Node(
+1744897580.2149692 [diff-5] rclpy._rclpy_pybind11.RCLError: error creating node: the given context is not valid, either rcl_init() was not called or rcl_shutdown() was called., at ./src/rcl/guard_condition.c:67
+1744897580.2163107 [diff-5] 
+1744897580.2288525 [diff-5] During handling of the above exception, another exception occurred:
+1744897580.2345791 [diff-5] 
+1744897580.2371905 [diff-5] Traceback (most recent call last):
+1744897580.2394335 [diff-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1744897580.2491906 [diff-5]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'diff')())
+1744897580.2509344 [diff-5]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/diff.py", line 178, in main
+1744897580.2529497 [diff-5]     diff_tf = DiffTf()
+1744897580.2551277 [diff-5]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/diff.py", line 25, in __init__
+1744897580.2570987 [diff-5]     super().__init__("diff_tf")
+1744897580.2590494 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 175, in __init__
+1744897580.2607589 [diff-5]     self.__node = _rclpy.Node(
+1744897580.2624059 [diff-5] KeyboardInterrupt
+1744897580.3262897 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1744897580.3440559 [ERROR] [static_transform_publisher-3]: process has died [pid 21786, exit code -2, cmd '/opt/ros/humble/lib/tf2_ros/static_transform_publisher 0.16 0 0.05 0 0 0 base_footprint lidar_link --ros-args -r __node:=lidar_transform_publisher'].
+1744897580.3634369 [ERROR] [diff-5]: process has died [pid 21790, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1744897580.3652351 [ERROR] [joint_state_publisher-4]: process has died [pid 21788, exit code -2, cmd '/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher --params-file /tmp/launch_params_72x2o17q'].
+1744897580.3667054 [ERROR] [imucontrol-6]: process has died [pid 21797, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].
+1744897580.4906836 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 21782]

@@ -1,0 +1,1111 @@
+[INFO] [1744109218.377730044] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1744109218.463619339] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1744109218.465797547] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1744109218.467830406] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1744109218.468768884] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1744109218.770642479] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109218.770842326] [map_server]: Creating
+[INFO] [1744109218.773211473] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1744109218.791380450] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1744109218.791536002] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1744109219.021918145] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109219.063261924] [controller_server]: Creating controller server
+[INFO] [1744109219.261698252] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109219.265484366] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1744109219.324134604] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1744109219.333979371] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1744109219.334132793] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1744109219.514441107] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109219.537432858] [amcl]: Creating
+[INFO] [1744109219.598077530] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1744109219.602926285] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1744109219.603051764] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1744109219.790174861] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109219.815697996] [smoother_server]: Creating smoother server
+[INFO] [1744109219.876492739] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1744109219.879599887] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744109219.879724699] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744109220.159791906] [lifecycle_manager_localization]: Creating
+[INFO] [1744109220.210232080] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1744109220.213283156] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1744109220.213481206] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1744109220.214734825] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1744109223.333153024] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1744109223.333582977] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1744109223.337273593] [map_server]: Configuring
+[INFO] [1744109223.337562864] [map_io]: Loading yaml file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/amr_map.yaml
+[INFO] [1744109223.338434084] [map_io]: resolution: 0.05
+[INFO] [1744109223.338582451] [map_io]: origin[0]: -0.477
+[INFO] [1744109223.338608691] [map_io]: origin[1]: -1.27
+[INFO] [1744109223.338630839] [map_io]: origin[2]: 0
+[INFO] [1744109223.338653116] [map_io]: free_thresh: 0.25
+[INFO] [1744109223.338675412] [map_io]: occupied_thresh: 0.65
+[INFO] [1744109223.338704596] [map_io]: mode: trinary
+[INFO] [1744109223.338728688] [map_io]: negate: 0
+[INFO] [1744109223.339435597] [map_io]: Loading image_file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/amr_map.pgm
+[INFO] [1744109223.343699385] [map_io]: Read map /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/amr_map.pgm: 147 X 73 map @ 0.05 m/cell
+[INFO] [1744109224.950846796] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1744109224.956033913] [amcl]: Configuring
+[INFO] [1744109224.956812858] [amcl]: initTransforms
+[INFO] [1744109225.751033992] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1744109225.752820876] [map_server]: Activating
+[INFO] [1744109225.754512798] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1744109225.789008647] [amcl]: initPubSub
+[INFO] [1744109225.818395247] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109225.870744321] [planner_server]: Creating
+[INFO] [1744109225.982254529] [amcl]: Subscribed to map topic.
+[INFO] [1744109226.080776157] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1744109226.081043521] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1744109226.186064790] [amcl]: Received a 147 X 73 map @ 0.050 m/pix
+[INFO] [1744109226.191229205] [amcl]: Activating
+[INFO] [1744109226.191553012] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1744109226.376874101] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1744109226.377334923] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1744109226.377481457] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1744109226.666135689] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109225.730 for reason 'discarding message because the queue is full'
+[INFO] [1744109226.672905750] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109226.682857218] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1744109226.755453479] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109225.814 for reason 'discarding message because the queue is full'
+[INFO] [1744109226.831551508] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109225.906 for reason 'discarding message because the queue is full'
+[INFO] [1744109226.916292444] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1744109226.916906522] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109225.991 for reason 'discarding message because the queue is full'
+[INFO] [1744109226.945880798] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1744109226.946026850] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1744109227.000632797] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.068 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.085967459] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.153 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.163671710] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109227.168940141] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.245 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.218507725] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1744109227.226130711] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1744109227.226298022] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1744109227.251054880] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.322 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.335822427] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.405 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.422265341] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.490 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.430696863] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109227.430940154] [bt_navigator]: Creating
+[INFO] [1744109227.445826097] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1744109227.448094062] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1744109227.448226929] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1744109227.503626172] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.574 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.588854966] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.659 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.602691898] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109227.606174334] [waypoint_follower]: Creating
+[INFO] [1744109227.626166934] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1744109227.629061699] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1744109227.629213195] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1744109227.674255053] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.744 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.757765037] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.828 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.804439190] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744109227.817429308] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744109227.817726690] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744109227.845585937] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.912 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.925975310] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109226.996 for reason 'discarding message because the queue is full'
+[INFO] [1744109227.990225879] [lifecycle_manager_navigation]: Creating
+[INFO] [1744109228.017704969] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.081 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.051363912] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1744109228.095029359] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.165 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.179459265] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.249 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.243889831] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1744109228.244062623] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1744109228.244943454] [controller_server]: Configuring controller interface
+[INFO] [1744109228.248467648] [controller_server]: getting goal checker plugins..
+[INFO] [1744109228.251153418] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1744109228.252863211] [local_costmap.local_costmap]: Configuring
+[INFO] [1744109228.264202757] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.334 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.340563022] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1744109228.350480361] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.418 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.366702198] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1744109228.413254577] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1744109228.413407943] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1744109228.432182128] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1744109228.433540818] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.503 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.513941635] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1744109228.514105316] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1744109228.517228613] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.588 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.536788334] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[ERROR] [1744109228.586136461] [local_costmap.local_costmap]: The configured inflation radius (0.100) is smaller than the computed inscribed radius (0.108) of your footprint, it is highly recommended to set inflation radius to be at least as big as the inscribed radius to avoid collisions
+[INFO] [1744109228.601977975] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.672 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.638161210] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1744109228.649777823] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1744109228.660166373] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1744109228.674564717] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1744109228.689315646] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.756 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.716231397] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1744109228.775511936] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.841 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.854835760] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109227.925 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.939318147] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.010 for reason 'discarding message because the queue is full'
+[INFO] [1744109228.950079522] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1744109228.964760137] [controller_server]: Critic plugin initialized
+[INFO] [1744109228.971572475] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1744109228.989907522] [controller_server]: Critic plugin initialized
+[INFO] [1744109228.998561854] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1744109229.010960264] [controller_server]: Critic plugin initialized
+[INFO] [1744109229.017000695] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1744109229.025788190] [controller_server]: Critic plugin initialized
+[INFO] [1744109229.030725536] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1744109229.032485532] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.094 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.039387628] [controller_server]: Critic plugin initialized
+[INFO] [1744109229.042497980] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1744109229.046147486] [controller_server]: Critic plugin initialized
+[INFO] [1744109229.051112905] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1744109229.062998327] [controller_server]: Critic plugin initialized
+[INFO] [1744109229.063332912] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1744109229.116271676] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.178 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.154737616] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1744109229.155697538] [smoother_server]: Configuring smoother server
+[INFO] [1744109229.193190150] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.263 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.241447951] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1744109229.259899217] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1744109229.281374949] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.347 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.332054619] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1744109229.333072076] [planner_server]: Configuring
+[INFO] [1744109229.333343051] [global_costmap.global_costmap]: Configuring
+[INFO] [1744109229.361885153] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.432 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.387327920] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1744109229.415209278] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1744109229.424239286] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1744109229.425471072] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1744109229.445924865] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.516 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.451299719] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1744109229.521560332] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1744109229.523391066] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1744109229.530618488] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.600 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.561448646] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1744109229.614736291] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.685 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.646577999] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1744109229.646734403] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1744109229.669593750] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1744109229.702268013] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.769 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.770068332] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 73 at 0.050000 m/pix
+[INFO] [1744109229.775631293] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1744109229.782210100] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1744109229.791177925] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.854 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.808975892] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1744109229.875406873] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109228.938 for reason 'discarding message because the queue is full'
+[INFO] [1744109229.927820502] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1744109229.928694222] [behavior_server]: Configuring
+[INFO] [1744109229.952264200] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.030 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.013069648] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1744109230.018387226] [behavior_server]: Configuring spin
+[INFO] [1744109230.037602789] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.114 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.122025123] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.191 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.149371252] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1744109230.153362936] [behavior_server]: Configuring backup
+[INFO] [1744109230.207619169] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.276 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.258672441] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1744109230.262149451] [behavior_server]: Configuring drive_on_heading
+[INFO] [1744109230.300680816] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.360 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.343554411] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1744109230.348303724] [behavior_server]: Configuring wait
+[INFO] [1744109230.374564047] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.445 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.415058143] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1744109230.416084044] [bt_navigator]: Configuring
+[INFO] [1744109230.459455906] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.529 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.543123090] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.613 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.630496668] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.698 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.711927535] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.790 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.851279956] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.874 for reason 'discarding message because the queue is full'
+[INFO] [1744109230.880779794] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109229.951 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.020631221] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.036 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.049640404] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.120 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.141261401] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.204 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.228935583] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.296 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.345063313] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.373 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.426282167] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.458 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.557023255] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.542 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.732053145] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.626 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.802572827] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.711 for reason 'discarding message because the queue is full'
+[INFO] [1744109231.972364767] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.796 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.073501520] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.880 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.545466248] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109230.964 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.546326079] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.049 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.547166096] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.134 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.548089148] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.217 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.549943864] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.321 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.570426638] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.387 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.610151012] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.471 for reason 'discarding message because the queue is full'
+[INFO] [1744109232.939401694] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.556 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.112749329] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.640 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.233006925] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.724 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.238925544] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.809 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.423940829] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.896 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.496677921] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109231.978 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.541307141] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.062 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.574737664] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.147 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.641707078] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.231 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.663677613] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.316 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.748994371] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.406 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.835475933] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.484 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.844346983] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.569 for reason 'discarding message because the queue is full'
+[INFO] [1744109233.901041269] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.654 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.181625272] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.738 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.277011939] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.826 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.353033509] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109232.910 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.382773268] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.028 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.388640518] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.080 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.406320784] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.161 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.445387637] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.246 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.460250396] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.329 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.486328908] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.421 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.551714008] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.499 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.588160070] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.582 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.598504566] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.669 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.681689152] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.751 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.765799419] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.843 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.849189111] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109233.920 for reason 'discarding message because the queue is full'
+[INFO] [1744109234.936993291] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.005 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.025815724] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.088 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.103057284] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.173 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.187037240] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.257 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.271403261] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.342 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.363408341] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.426 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.440309705] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.511 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.525039014] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.595 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.609120300] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.679 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.696461288] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.764 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.779588504] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.848 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.866537427] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109234.932 for reason 'discarding message because the queue is full'
+[INFO] [1744109235.951162979] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.025 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.031775903] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1744109236.036426441] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.101 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.038546206] [waypoint_follower]: Configuring
+[INFO] [1744109236.118069341] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.186 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.209456325] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.270 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.285787388] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.362 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.347693052] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1744109236.380025916] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1744109236.381458753] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.439 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.381729746] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1744109236.455901027] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.524 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.548691886] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.608 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.559386818] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1744109236.562054884] [controller_server]: Activating
+[INFO] [1744109236.562427801] [local_costmap.local_costmap]: Activating
+[INFO] [1744109236.562959696] [local_costmap.local_costmap]: Checking transform
+[INFO] [1744109236.563690456] [local_costmap.local_costmap]: start
+[INFO] [1744109236.624668457] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.692 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.709792201] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.777 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.792700867] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.861 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.804053080] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1744109236.878304877] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109235.946 for reason 'discarding message because the queue is full'
+[INFO] [1744109236.951342870] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1744109236.951593142] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1744109236.952864593] [smoother_server]: Activating
+[INFO] [1744109236.953163642] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1744109236.970787169] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.030 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.048357018] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.115 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.125955847] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1744109237.126205045] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1744109237.127437831] [planner_server]: Activating
+[INFO] [1744109237.127755323] [global_costmap.global_costmap]: Activating
+[INFO] [1744109237.127875042] [global_costmap.global_costmap]: Checking transform
+[INFO] [1744109237.128665468] [global_costmap.global_costmap]: start
+[INFO] [1744109237.139821223] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.207 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.216431316] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.283 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.305799997] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.368 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.386764950] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.453 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.467590240] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.544 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.551915447] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.621 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.635860127] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.706 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.719937451] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.790 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.811988327] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.875 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.888989078] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.967 for reason 'discarding message because the queue is full'
+[INFO] [1744109237.981074213] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.044 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.058480528] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.135 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.142087549] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.212 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.181327898] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1744109238.193189913] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1744109238.228353025] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.297 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.310859424] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.381 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.318617981] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1744109238.318794421] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1744109238.319652882] [behavior_server]: Activating
+[INFO] [1744109238.319777083] [behavior_server]: Activating spin
+[INFO] [1744109238.319881025] [behavior_server]: Activating backup
+[INFO] [1744109238.319949042] [behavior_server]: Activating drive_on_heading
+[INFO] [1744109238.320006059] [behavior_server]: Activating wait
+[INFO] [1744109238.320070965] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1744109238.395757729] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.465 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.451414689] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1744109238.451566000] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1744109238.452362296] [bt_navigator]: Activating
+[INFO] [1744109238.480135509] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.550 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.564584454] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.634 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.648947346] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.719 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.738390025] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.810 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.818075435] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.887 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.908910210] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.979 for reason 'discarding message because the queue is full'
+[INFO] [1744109238.987421129] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.056 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.070878635] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.141 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.155541205] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.225 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.213374873] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1744109239.251459268] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.309 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.324377561] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.394 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.343236151] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1744109239.343390462] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1744109239.345827627] [waypoint_follower]: Activating
+[INFO] [1744109239.346037603] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1744109239.409437232] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.478 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.472116971] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1744109239.472304800] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1744109239.473622750] [velocity_smoother]: Activating
+[INFO] [1744109239.473891095] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1744109239.493274766] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.563 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.577877115] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.647 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.611285676] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1744109239.611436969] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1744109239.611492449] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1744109239.661773500] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.731 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.758813258] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.816 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.838361634] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.901 for reason 'discarding message because the queue is full'
+[INFO] [1744109239.920108570] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.985 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.007374615] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.069 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.086348209] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.154 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.170292629] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.238 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.252903378] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.322 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.336856594] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.407 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.421669457] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.491 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.506305509] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.576 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.590493794] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.660 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.674941555] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.745 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.758822143] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.836 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.846056467] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.544 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.847010649] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.914 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.927760237] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.621 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.928144487] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.005 for reason 'discarding message because the queue is full'
+[INFO] [1744109240.928945043] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.621 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.020300788] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.082 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.020438173] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.706 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.020892218] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.706 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.099116459] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.790 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.099446433] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.167 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.100850715] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.790 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.180776601] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.875 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.181212479] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.251 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.181698912] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.875 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.266084748] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.967 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.267258572] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109236.967 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.269423354] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.335 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.350479140] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.044 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.351273473] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.044 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.350496658] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.044 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.353043542] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.420 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.434587945] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.135 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.435746677] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.135 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.436025819] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.504 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.434650925] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.135 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.441860884] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.135 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.518866062] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.212 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.519383957] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.589 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.520116643] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.212 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.520997493] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.212 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.521484370] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.212 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.604858341] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.297 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.606758870] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.297 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.607266562] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.673 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.607275136] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.297 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.606758852] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.297 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.687612124] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.381 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.687612290] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.381 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.687929468] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.757 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.689091237] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.381 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.689090237] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.381 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.779346638] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.465 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.779346656] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.465 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.779687241] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.842 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.780661829] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.465 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.780716309] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.465 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.856697825] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.550 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.857237146] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.926 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.857993406] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.550 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.856698029] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.550 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.861245014] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.550 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.941037088] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.634 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.941037570] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.634 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.941446523] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.019 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.942525072] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.634 for reason 'discarding message because the queue is full'
+[INFO] [1744109241.942525053] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.634 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.025425480] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.719 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.025848766] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.095 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.025425721] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.719 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.027041979] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.719 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.028498315] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.719 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.109690264] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.810 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.109749799] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.810 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.110055218] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.180 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.111044806] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.810 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.111299300] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.810 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.195033522] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.887 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.198580401] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.887 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.198891819] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.264 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.199980960] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.887 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.200962456] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.887 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.278304588] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.979 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.278305551] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.979 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.278896185] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.348 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.279675093] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.979 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.279680833] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109237.979 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.362992973] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.056 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.363308039] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.362993084] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.056 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.365684705] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.056 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.367267446] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.056 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.447450881] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.141 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.447910630] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.449045344] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.141 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.447451030] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.141 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.450579530] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.141 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.532031824] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.225 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.532450203] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.225 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.532941599] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.225 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.533441791] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.225 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.535279451] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.602 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.616240813] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.309 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.616241183] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.309 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.616772485] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.686 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.618023474] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.309 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.618112491] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.309 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.701281245] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.394 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.701751419] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.778 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.703060573] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.394 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.701331521] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.394 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.705622142] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.394 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.785029189] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.478 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.785181944] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.855 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.786563023] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.478 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.787068363] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.478 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.790695203] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.478 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.869685037] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.563 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.869946975] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.563 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.870094787] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.940 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.870327411] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.563 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.870994691] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.563 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.953676086] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.647 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.954022856] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.647 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.954842874] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.647 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.955104738] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.647 for reason 'discarding message because the queue is full'
+[INFO] [1744109242.956890084] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.024 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.041012501] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.731 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.041696966] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.731 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.044811337] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.108 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.044933464] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.731 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.048854019] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.731 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.122512424] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.816 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.122766363] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.193 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.122512572] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.816 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.123943890] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.816 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.124322715] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.816 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.207112959] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.901 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.207248475] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.277 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.208314968] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.901 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.211546114] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.901 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.212051528] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.901 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.291124545] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.985 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.291124601] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.985 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.291276931] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.361 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.292735007] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.985 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.292735378] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109238.985 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.375837541] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.069 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.376128645] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.069 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.377188286] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.069 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.378945745] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.069 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.384943529] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.446 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.460138879] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.154 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.461286537] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.530 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.461387220] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.154 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.460138990] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.154 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.465020375] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.154 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.546602333] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.238 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.546779033] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.615 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.548118186] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.238 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.550330967] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.238 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.550762364] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.238 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.628842628] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.322 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.629557537] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.699 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.630106172] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.322 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.631952443] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.322 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.632571243] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.322 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.714968719] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.407 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.715638277] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.407 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.716934358] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.784 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.720080765] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.407 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.720589197] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.407 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.798058864] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.491 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.798437244] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.491 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.799380277] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.868 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.807984333] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.491 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.808468284] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.491 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.882174096] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.576 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.883242107] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.576 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.885318614] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.952 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.882177559] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.576 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.890024854] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.576 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.966898332] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.660 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.967333025] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.660 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.967911289] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.660 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.968489609] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.660 for reason 'discarding message because the queue is full'
+[INFO] [1744109243.970828924] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.037 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.052189943] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.121 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.052373772] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.745 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.052860871] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.745 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.054329874] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.745 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.054915230] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.745 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.135590303] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.836 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.135590451] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.836 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.135780428] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.206 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.137452499] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.836 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.137613181] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.836 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.220038342] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.914 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.221098557] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.290 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.221717394] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.914 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.224855042] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.914 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.234249839] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109239.914 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.304442085] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.374 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.304442326] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.005 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.305151809] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.005 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.305619909] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.005 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.306206914] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.005 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.388395247] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.082 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.388395284] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.082 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.388451245] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.459 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.390158798] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.082 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.390259925] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.082 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.480569658] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.167 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.481004833] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.543 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.480570343] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.167 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.482259915] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.167 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.483748972] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.167 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.557857866] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.251 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.558109749] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.627 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.557858922] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.251 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.561760700] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.251 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.562355316] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.251 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.642227426] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.335 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.644130918] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.335 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.642281684] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.335 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.648778400] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.335 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.642527011] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.712 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.726329528] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.420 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.726330787] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.420 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.726622206] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.796 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.728363258] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.420 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.728473922] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.420 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.811372979] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.504 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.811682231] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.504 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.812209829] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.504 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.813384246] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.504 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.811386978] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.881 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.895983347] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.589 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.897382055] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.965 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.897445035] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.589 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.898304070] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.589 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.898526287] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.589 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.979795568] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.673 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.981087426] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.049 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.981766040] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.673 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.979836974] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.673 for reason 'discarding message because the queue is full'
+[INFO] [1744109244.985390546] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.673 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.064267124] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.757 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.067501789] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.757 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.064675485] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.757 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.065228657] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.134 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.069555036] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.757 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.148812772] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.842 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.148813643] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.842 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.148964546] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.218 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.150968999] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.842 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.154107203] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.842 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.240271812] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.926 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.240277275] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.926 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.240363754] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.303 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.242379669] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.926 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.242379873] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109240.926 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.324958197] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.019 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.324958216] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.019 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.327077888] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.019 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.327169756] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.019 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.325040121] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.387 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.402399291] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.095 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.402989573] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.472 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.402444456] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.095 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.406496231] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.095 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.404539092] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.095 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.486345101] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.556 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.486349564] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.180 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.486349619] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.180 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.489031204] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.180 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.489556117] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.180 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.578414145] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.264 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.579024538] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.640 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.578560197] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.264 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.580216158] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.264 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.583058350] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.264 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.662519914] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.348 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.662520099] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.348 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.662552876] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.725 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.664846451] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.348 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.664846470] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.348 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.739354189] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.739452594] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.739638960] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.809 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.741683133] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.741683967] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.823933780] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.823947854] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.894 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.824555765] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.839623686] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.837548921] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.908370115] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.978 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.908813494] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.602 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.909269965] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.602 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.910543508] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.602 for reason 'discarding message because the queue is full'
+[INFO] [1744109245.911205419] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.602 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.000314940] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.686 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.000314996] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.686 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.000415067] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.062 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.002751179] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.686 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.003270259] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.686 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.077601889] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.778 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.079678599] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.778 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.077602111] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.778 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.082731749] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.778 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.077727942] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.147 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.161744195] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.855 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.161744343] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.855 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.161904580] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.239 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.164560184] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.855 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.164563628] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.855 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.246177142] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.940 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.246832885] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.940 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.247530684] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.940 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.248421737] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109241.940 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.249501526] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.323 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.331268758] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.400 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.331820726] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.024 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.332442712] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.024 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.332032555] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.024 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.333745551] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.024 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.415006314] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.485 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.415239957] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.108 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.415905552] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.108 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.415239957] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.108 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.417864154] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.108 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.499580406] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.193 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.499580461] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.193 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.499736494] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.577 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.502501688] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.193 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.504363755] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.193 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.583449014] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.277 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.583449069] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.277 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.583596010] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.661 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.586219263] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.277 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.588117941] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.277 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.667805963] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.361 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.670190925] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.361 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.670443363] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.361 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.670861779] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.361 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.667943256] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.738 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.753006947] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.446 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.753007095] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.446 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.757031574] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.446 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.753142129] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.822 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.762881084] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.446 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.837496633] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.530 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.837949345] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.907 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.840247883] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.530 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.840899201] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.530 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.844019849] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.530 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.928373539] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.615 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.929329960] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.615 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.931068753] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.615 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.932362166] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.615 for reason 'discarding message because the queue is full'
+[INFO] [1744109246.928374909] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.998 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.005596026] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.699 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.007770808] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.699 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.009374067] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.699 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.009881629] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.699 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.013050480] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.075 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.089697555] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.160 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.089706759] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.784 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.089703759] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.784 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.092573043] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.784 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.093835124] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.784 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.174692841] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.868 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.174693230] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.868 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.174988537] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.244 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.179970846] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.868 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.182399344] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.868 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.259363301] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.328 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.259593073] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.952 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.259988175] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.952 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.260826896] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.952 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.262316601] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109242.952 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.342751643] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.037 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.342775605] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.037 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.345176696] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.413 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.346452574] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.037 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.354115929] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.037 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.435155068] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.121 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.436815417] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.497 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.437506679] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.121 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.438924386] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.121 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.437519586] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.121 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.519253467] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.206 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.520005227] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.582 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.520354163] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.206 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.521259568] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.206 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.522033309] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.206 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.597935495] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.290 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.599256537] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.290 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.604053072] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.666 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.609920174] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.290 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.613530644] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.290 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.680677185] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.750 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.680683870] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.374 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.680683259] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.374 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.683568506] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.374 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.683620468] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.374 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.765398144] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.459 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.765828282] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.459 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.768418350] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.459 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.769217591] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.835 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.774590815] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.459 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.849496506] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.927 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.849501321] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.543 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.849509376] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.543 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.852604692] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.543 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.852604914] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.543 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.935259903] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.004 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.935265403] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.627 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.935265274] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.627 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.943642261] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.627 for reason 'discarding message because the queue is full'
+[INFO] [1744109247.948261059] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.627 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.018240311] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.712 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.018493564] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.712 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.021068262] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.712 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.018339438] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.088 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.021752690] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.712 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.103235004] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.796 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.103240929] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.796 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.104002634] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.173 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.106720532] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.796 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.107507606] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.796 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.186726529] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.881 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.186997578] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.257 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.187475066] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.881 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.189604942] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.881 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.190709620] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.881 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.272669847] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.965 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.272906045] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.965 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.275778052] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.965 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.279774087] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.341 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.280871264] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109243.965 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.356124188] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.049 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.356467032] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.049 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.360382347] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.361067534] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.049 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.361295269] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.049 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.440119868] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.440124534] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.134 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.440124293] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.134 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.443116556] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.134 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.446152743] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.134 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.524910029] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.218 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.525381758] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.595 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.525414017] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.218 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.526986591] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.218 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.527912717] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.218 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.609188998] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.303 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.609191053] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.303 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.609275329] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.679 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.612411385] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.303 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.612949446] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.303 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.694440537] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.387 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.694522701] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.387 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.701292541] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.763 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.701668014] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.387 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.703076425] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.387 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.782084704] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.472 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.782084852] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.472 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.784491129] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.848 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.784926989] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.472 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.787868252] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.472 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.863399947] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.556 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.863482038] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.932 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.864140652] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.556 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.865486120] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.556 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.872969480] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.556 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.946813530] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.640 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.946813733] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.640 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.946941415] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.016 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.949870605] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.640 for reason 'discarding message because the queue is full'
+[INFO] [1744109248.952395953] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.640 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.032811921] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.101 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.035913051] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.725 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.036663089] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.725 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.041137020] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.725 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.043656016] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.725 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.116003824] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.809 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.116431795] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.185 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.116675049] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.809 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.117415661] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.809 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.119167656] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.809 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.199883340] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.270 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.199916950] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.894 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.200013077] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.894 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.203321647] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.894 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.203877930] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.894 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.284191586] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.354 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.284239066] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.978 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.284239215] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.978 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.287690337] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.978 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.297526345] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109244.978 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.369094504] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.062 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.369723489] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.438 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.373379865] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.062 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.378309675] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.062 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.378998677] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.062 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.454231749] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.523 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.454763329] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.147 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.454357561] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.147 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.460960942] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.147 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.462540534] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.147 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.537863956] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.607 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.537867826] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.239 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.537879585] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.239 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.541499277] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.239 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.542778358] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.239 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.622355217] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.692 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.622558286] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.323 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.622558212] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.323 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.626439176] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.323 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.626441675] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.323 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.706516429] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.776 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.706750739] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.400 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.710004069] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.400 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.710986379] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.400 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.715833968] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.400 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.790683735] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.860 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.790688420] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.485 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.790736160] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.485 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.794490997] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.485 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.801518127] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.485 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.875569042] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.577 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.876194360] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.577 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.877039044] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.577 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.877987670] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.945 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.878871334] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.577 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.959556296] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.030 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.959599573] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.661 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.959623091] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.661 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.963676865] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.661 for reason 'discarding message because the queue is full'
+[INFO] [1744109249.966417004] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.661 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.046240727] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.738 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.046240912] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.738 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.063585243] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.114 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.064701735] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.738 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.074730572] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.738 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.128383395] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.198 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.130485475] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.822 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.131132589] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.822 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.128499115] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.822 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.138881165] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.822 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.212826398] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.282 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.213930372] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.907 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.212963283] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.907 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.217671320] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.907 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.222994213] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.907 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.301171067] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.367 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.301175827] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.998 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.301384322] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.998 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.306860600] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.998 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.313275540] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109245.998 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.382270371] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.452 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.382277371] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.075 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.382280779] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.075 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.387562320] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.075 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.388245193] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.075 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.466550656] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.160 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.467325823] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.536 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.470215532] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.160 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.466668505] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.160 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.475175100] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.160 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.550766460] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.620 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.550771608] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.244 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.557504838] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.244 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.550771478] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.244 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.565553907] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.244 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.642873985] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.705 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.646339662] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.328 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.646871576] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.328 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.647122736] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.328 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.654372435] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.328 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.719380231] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.789 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.719811999] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.413 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.721509810] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.413 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.722984831] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.413 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.731320615] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.413 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.804595604] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.873 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.804602456] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.497 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.806191030] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.497 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.807176580] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.497 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.809281160] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.497 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.888157332] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109249.958 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.888495194] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.582 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.888695652] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.582 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.892310770] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.582 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.892568487] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.582 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.973943395] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.666 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.974909780] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.042 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.975233494] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.666 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.979929753] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.666 for reason 'discarding message because the queue is full'
+[INFO] [1744109250.981366034] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.666 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.057184167] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.127 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.057256054] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.750 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.057336349] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.750 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.061839261] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.750 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.062922550] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.750 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.141248531] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.211 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.141495784] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.835 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.141495988] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.835 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.145007034] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.835 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.146468537] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.835 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.226355499] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.927 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.226486441] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.927 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.227207331] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.296 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.234051558] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.927 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.245656524] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109246.927 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.310386808] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.380 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.310450047] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.004 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.310477491] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.004 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.314303326] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.004 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.316847803] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.004 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.395018454] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.465 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.395387835] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.088 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.397251365] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.088 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.400987332] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.088 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.401593095] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.088 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.479138020] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.549 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.479389218] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.173 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.481426466] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.173 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.482325575] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.173 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.483202165] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.173 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.563598430] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.641 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.563657003] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.257 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.563751223] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.257 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.568582016] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.257 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.580540937] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.257 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.647846956] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.718 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.648048544] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.341 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.648002878] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.341 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.652423126] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.341 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.655616365] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.341 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.733077903] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.802 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.733084848] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.734215691] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.735690953] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.737556260] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.433 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.817219469] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.817861454] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.818799043] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.820438541] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.886 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.821189486] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.517 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.904569255] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.595 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.905180740] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109250.971 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.907287709] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.595 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.911008047] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.595 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.913740075] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.595 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.985838499] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.055 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.986231008] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.679 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.986843512] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.679 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.985996495] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.679 for reason 'discarding message because the queue is full'
+[INFO] [1744109251.991333499] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.679 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.071992388] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.139 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.072314417] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.763 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.072969864] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.763 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.076770663] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.763 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.081839081] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.763 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.155302121] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.848 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.155559578] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.848 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.158300624] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.224 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.161253128] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.848 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.162496580] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.848 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.239925268] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.308 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.239983359] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.932 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.242003070] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.932 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.246198101] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.932 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.251849282] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109247.932 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.335659355] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.016 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.338087594] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.016 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.338579416] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.393 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.342076056] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.016 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.350187493] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.016 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.408469263] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.101 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.408723053] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.101 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.410001394] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.477 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.414034391] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.101 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.422864923] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.101 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.492903785] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.561 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.494139904] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.185 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.497695097] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.185 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.493017819] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.185 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.517448112] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.185 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.576800134] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.270 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.577015295] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.646 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.579280557] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.270 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.579969559] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.270 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.582810436] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.270 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.667073554] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.731 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.671058701] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.354 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.671256011] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.354 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.681921092] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.354 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.683483759] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.354 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.745496089] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.815 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.749345831] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.438 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.750106850] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.438 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.750125868] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.438 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.751541001] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.438 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.841762793] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.523 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.844037499] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.523 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.845026161] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.901 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.848652019] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.523 for reason 'discarding message because the queue is full'
+[INFO] [1744109252.857632974] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.523 for reason 'discarding message because the queue is full'
+[INFO] [1744109253.407064295] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109251.984 for reason 'discarding message because the queue is full'
+[INFO] [1744109253.408417485] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.607 for reason 'discarding message because the queue is full'
+[INFO] [1744109253.417356163] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.607 for reason 'discarding message because the queue is full'
+[INFO] [1744109253.418287900] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1744109252.069 for reason 'discarding message because the queue is full'
+[INFO] [1744109253.413518642] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1744109248.607 for reason 'discarding message because the queue is full'
+[INFO] [1744109253.437046938] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time

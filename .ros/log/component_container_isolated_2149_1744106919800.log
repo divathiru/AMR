@@ -1,0 +1,444 @@
+[INFO] [1744106920.095348507] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1744106920.298040612] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1744106920.300143211] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1744106920.302088722] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1744106920.304041883] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1744106921.898334466] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106921.905523156] [map_server]: Creating
+[INFO] [1744106922.007247952] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1744106922.126534682] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1744106922.127401936] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1744106922.448253018] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106922.745737868] [controller_server]: Creating controller server
+[INFO] [1744106923.015671897] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106923.050807541] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1744106923.254137162] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1744106923.420572113] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1744106923.420727718] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1744106923.577495606] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106923.594313019] [amcl]: Creating
+[INFO] [1744106923.670787806] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1744106923.703573009] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1744106923.703737374] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1744106923.781475444] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106923.793778618] [smoother_server]: Creating smoother server
+[INFO] [1744106923.803428439] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1744106923.817860371] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744106923.818024402] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744106923.936507162] [lifecycle_manager_localization]: Creating
+[INFO] [1744106924.143782523] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1744106924.151462735] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1744106924.169651911] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1744106924.169888207] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1744106924.311660422] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1744106924.314449800] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1744106924.318068593] [map_server]: Configuring
+[INFO] [1744106924.318657897] [map_io]: Loading yaml file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/amr_map.yaml
+[INFO] [1744106924.323796306] [map_io]: resolution: 0.05
+[INFO] [1744106924.323994469] [map_io]: origin[0]: -0.477
+[INFO] [1744106924.324070363] [map_io]: origin[1]: -1.27
+[INFO] [1744106924.324140387] [map_io]: origin[2]: 0
+[INFO] [1744106924.324208800] [map_io]: free_thresh: 0.25
+[INFO] [1744106924.324277157] [map_io]: occupied_thresh: 0.65
+[INFO] [1744106924.324361848] [map_io]: mode: trinary
+[INFO] [1744106924.325145963] [map_io]: negate: 0
+[INFO] [1744106924.374331675] [map_io]: Loading image_file: /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/amr_map.pgm
+[INFO] [1744106924.411049108] [map_io]: Read map /home/amr/amr_ws/install/amr_navigation/share/amr_navigation/config/amr_map.pgm: 147 X 73 map @ 0.05 m/cell
+[INFO] [1744106924.576976637] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106924.607805771] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1744106924.609005659] [amcl]: Configuring
+[INFO] [1744106924.611842411] [amcl]: initTransforms
+[INFO] [1744106924.633626785] [planner_server]: Creating
+[INFO] [1744106924.844653327] [amcl]: initPubSub
+[INFO] [1744106925.169316739] [amcl]: Subscribed to map topic.
+[INFO] [1744106925.610694364] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1744106925.611843468] [map_server]: Activating
+[INFO] [1744106925.613275001] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1744106925.633521228] [amcl]: Received a 147 X 73 map @ 0.050 m/pix
+[INFO] [1744106925.870606092] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106925.880566796] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1744106925.911151588] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1744106925.911627660] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1744106925.913240910] [amcl]: Activating
+[INFO] [1744106925.913554822] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1744106925.946005142] [amcl]: createLaserObject
+[INFO] [1744106926.191667756] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1744106926.191906829] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1744106926.192037005] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1744106926.296313046] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1744106926.364333557] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1744106926.364581298] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1744106926.565068163] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106926.624881002] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1744106926.662119197] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1744106926.662285190] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1744106926.865287202] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106926.865535553] [bt_navigator]: Creating
+[INFO] [1744106926.879690640] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1744106926.896328871] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1744106926.896477085] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1744106927.095531010] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106927.105421679] [waypoint_follower]: Creating
+[INFO] [1744106927.130325180] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1744106927.149200749] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1744106927.150264696] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1744106927.355599133] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1744106927.363873742] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744106927.364011697] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1744106927.517161520] [lifecycle_manager_navigation]: Creating
+[INFO] [1744106927.561741943] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1744106927.754828673] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1744106927.755031261] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1744106927.756373005] [controller_server]: Configuring controller interface
+[INFO] [1744106927.757713138] [controller_server]: getting goal checker plugins..
+[INFO] [1744106927.758673040] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1744106927.758933707] [local_costmap.local_costmap]: Configuring
+[INFO] [1744106927.849536971] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1744106927.927880046] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1744106927.985334426] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1744106927.987783082] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1744106928.016418888] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1744106928.106688499] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1744106928.109227584] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1744106928.122299276] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[ERROR] [1744106928.184134028] [local_costmap.local_costmap]: The configured inflation radius (0.100) is smaller than the computed inscribed radius (0.108) of your footprint, it is highly recommended to set inflation radius to be at least as big as the inscribed radius to avoid collisions
+[INFO] [1744106928.230713620] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1744106928.252593280] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1744106928.268587622] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1744106928.309152163] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1744106928.383328074] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1744106928.583671127] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1744106928.602539929] [controller_server]: Critic plugin initialized
+[INFO] [1744106928.606071268] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1744106928.624487390] [controller_server]: Critic plugin initialized
+[INFO] [1744106928.628246486] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1744106928.636702411] [controller_server]: Critic plugin initialized
+[INFO] [1744106928.641142870] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1744106928.652844837] [controller_server]: Critic plugin initialized
+[INFO] [1744106928.657895894] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1744106928.668442983] [controller_server]: Critic plugin initialized
+[INFO] [1744106928.674240148] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1744106928.683132159] [controller_server]: Critic plugin initialized
+[INFO] [1744106928.688105748] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1744106928.698096150] [controller_server]: Critic plugin initialized
+[INFO] [1744106928.698292386] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1744106928.761785828] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1744106928.762620702] [smoother_server]: Configuring smoother server
+[INFO] [1744106928.850670083] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1744106928.868568724] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1744106928.938747153] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1744106928.939677958] [planner_server]: Configuring
+[INFO] [1744106928.939889251] [global_costmap.global_costmap]: Configuring
+[INFO] [1744106929.017081930] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1744106929.041298072] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1744106929.053861451] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1744106929.054242181] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1744106929.078809198] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1744106929.142277234] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1744106929.142425466] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1744106929.155341296] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1744106929.230411997] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1744106929.230555248] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1744106929.253671721] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1744106929.328090785] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 147 X 73 at 0.050000 m/pix
+[INFO] [1744106929.335016500] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1744106929.335218811] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1744106929.358462756] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1744106929.464154111] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1744106929.465081267] [behavior_server]: Configuring
+[INFO] [1744106929.520532216] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1744106929.532727552] [behavior_server]: Configuring spin
+[INFO] [1744106929.639769963] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1744106929.650715566] [behavior_server]: Configuring backup
+[INFO] [1744106929.735319216] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1744106929.746985886] [behavior_server]: Configuring drive_on_heading
+[INFO] [1744106929.823833117] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1744106929.834367246] [behavior_server]: Configuring wait
+[INFO] [1744106929.896883680] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1744106929.898164693] [bt_navigator]: Configuring
+[INFO] [1744106930.849371106] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1744106930.850387619] [waypoint_follower]: Configuring
+[INFO] [1744106930.974360536] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1744106930.990722968] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1744106930.991767038] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1744106931.061762179] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1744106931.062708723] [controller_server]: Activating
+[INFO] [1744106931.062957962] [local_costmap.local_costmap]: Activating
+[INFO] [1744106931.063051634] [local_costmap.local_costmap]: Checking transform
+[INFO] [1744106931.063421733] [local_costmap.local_costmap]: start
+[INFO] [1744106931.337973960] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1744106931.456839909] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1744106931.457023199] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1744106931.457767766] [smoother_server]: Activating
+[INFO] [1744106931.457938833] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1744106931.581869170] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1744106931.582037848] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1744106931.582838827] [planner_server]: Activating
+[INFO] [1744106931.583199665] [global_costmap.global_costmap]: Activating
+[INFO] [1744106931.583293672] [global_costmap.global_costmap]: Checking transform
+[INFO] [1744106931.583712477] [global_costmap.global_costmap]: start
+[INFO] [1744106932.631140515] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1744106932.642288900] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1744106932.785501035] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1744106932.785655323] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1744106932.786683352] [behavior_server]: Activating
+[INFO] [1744106932.786786544] [behavior_server]: Activating spin
+[INFO] [1744106932.786871272] [behavior_server]: Activating backup
+[INFO] [1744106932.786919015] [behavior_server]: Activating drive_on_heading
+[INFO] [1744106932.786962240] [behavior_server]: Activating wait
+[INFO] [1744106932.787020429] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1744106934.491824942] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1744106934.492131516] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1744106934.495047604] [bt_navigator]: Activating
+[INFO] [1744106939.410777077] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1744106939.617174249] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1744106939.617464321] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1744106939.619673518] [waypoint_follower]: Activating
+[INFO] [1744106939.619964849] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1744106939.928219347] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1744106939.928492917] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1744106939.930219347] [velocity_smoother]: Activating
+[INFO] [1744106939.930583959] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1744106940.208662404] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1744106940.208980218] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1744106940.209110317] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1744106950.591848267] [waypoint_follower]: Received follow waypoint request with 1 waypoints.
+[INFO] [1744106950.711902169] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (1.85, 0.58)
+[WARN] [1744106950.843412644] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106950.844339980] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[INFO] [1744106950.845851916] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1744106950.920743393] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106950.965582620] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.018835749] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.062733650] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.080303748] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.194978802] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.250932437] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.262371997] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.348383834] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.377218447] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.379557806] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.395265547] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.401248912] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.413597195] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.427588326] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.433598248] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.447807685] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.449364103] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.478722497] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.575238095] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.591201421] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.609602017] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106951.637069017] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1744106951.640600426] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[WARN] [1744106951.679670066] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.724876745] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.730075910] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.740042111] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.892310983] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.967728037] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.988064456] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106951.998563643] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.007040386] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.013737441] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.028041349] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.030140547] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.064746020] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.095475868] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.157666540] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106952.188401852] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106953.196710295] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106953.655041637] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106954.388191097] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106955.696809297] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106959.494846057] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106959.856310820] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106960.387183476] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106960.399952542] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106960.407868793] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106960.416931954] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106960.756100105] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106961.598872937] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106961.966877443] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106962.005152605] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106962.498258267] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106962.594230713] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106962.603060944] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106962.614861586] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106965.466592136] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106965.484993725] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106965.566818994] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106965.580238693] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106965.610448951] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106965.794006289] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106965.802808313] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.061155831] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.225848382] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.238654404] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.242965733] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.254449976] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.336659173] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.451907520] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106966.922351258] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106967.601083282] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106967.991854038] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.310794610] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.320476637] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.337774579] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.367992581] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.413697679] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.471434665] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1744106968.476415654] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.524778196] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.572555980] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106968.667954712] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1744106968.799062634] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.107334084] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.151943062] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.429669535] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.451328858] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.477582453] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.512296665] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.561478785] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.562240250] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1744106969.611311126] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.670663556] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.778783391] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.807906341] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.809611869] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106969.882240841] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.008109559] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.009143123] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.013529830] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.014991776] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.017791553] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1744106970.021599449] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.028190436] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.028839916] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.033527632] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.035408366] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.052213657] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.054376640] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.054944081] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.118840271] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.149317161] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.150232463] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.151377604] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.151970990] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.156095283] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.159895642] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.169405483] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.174137755] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.202999307] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.204039315] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.218553806] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106970.464789823] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.482931224] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.483692095] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.500060394] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.500726189] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.559154181] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.571142698] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.572051426] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.572499975] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.595746101] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.596643366] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.609168397] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1744106970.609977474] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.613403008] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.614330032] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.628301638] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.629168828] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.644756736] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.652414325] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.653225513] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.659462268] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.661496951] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.663329999] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.776682873] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.789464022] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.790220468] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.790973802] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.793646465] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.794380428] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.917598689] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.932734882] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.944397891] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.945228449] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106970.946848658] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1744106970.951952903] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1744106970.953536407] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.954324743] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.958016358] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1744106970.958855750] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1744106971.061193331] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.136560526] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.168053272] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.266726300] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.301453276] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.316990430] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.342295574] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.386235803] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.407951651] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.513342999] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.525705387] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1744106971.756318290] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.789804882] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.790013869] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[INFO] [1744106971.790942689] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1744106971.968213161] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106971.976383850] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to global_costmap/clear_entirely_global_costmap.
+[ERROR] [1744106972.006317203] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[INFO] [1744106972.030055364] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[WARN] [1744106972.033811809] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1744106972.048868070] [controller_server]: Goal was canceled. Stopping the robot.
+[INFO] [1744106972.049124780] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1744106972.035251381] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1744106972.132897184] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106972.133651573] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to global_costmap/clear_entirely_global_costmap.
+[WARN] [1744106972.174396876] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106972.196860357] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for spin
+[WARN] [1744106972.214474089] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106972.219898742] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for wait
+[INFO] [1744106972.254150199] [behavior_server]: Running spin
+[INFO] [1744106972.255016073] [behavior_server]: Turning 1.57 for spin behavior.
+[WARN] [1744106972.261307950] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106972.267642366] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for backup
+[INFO] [1744106972.278231832] [behavior_server]: Running wait
+[WARN] [1744106972.296337279] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1744106972.296690991] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[ERROR] [1744106972.299520895] [bt_navigator]: Goal failed
+[INFO] [1744106972.347409449] [waypoint_follower]: Failed to process waypoint 0, mo

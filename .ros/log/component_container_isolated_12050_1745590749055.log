@@ -1,0 +1,878 @@
+[INFO] [1745590751.516476673] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745590751.583395002] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745590751.583640980] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745590751.996144548] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590752.220741734] [controller_server]: Creating controller server
+[INFO] [1745590752.363396161] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590752.371985604] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745590752.400287918] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745590752.474914477] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745590752.475173733] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745590752.475289139] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745590752.475380953] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745590752.613885749] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590752.614284688] [map_server]: Creating
+[INFO] [1745590752.620068964] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1745590752.655792422] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745590752.656040993] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745590752.782703925] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590752.817323675] [smoother_server]: Creating smoother server
+[INFO] [1745590752.827425858] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745590752.845040331] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745590752.845279105] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745590752.965631084] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590752.972034981] [amcl]: Creating
+[INFO] [1745590753.051266701] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1745590753.057775689] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745590753.058017557] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745590753.185250849] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590753.219244032] [planner_server]: Creating
+[INFO] [1745590753.348138118] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590753.358367076] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1745590753.407203324] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745590753.412283479] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745590753.412523791] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745590753.533175484] [lifecycle_manager_localization]: Creating
+[INFO] [1745590753.571400686] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745590753.572772576] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1745590753.609751571] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745590753.610005364] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745590753.649110518] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745590753.649442087] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745590753.650759348] [map_server]: Configuring
+[INFO] [1745590753.651195287] [map_io]: Loading yaml file: /home/amr/amr_ws/install/amr_bringup/share/amr_bringup/maps/amr_map.yaml
+[INFO] [1745590753.656078426] [map_io]: resolution: 0.05
+[INFO] [1745590753.658056567] [map_io]: origin[0]: -1.59
+[INFO] [1745590753.658173269] [map_io]: origin[1]: -7.91
+[INFO] [1745590753.658243583] [map_io]: origin[2]: 0
+[INFO] [1745590753.658311749] [map_io]: free_thresh: 0.25
+[INFO] [1745590753.658380118] [map_io]: occupied_thresh: 0.65
+[INFO] [1745590753.660384425] [map_io]: mode: trinary
+[INFO] [1745590753.660508109] [map_io]: negate: 0
+[ERROR] [1745590753.663351553] [lifecycle_manager_localization]: Failed to change state for node: map_server
+[ERROR] [1745590753.663578513] [lifecycle_manager_localization]: Failed to bring up all requested nodes. Aborting bringup.
+[INFO] [1745590753.666027573] [map_io]: Loading image_file: /home/amr/amr_ws/install/amr_bringup/share/amr_bringup/maps/amr_map.pgm
+[INFO] [1745590753.736450371] [map_io]: Read map /home/amr/amr_ws/install/amr_bringup/share/amr_bringup/maps/amr_map.pgm: 199 X 178 map @ 0.05 m/cell
+[INFO] [1745590753.827628581] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590753.895977684] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1745590753.908232875] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745590753.908477260] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745590754.068490417] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590754.069295591] [bt_navigator]: Creating
+[INFO] [1745590754.089957949] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1745590754.094972661] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745590754.095253268] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745590754.235468924] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590754.245561235] [waypoint_follower]: Creating
+[INFO] [1745590754.273422017] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1745590754.279033277] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745590754.279267459] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745590754.407025556] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745590754.427843134] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745590754.428082945] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745590754.534828819] [lifecycle_manager_navigation]: Creating
+[INFO] [1745590754.575544079] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745590754.710329862] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745590754.710649821] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745590754.711699584] [controller_server]: Configuring controller interface
+[INFO] [1745590754.714314439] [controller_server]: getting goal checker plugins..
+[INFO] [1745590754.719388465] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745590754.719842440] [local_costmap.local_costmap]: Configuring
+[INFO] [1745590754.778486928] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745590754.818195369] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745590754.901655271] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745590754.901901267] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745590754.923126562] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745590755.035870689] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745590755.036161463] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745590755.068106876] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745590755.175830215] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745590755.205141347] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745590755.218829741] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745590755.243896021] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745590755.281804355] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745590755.465846003] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745590755.484366278] [controller_server]: Critic plugin initialized
+[INFO] [1745590755.488814682] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745590755.508604736] [controller_server]: Critic plugin initialized
+[INFO] [1745590755.513925814] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745590755.527710003] [controller_server]: Critic plugin initialized
+[INFO] [1745590755.532767565] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745590755.547596944] [controller_server]: Critic plugin initialized
+[INFO] [1745590755.553045354] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745590755.567677957] [controller_server]: Critic plugin initialized
+[INFO] [1745590755.573716396] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745590755.583203975] [controller_server]: Critic plugin initialized
+[INFO] [1745590755.587894265] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745590755.597731320] [controller_server]: Critic plugin initialized
+[INFO] [1745590755.598027002] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745590755.680407397] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745590755.681414402] [smoother_server]: Configuring smoother server
+[INFO] [1745590755.755734664] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745590755.780188434] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1745590755.830299884] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745590755.831179076] [planner_server]: Configuring
+[INFO] [1745590755.831501628] [global_costmap.global_costmap]: Configuring
+[INFO] [1745590755.890355963] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745590755.919509338] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745590755.932871514] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745590755.933104122] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745590755.967422244] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745590756.049428995] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745590756.049708065] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1745590756.074722550] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745590756.172052431] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745590756.172324594] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745590756.196221001] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745590756.266160836] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 199 X 178 at 0.050000 m/pix
+[INFO] [1745590756.270030193] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745590756.270338911] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745590756.298740184] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1745590756.393370712] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745590756.394826359] [behavior_server]: Configuring
+[INFO] [1745590756.486281911] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745590756.494089159] [behavior_server]: Configuring spin
+[INFO] [1745590756.581349748] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745590756.587427649] [behavior_server]: Configuring backup
+[INFO] [1745590756.651923890] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745590756.658324861] [behavior_server]: Configuring drive_on_heading
+[INFO] [1745590756.718960578] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745590756.724607930] [behavior_server]: Configuring wait
+[INFO] [1745590756.774418883] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745590756.775759865] [bt_navigator]: Configuring
+[INFO] [1745590757.593386311] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745590757.594572944] [waypoint_follower]: Configuring
+[INFO] [1745590757.702509793] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745590757.714489079] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745590757.715718582] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1745590757.783808884] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745590757.785326605] [controller_server]: Activating
+[INFO] [1745590757.785671063] [local_costmap.local_costmap]: Activating
+[INFO] [1745590757.785824506] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745590757.786009244] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590758.286111990] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590758.786091751] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590759.286158577] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590759.786092770] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590760.286109880] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590760.786101708] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590761.286111158] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590761.786087899] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590762.286161114] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590762.786087787] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590763.286119619] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590763.786083650] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590764.286088730] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590764.786081600] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590765.286152165] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590765.786081765] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590766.286113726] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590766.786082090] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590767.286097242] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590767.786085631] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590768.286170344] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590768.786083906] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590769.286094108] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590769.786083583] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590770.286093884] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590770.786090253] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590771.286107504] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590771.786087195] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590772.286087305] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590772.786127056] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590773.286085265] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590773.786088246] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590774.286084275] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590774.786083948] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590775.286089853] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590775.786081328] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590776.286110759] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590776.786086944] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590777.286089011] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590777.786090294] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590778.286088015] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590778.786086602] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590779.286087033] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590779.786085348] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590780.286090360] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590780.786088792] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590781.286105199] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590781.786087601] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590782.286089311] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590782.786093571] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590783.286089620] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590783.786087498] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590784.286098276] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590784.786085901] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590785.286089464] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590785.786086966] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590786.286069498] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590786.786091876] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590787.286093637] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590787.786090819] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590788.286089660] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590788.786090089] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590789.286085122] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590789.786084354] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590790.286092690] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590790.786084262] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590791.286091753] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590791.786092165] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590792.286118217] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590792.786101321] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590793.286103548] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590793.786093066] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590794.286095669] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590794.786094509] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590795.286117804] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590795.786098706] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590796.286084286] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590796.786115879] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590797.286168817] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590797.786102492] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590798.286087994] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590798.786084656] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590799.286090090] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590799.786088575] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590800.286091830] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590800.786092784] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590801.286098750] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590801.786085286] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590802.286086518] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590802.786087282] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590803.286086688] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590803.786087774] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590804.286090927] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590804.786086613] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590805.286091403] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590805.786086836] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590806.286072819] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590806.786123203] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590807.286095137] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590807.786102028] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590808.286099747] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590808.786098461] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590809.286087298] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590809.786087185] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590810.286090658] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590810.786087886] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590811.286109977] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590811.786095546] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590812.286088700] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590812.786083572] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590813.286089511] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590813.786096390] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590814.286091040] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590814.786090500] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590815.286092120] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590815.786100550] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590816.286125566] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590816.786097097] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590817.286093639] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590817.786092732] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590818.286088429] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590818.786118955] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590819.286107271] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590819.792809057] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590820.286094998] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590820.786103075] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590821.286126572] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590821.786115602] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590822.286100088] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590822.786091273] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590823.286116396] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590823.786094162] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590824.286096793] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590824.786105825] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590825.286110408] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590825.786105041] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590826.286047539] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590826.786104345] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590827.286773543] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590827.788808902] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590828.286096176] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590828.786110905] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590829.286124147] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590829.786246900] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590830.286124337] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590830.786800849] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590831.286115412] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590831.786114609] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590832.286090281] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590832.786114688] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590833.286149626] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590833.786111968] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590834.286123173] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590834.786196891] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590835.286121179] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590835.786310015] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590836.286115312] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590836.786104565] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590837.286130201] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "base_footprint" passed to canTransform argument source_frame - frame does not exist
+[INFO] [1745590837.786205886] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590838.286188160] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590838.786104077] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590839.286116006] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590839.786116653] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590840.286090349] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590840.786120632] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590841.286118225] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590841.786124331] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590842.286105321] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590842.786103065] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590843.288748836] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590843.800583667] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590844.286899417] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590844.786116133] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590845.286104683] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590845.786230985] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590846.286126915] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590846.786206466] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590847.286540749] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590847.786564791] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590848.286157685] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590848.786118736] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590849.286113095] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590849.786432223] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590850.286383016] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590850.786340342] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590851.286124313] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590851.786127702] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Could not find a connection between 'odom' and 'base_footprint' because they are not part of the same tree.Tf has two or more unconnected trees.
+[INFO] [1745590852.286616503] [local_costmap.local_costmap]: start
+[INFO] [1745590852.538090271] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745590853.452970906] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745590853.453292883] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745590853.454992449] [smoother_server]: Activating
+[INFO] [1745590853.455280444] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1745590853.659117592] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745590853.659364643] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745590853.663592541] [planner_server]: Activating
+[INFO] [1745590853.664029164] [global_costmap.global_costmap]: Activating
+[INFO] [1745590853.664166106] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745590853.664812485] [global_costmap.global_costmap]: start
+[INFO] [1745590854.724087456] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1745590854.780217070] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1745590854.951697232] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745590854.951956376] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745590854.955644689] [behavior_server]: Activating
+[INFO] [1745590854.955854186] [behavior_server]: Activating spin
+[INFO] [1745590854.956031220] [behavior_server]: Activating backup
+[INFO] [1745590854.956149514] [behavior_server]: Activating drive_on_heading
+[INFO] [1745590854.956275624] [behavior_server]: Activating wait
+[INFO] [1745590854.956409473] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1745590855.281795693] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745590855.282091836] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1745590855.295441944] [bt_navigator]: Activating
+[INFO] [1745590858.382119893] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745590858.578696595] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745590858.578959850] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745590858.580457234] [waypoint_follower]: Activating
+[INFO] [1745590858.580850394] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745590858.873302105] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745590858.873548953] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745590858.875684605] [velocity_smoother]: Activating
+[INFO] [1745590858.876061932] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745590859.216264136] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745590859.216549854] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745590859.216788869] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745590871.163011725] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.029 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.167582912] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.029 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.250425453] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.117 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.250432972] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.117 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.254781847] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.117 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.255151786] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.204 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.255465003] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.204 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.256166103] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.117 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.256581949] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.204 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.257360603] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.204 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.785918722] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.374 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.794546197] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.374 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.863247739] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.459 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.863905396] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.459 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.863247869] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.459 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590871.867306083] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.459 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590872.047282068] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.564 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590872.047965483] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.564 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590872.048559973] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.564 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590872.467328488] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.642 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590872.467850609] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.642 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590872.743265987] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.723 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590873.260442400] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590873.261020280] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590869.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590873.519025725] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.060 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.072281596] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.318 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.072977104] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.318 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.206645555] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.404 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.301618380] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.404 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.345690217] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.404 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.346491001] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.404 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.743351402] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.489 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.746057803] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.489 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.746535407] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.489 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590874.747086731] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.489 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590875.409588590] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.576 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590875.410189155] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.576 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590876.404645556] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.747 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590876.416946119] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590870.747 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.117234614] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.177 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.117952084] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.177 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.121370326] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.177 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.121850226] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.177 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.171441767] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.349 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.172461769] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.349 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.175020820] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.349 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.175477850] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.349 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.200247343] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.434 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.200809001] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.434 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.201449565] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.434 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.201838855] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590871.434 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.525856695] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.036 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.526330743] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.036 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.528095659] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.036 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.528550170] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.036 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.927941936] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.637 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.928636221] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.637 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.933201518] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.637 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590879.933639974] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.637 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.050024058] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.809 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.050693325] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.809 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.051331500] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.809 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.051946823] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.809 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.081246762] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.895 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.083942682] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.895 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.084478654] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.895 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.096134894] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590872.895 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.677719699] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.067 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.680361082] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.067 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.681134218] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.067 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590880.681873688] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.067 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590882.475743777] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.153 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590882.476444062] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.153 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590882.477683135] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.153 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590882.478276737] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.153 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.262119250] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.239 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.262922126] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.239 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.263825390] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.239 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.264260383] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.239 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.410577070] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.325 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.413191768] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.325 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.413760889] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.325 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590883.414787261] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.325 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.004962486] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.497 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.005655549] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.497 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.007335855] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.497 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.007837532] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.497 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.153134733] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.669 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.153730557] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.669 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.156419106] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.669 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.156958356] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.669 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.485160486] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.840 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.485763124] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.840 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.486321930] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.840 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.485782458] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590873.840 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.493775847] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.098 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.494997624] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.098 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.496074736] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.098 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.498221220] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.098 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.689229112] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.442 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.689819232] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.442 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.690422259] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.442 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590884.690775735] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590874.442 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590885.017077284] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from behavior_server.[0m[0m
+[ERROR] [1745590885.017370187] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER behavior_server IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[INFO] [1745590885.017597535] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745590885.017721273] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1745590885.017816031] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[INFO] [1745590885.088660520] [velocity_smoother]: Deactivating
+[INFO] [1745590885.089090032] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745590887.105912073] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.472 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590887.106561377] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.472 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590887.107248292] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.472 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590887.107667007] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.472 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590887.114176236] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.645 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590887.128450135] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.645 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590887.129093773] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.645 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590887.130035072] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.645 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590888.026807672] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.730 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590888.027820803] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.730 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590888.029445499] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.730 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590888.029891122] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590875.730 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590888.729745072] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[INFO] [1745590888.790047060] [waypoint_follower]: Deactivating
+[INFO] [1745590888.790338185] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745590889.076445153] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.823 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.079265737] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.823 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.081464664] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.823 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.082352724] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.823 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.238994782] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.917 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.241345744] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.917 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.244565414] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.917 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.249441020] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.917 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.404847654] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.996 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.404969578] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.996 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.419044721] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.996 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.424758332] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590878.996 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.516830639] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.339 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.517680403] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.339 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.521188753] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.339 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.522390327] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.339 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.617316754] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.684 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.617818301] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.684 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.624438250] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.684 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.625002926] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590879.684 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.781607484] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.284 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.795328281] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.284 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.796003844] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.284 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.798076625] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.284 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.855529251] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.370 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.855979281] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.370 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.863376032] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.370 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590889.863924153] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.370 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.008061876] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.542 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.010086084] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.542 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.011651484] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.542 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.014545178] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.542 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.252871170] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.628 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.255919787] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.628 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.256023544] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.628 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.256515481] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590880.628 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.282831425] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.088 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.288125265] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.088 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.290157806] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.088 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.293417309] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.088 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.389969541] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.775 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.390486663] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.775 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.390624697] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.775 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.391017710] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590882.775 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.644778432] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.033 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.648198043] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.033 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.648652703] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.033 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.657829813] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.033 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.731120552] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[INFO] [1745590890.742609403] [bt_navigator]: Deactivating
+[INFO] [1745590890.755589230] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745590890.793754667] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.119 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.795408733] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.119 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.794761984] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.119 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.796115110] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.119 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.899530398] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.205 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.905031920] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.205 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.906208531] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.205 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590890.907362993] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.205 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.117726806] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.548 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.118456498] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.548 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.121333618] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.548 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.121834850] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.548 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.123646321] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.634 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.124084740] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.634 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.124823783] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.634 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.127224929] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.634 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.187929297] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[INFO] [1745590891.190013837] [behavior_server]: Deactivating
+[INFO] [1745590891.192174135] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745590891.313024027] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.978 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.313654036] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.978 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.322540743] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.978 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.323054790] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590883.978 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.368166318] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.150 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.368904602] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.150 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.370052010] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.150 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.370716573] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.150 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.501726393] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[INFO] [1745590891.509000978] [planner_server]: Deactivating
+[INFO] [1745590891.509436397] [global_costmap.global_costmap]: Deactivating
+[INFO] [1745590891.529679976] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.838 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.530388280] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.838 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.551284533] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.782 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.552905155] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.782 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.574955909] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.868 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.578387094] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.868 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.668574131] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745590891.669040253] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745590891.681993858] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590886.735 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.682632310] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590886.735 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.702560024] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.758 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.703773134] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.758 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.710310843] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.711590545] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.780001861] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.838 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.790662188] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590884.838 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.830496023] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.782 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.838155825] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.782 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.852221523] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.868 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.854364747] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590885.868 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.854767796] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590886.735 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.855084921] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590886.735 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.855420286] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.758 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.867907269] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.758 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.870419561] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.870834221] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590887.930 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.930449014] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590888.703 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.931090929] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590888.703 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.953091109] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[INFO] [1745590891.960753855] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590888.962 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590891.971510218] [smoother_server]: Deactivating
+[INFO] [1745590891.971806917] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745590891.987959747] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590888.962 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590892.004937676] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590889.048 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590892.005884401] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590889.048 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590892.321455166] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590889.133 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590892.322841254] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590889.133 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590892.373122808] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[INFO] [1745590892.376577845] [controller_server]: Deactivating
+[INFO] [1745590892.377084466] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745590892.491026098] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745590892.545107534] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590889.219 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590892.546730230] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745590889.219 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745590892.721295173] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[INFO] [1745590892.723239012] [velocity_smoother]: Cleaning up
+[INFO] [1745590892.880079465] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[INFO] [1745590892.882231467] [waypoint_follower]: Cleaning up
+[INFO] [1745590893.667107858] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[INFO] [1745590893.669992441] [bt_navigator]: Cleaning up
+[INFO] [1745590901.432655355] [bt_navigator]: Completed Cleaning up
+[INFO] [1745590901.443181571] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[INFO] [1745590901.451912983] [behavior_server]: Cleaning up
+[INFO] [1745590903.890689573] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[INFO] [1745590903.897393741] [planner_server]: Cleaning up
+[INFO] [1745590904.688355698] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745590904.932395864] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745590904.933639344] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1745590906.011275281] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[INFO] [1745590906.013042270] [smoother_server]: Cleaning up
+[INFO] [1745590907.135980954] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[INFO] [1745590907.143679938] [controller_server]: Cleaning up
+[INFO] [1745590907.533863138] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745590907.991210599] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1745590908.997258362] [lifecycle_manager_navigation]: [34m[1mSuccessfully re-established connections from server respawns, starting back up.[0m[0m
+[INFO] [1745590908.997502969] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745590908.997608449] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745590908.998455046] [controller_server]: Configuring controller interface
+[INFO] [1745590908.998707079] [controller_server]: getting goal checker plugins..
+[INFO] [1745590908.998857743] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745590908.999058962] [local_costmap.local_costmap]: Configuring
+[INFO] [1745590909.075620675] [local_costmap.local_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745590909.076282072] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745590909.115032856] [local_costmap.local_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745590909.115283444] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745590909.115637494] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745590909.177748761] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745590909.180756286] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745590909.181938210] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745590909.323438496] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745590909.323839934] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745590909.324029672] [controller_server]: Controller Server has general_goal_checker general_goal_checker  goal checkers available.
+[INFO] [1745590909.340523954] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745590909.342334276] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745590909.451969201] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745590909.452354602] [controller_server]: Critic plugin initialized
+[INFO] [1745590909.452723522] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745590909.452950425] [controller_server]: Critic plugin initialized
+[INFO] [1745590909.453192810] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745590909.453326641] [controller_server]: Critic plugin initialized
+[INFO] [1745590909.453521119] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745590909.453883336] [controller_server]: Critic plugin initialized
+[INFO] [1745590909.454136609] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745590909.454349272] [controller_server]: Critic plugin initialized
+[INFO] [1745590909.454587898] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745590909.454807320] [controller_server]: Critic plugin initialized
+[INFO] [1745590909.455024946] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745590909.455210369] [controller_server]: Critic plugin initialized
+[INFO] [1745590909.455311460] [controller_server]: Controller Server has FollowPath FollowPath  controllers available.
+[INFO] [1745590909.599961435] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745590909.601188674] [smoother_server]: Configuring smoother server
+[INFO] [1745590909.723486426] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745590909.723778347] [smoother_server]: Smoother Server has simple_smoother simple_smoother  smoothers available.
+[INFO] [1745590909.838575945] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745590909.839703167] [planner_server]: Configuring
+[INFO] [1745590909.839937886] [global_costmap.global_costmap]: Configuring
+[INFO] [1745590909.944395008] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745590909.945032682] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745590909.961040287] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745590909.961298061] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745590909.962113103] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745590910.010220954] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745590910.010495913] [global_costmap.global_costmap]: Using plugin "voxel_layer"
+[INFO] [1745590910.010877017] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745590910.086555540] [global_costmap.global_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745590910.086822702] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745590910.087474562] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745590910.286774628] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745590910.287774870] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745590910.288025662] [planner_server]: Planner Server has GridBased GridBased  planners available.
+[INFO] [1745590910.287411598] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 199 X 178 at 0.050000 m/pix
+[INFO] [1745590910.499343399] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745590910.501209646] [behavior_server]: Configuring
+[INFO] [1745590910.623208790] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745590910.623702781] [behavior_server]: Configuring spin
+[INFO] [1745590910.733906047] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745590910.734305855] [behavior_server]: Configuring backup
+[INFO] [1745590910.839748717] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745590910.840185284] [behavior_server]: Configuring drive_on_heading
+[INFO] [1745590910.942687473] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745590910.943173428] [behavior_server]: Configuring wait
+[INFO] [1745590911.054313844] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745590911.055620378] [bt_navigator]: Configuring
+[INFO] [1745590913.020623034] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745590913.022221563] [waypoint_follower]: Configuring
+[INFO] [1745590913.392630918] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745590913.396873700] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745590913.398039662] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1745590913.471529069] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745590913.473034673] [controller_server]: Activating
+[INFO] [1745590913.473299391] [local_costmap.local_costmap]: Activating
+[INFO] [1745590913.473426167] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745590913.473540720] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590913.973703121] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590914.473682812] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590914.973692798] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590915.473677257] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590915.973694234] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590916.473689147] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590916.973687115] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590917.473690462] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590917.973683847] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590918.473709556] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590918.973684931] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590919.473711630] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590919.973701422] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590920.473709817] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590920.973682692] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590921.473687874] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590921.973695295] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590922.473694504] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590922.973691250] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590923.473677598] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590923.973698705] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590924.473687915] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590924.973695642] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590925.473694490] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590925.973714116] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590926.473697455] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590926.973697368] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590927.473681865] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590927.973687528] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590928.473687590] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590928.973691892] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590929.473677390] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590929.973674220] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590930.473674634] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590930.973676344] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590931.473686156] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590931.973688450] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590932.473684828] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590932.973687557] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590933.473686462] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590933.973681145] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590934.473680838] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590934.973680790] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590935.473674048] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590935.973674769] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590936.473674611] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590936.973677063] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590937.473681822] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590937.973692209] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590938.473680071] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590938.973678024] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590939.473677616] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590939.973677524] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590940.473782106] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590940.973680043] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590941.473687748] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590941.973689841] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590942.473681444] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590942.973683121] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590943.473680216] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590943.973680050] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590944.473679155] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590944.973675740] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590945.473677520] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590945.973679375] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590946.473681924] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590946.973691066] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590947.473683366] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590947.973686981] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590948.473698661] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590948.973681248] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590949.473782548] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590949.973789441] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590950.473683846] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590950.973663435] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590951.473683663] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590951.973688872] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590952.473684629] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590952.973687367] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590953.473677689] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590953.973695936] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590954.473686342] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590954.973679526] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590955.473682646] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590955.973680191] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590956.473683506] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590956.973677468] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590957.473671126] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590957.973676376] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590958.473677100] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590958.973679027] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590959.473685390] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590959.973675142] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590960.473680218] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590960.973678332] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590961.473676826] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590961.973674839] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590962.473686972] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590962.842467385] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745590962.842818379] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1745590962.973768493] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590963.473718620] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590963.973689560] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590964.473697362] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590964.973659553] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590965.473685791] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590965.973679381] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590966.473691685] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590966.973679173] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590967.473696320] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590967.973696523] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590968.183538309] [rclcpp]: signal_handler(signum=15)
+[INFO] [1745590968.473682143] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590968.973683449] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590969.473696449] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590969.973666858] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590970.473689294] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590970.973680657] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590971.473680419] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745590971.973678588] [local_costmap.local_costmap]: Timed out waiting for transform from base_footprint to odom to become available, tf error: Invalid frame ID "odom" passed to canTra

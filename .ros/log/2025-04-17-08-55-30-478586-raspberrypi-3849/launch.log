@@ -1,0 +1,69 @@
+1744880130.4821284 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-17-08-55-30-478586-raspberrypi-3849
+1744880130.4827011 [INFO] [launch]: Default logging verbosity is set to INFO
+1744880131.0110581 [INFO] [robot_state_publisher-1]: process started with pid [3859]
+1744880131.0128441 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [3861]
+1744880131.0145984 [INFO] [static_transform_publisher-3]: process started with pid [3863]
+1744880131.0162642 [INFO] [joint_state_publisher-4]: process started with pid [3865]
+1744880131.0217457 [INFO] [diff-5]: process started with pid [3868]
+1744880131.0302696 [INFO] [imucontrol-6]: process started with pid [3874]
+1744880131.0736744 [INFO] [ekf_node-7]: process started with pid [3883]
+1744880131.1513538 [static_transform_publisher-3] [WARN] [1744880130.935500332] []: Old-style arguments are deprecated; see --help for new-style arguments
+1744880131.5377300 [static_transform_publisher-3] [INFO] [1744880131.535995652] [lidar_transform_publisher]: Spinning until stopped - publishing transform
+1744880131.5389342 [static_transform_publisher-3] translation: ('0.160000', '0.000000', '0.050000')
+1744880131.5405102 [static_transform_publisher-3] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+1744880131.5487654 [static_transform_publisher-3] from 'base_footprint' to 'lidar_link'
+1744880133.5237224 [joint_state_publisher-4] [INFO] [1744880133.522895078] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1744880134.0466609 [diff-5] [INFO] [1744880134.045865991] [diff_tf]: -I- diff_tf started
+1744880134.1065674 [diff-5] [INFO] [1744880134.105928602] [diff_tf]: Subscribed to /left_encoder_ticks and /right_encoder_ticks topics
+1744880135.9495814 [imucontrol-6] [INFO] [1744880135.948872908] [joystick_teleop_node]: Connected to Arduino on /dev/ttyUSB0
+1744880135.9556708 [imucontrol-6] [INFO] [1744880135.955053282] [joystick_teleop_node]: Joystick teleop node initialized
+1744880135.9591529 [imucontrol-6] [INFO] [1744880135.958497308] [joystick_teleop_node]: Arduino: IMU connected successfully
+1744880135.9614480 [imucontrol-6] [INFO] [1744880135.960869653] [joystick_teleop_node]: Listening for joystick input on /joy
+1744880135.9670620 [imucontrol-6] [INFO] [1744880135.966460412] [joystick_teleop_node]: Listening for cmd_vel input on /cmd_vel
+1744880135.9686203 [imucontrol-6] [INFO] [1744880135.967735729] [joystick_teleop_node]: Arduino: IMU settings loaded
+1744880135.9726043 [imucontrol-6] [INFO] [1744880135.971918796] [joystick_teleop_node]: Publishing IMU data on /imu/data
+1744880135.9777358 [imucontrol-6] [INFO] [1744880135.977008233] [joystick_teleop_node]: Controls: Left stick - Forward/Backward and Left/Right
+1744880135.9902253 [imucontrol-6] [INFO] [1744880135.989602423] [joystick_teleop_node]: Arduino: Robot Control with IMU Ready
+1744880193.6980636 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1744880193.7594900 [static_transform_publisher-3] [INFO] [1744880193.697055215] [rclcpp]: signal_handler(signum=2)
+1744880193.7616036 [diff-5] Traceback (most recent call last):
+1744880193.7624686 [diff-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1744880193.7633636 [diff-5]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'diff')())
+1744880193.7641208 [diff-5]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/diff.py", line 179, in main
+1744880193.7651997 [diff-5]     rclpy.spin(diff_tf)
+1744880193.7659700 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1744880193.7666006 [diff-5]     executor.spin_once()
+1744880193.7674453 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1744880193.7682285 [diff-5]     self._spin_once_impl(timeout_sec)
+1744880193.7689142 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 728, in _spin_once_impl
+1744880193.7698765 [diff-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+1744880193.7707450 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 711, in wait_for_ready_callbacks
+1744880193.7718589 [diff-5]     return next(self._cb_iter)
+1744880193.7725730 [diff-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 608, in _wait_for_ready_callbacks
+1744880193.7735181 [diff-5]     wait_set.wait(timeout_nsec)
+1744880193.7744741 [diff-5] KeyboardInterrupt
+1744880193.7853742 [imucontrol-6] [ERROR] [1744880193.783989987] [joystick_teleop_node]: Error reading serial data: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744880193.7875741 [imucontrol-6] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744880193.7919707 [imucontrol-6] [INFO] [1744880193.786337312] [joystick_teleop_node]: Shutting down joystick teleop node
+1744880193.7929609 [imucontrol-6] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744880194.0257161 [INFO] [static_transform_publisher-3]: process has finished cleanly [pid 3863]
+1744880194.1273379 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 3859]
+1744880194.1286807 [ERROR] [diff-5]: process has died [pid 3868, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1744880194.1674290 [INFO] [ekf_node-7]: process has finished cleanly [pid 3883]
+1744880194.2849002 [INFO] [joint_state_publisher-4]: process has finished cleanly [pid 3865]
+1744880194.7923961 [imucontrol-6] [INFO] [1744880194.790526373] [joystick_teleop_node]: Serial connection closed
+1744880194.7932060 [imucontrol-6] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1744880194.9538188 [INFO] [ydlidar_ros2_driver_node-2]: process has finished cleanly [pid 3861]
+1744880195.1376057 [imucontrol-6] Traceback (most recent call last):
+1744880195.1388690 [imucontrol-6]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1744880195.1425374 [imucontrol-6]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'imucontrol')())
+1744880195.1442540 [imucontrol-6]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/imucontrol.py", line 292, in main
+1744880195.1460321 [imucontrol-6]     rclpy.shutdown()
+1744880195.1476254 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+1744880195.1497612 [imucontrol-6]     _shutdown(context=context)
+1744880195.1517606 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+1744880195.1536186 [imucontrol-6]     return context.shutdown()
+1744880195.1553621 [imucontrol-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+1744880195.1572835 [imucontrol-6]     self.__context.shutdown()
+1744880195.1591828 [imucontrol-6] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+1744880195.5743597 [ERROR] [imucontrol-6]: process has died [pid 3874, exit code 1, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].

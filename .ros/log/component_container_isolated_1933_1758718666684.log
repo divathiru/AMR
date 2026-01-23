@@ -1,0 +1,751 @@
+[INFO] [1758718667.586483858] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1758718668.015015961] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1758718668.020726675] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1758718668.020962381] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1758718668.021640157] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1758718669.820051811] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718669.882020673] [map_server]: Creating
+[INFO] [1758718669.917083354] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1758718670.134528502] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1758718670.145199882] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1758718670.522312873] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718670.716287515] [controller_server]: Creating controller server
+[INFO] [1758718670.979313805] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718671.017757808] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1758718671.058002899] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1758718671.123557534] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1758718671.123907758] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1758718671.499595177] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718671.523783108] [amcl]: Creating
+[INFO] [1758718671.649773609] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1758718671.698936447] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1758718671.699165005] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1758718671.964112522] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718672.016205175] [smoother_server]: Creating smoother server
+[INFO] [1758718672.034377303] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1758718672.049854208] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1758718672.050109368] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1758718672.246427737] [lifecycle_manager_localization]: Creating
+[INFO] [1758718672.332750920] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1758718672.333129597] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1758718672.357726287] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1758718672.358006791] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1758718672.612984011] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1758718672.616148363] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1758718672.617834275] [map_server]: Configuring
+[INFO] [1758718672.618326119] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1758718672.621675283] [map_io]: resolution: 0.05
+[INFO] [1758718672.621880903] [map_io]: origin[0]: -5.72
+[INFO] [1758718672.621956787] [map_io]: origin[1]: -8.08
+[INFO] [1758718672.622022636] [map_io]: origin[2]: 0
+[INFO] [1758718672.622087523] [map_io]: free_thresh: 0.25
+[INFO] [1758718672.622151577] [map_io]: occupied_thresh: 0.65
+[INFO] [1758718672.622224776] [map_io]: mode: trinary
+[INFO] [1758718672.622296494] [map_io]: negate: 0
+[INFO] [1758718672.667571872] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1758718672.732561149] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718672.776256508] [planner_server]: Creating
+[INFO] [1758718673.145238585] [map_io]: Read map /home/amr/amr_map.pgm: 775 X 349 map @ 0.05 m/cell
+[INFO] [1758718673.212788554] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718673.225217478] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1758718673.299670524] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1758718673.371271349] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1758718673.371557258] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1758718673.416504809] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1758718673.421240076] [amcl]: Configuring
+[INFO] [1758718673.424569532] [amcl]: initTransforms
+[INFO] [1758718673.765730607] [amcl]: initPubSub
+[INFO] [1758718673.887379430] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718673.993224332] [amcl]: Subscribed to map topic.
+[INFO] [1758718674.009614942] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1758718674.065399041] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1758718674.065672249] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1758718674.127107547] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1758718674.128128107] [map_server]: Activating
+[INFO] [1758718674.136866276] [amcl]: Received a 775 X 349 map @ 0.050 m/pix
+[INFO] [1758718674.160803034] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1758718674.446647353] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1758718674.446940332] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1758718674.448219402] [amcl]: Activating
+[INFO] [1758718674.448496332] [amcl]: initialPoseReceived
+[INFO] [1758718674.449253421] [amcl]: Setting pose (1758718674.449250): 0.003 0.001 0.000
+[INFO] [1758718674.451431257] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1758718674.476656730] [amcl]: createLaserObject
+[INFO] [1758718674.604753124] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718674.605270754] [bt_navigator]: Creating
+[INFO] [1758718674.619919428] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1758718674.620167089] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1758718674.620305100] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1758718674.632870166] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1758718674.651297975] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1758718674.651545469] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1758718675.117214921] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718675.144926885] [waypoint_follower]: Creating
+[INFO] [1758718675.200959709] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1758718675.234801128] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1758718675.235157605] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1758718675.557534536] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1758718675.583934797] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1758718675.584145932] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1758718675.849418165] [lifecycle_manager_navigation]: Creating
+[INFO] [1758718675.917258637] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1758718676.251882920] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1758718676.252244432] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1758718676.253650323] [controller_server]: Configuring controller interface
+[INFO] [1758718676.255871059] [controller_server]: getting goal checker plugins..
+[INFO] [1758718676.259130547] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1758718676.259524178] [local_costmap.local_costmap]: Configuring
+[INFO] [1758718676.379208600] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1758718676.501616001] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1758718676.655249641] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1758718676.656493678] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1758718676.676665388] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1758718676.857927759] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1758718676.888843600] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1758718676.910500508] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1758718676.972168094] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1758718677.031435711] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1758718677.384284155] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1758718677.392190934] [controller_server]: Critic plugin initialized
+[INFO] [1758718677.396177877] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1758718677.443602132] [controller_server]: Critic plugin initialized
+[INFO] [1758718677.450513573] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1758718677.458126412] [controller_server]: Critic plugin initialized
+[INFO] [1758718677.462711806] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1758718677.474676264] [controller_server]: Critic plugin initialized
+[INFO] [1758718677.484606190] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1758718677.509856911] [controller_server]: Critic plugin initialized
+[INFO] [1758718677.520723287] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1758718677.537107213] [controller_server]: Critic plugin initialized
+[INFO] [1758718677.549077725] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1758718677.558940599] [controller_server]: Critic plugin initialized
+[INFO] [1758718677.559234798] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1758718677.847618797] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1758718677.850184136] [smoother_server]: Configuring smoother server
+[INFO] [1758718678.106671552] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1758718678.174328307] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1758718678.358333492] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1758718678.360270681] [planner_server]: Configuring
+[INFO] [1758718678.360676324] [global_costmap.global_costmap]: Configuring
+[INFO] [1758718678.527679219] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1758718678.543246208] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1758718678.565216437] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1758718678.565499566] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1758718678.577692343] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1758718678.732678810] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1758718678.732946739] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1758718678.745551788] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1758718679.021820928] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1758718679.029307363] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1758718679.029633976] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1758718679.074540151] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1758718679.385129555] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1758718679.387065314] [behavior_server]: Configuring
+[INFO] [1758718679.680597398] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1758718679.714729312] [behavior_server]: Configuring spin
+[INFO] [1758718680.032267786] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1758718680.060143175] [behavior_server]: Configuring backup
+[INFO] [1758718680.252350474] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1758718680.274522250] [behavior_server]: Configuring drive_on_heading
+[INFO] [1758718680.471269831] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1758718680.522334764] [behavior_server]: Configuring assisted_teleop
+[INFO] [1758718680.783507528] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1758718680.835776740] [behavior_server]: Configuring wait
+[INFO] [1758718681.046511652] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1758718681.050153933] [bt_navigator]: Configuring
+[INFO] [1758718683.969134117] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1758718683.970763797] [waypoint_follower]: Configuring
+[INFO] [1758718684.303461428] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1758718684.342477563] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1758718684.344414410] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1758718684.514076704] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1758718684.516469468] [controller_server]: Activating
+[INFO] [1758718684.517774256] [local_costmap.local_costmap]: Activating
+[INFO] [1758718684.517967486] [local_costmap.local_costmap]: Checking transform
+[INFO] [1758718684.521919487] [local_costmap.local_costmap]: start
+[INFO] [1758718684.885300594] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1758718685.068792533] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1758718685.069367333] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1758718685.071250825] [smoother_server]: Activating
+[INFO] [1758718685.071535688] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1758718685.236787653] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1758718685.237067370] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1758718685.238428415] [planner_server]: Activating
+[INFO] [1758718685.238776164] [global_costmap.global_costmap]: Activating
+[INFO] [1758718685.238909006] [global_costmap.global_costmap]: Checking transform
+[INFO] [1758718685.239469959] [global_costmap.global_costmap]: start
+[INFO] [1758718687.277792871] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1758718687.346476544] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1758718687.520323114] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1758718687.522728323] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1758718687.524322557] [behavior_server]: Activating
+[INFO] [1758718687.524511509] [behavior_server]: Activating spin
+[INFO] [1758718687.524688836] [behavior_server]: Activating backup
+[INFO] [1758718687.524845466] [behavior_server]: Activating drive_on_heading
+[INFO] [1758718687.524977660] [behavior_server]: Activating assisted_teleop
+[INFO] [1758718687.525090435] [behavior_server]: Activating wait
+[INFO] [1758718687.525294604] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1758718687.700674263] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1758718687.700941503] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1758718687.702554693] [bt_navigator]: Activating
+[INFO] [1758718690.631606094] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1758718690.940214447] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1758718690.940518024] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1758718690.942209715] [waypoint_follower]: Activating
+[INFO] [1758718690.942554888] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1758718691.230489458] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1758718691.230795756] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1758718691.232357046] [velocity_smoother]: Activating
+[INFO] [1758718691.232754293] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1758718691.698677402] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1758718691.699209044] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1758718691.699367580] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1758718702.895722402] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from bt_navigator.[0m[0m
+[ERROR] [1758718702.896053797] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER bt_navigator IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[INFO] [1758718702.896335376] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1758718702.896482543] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1758718702.896583357] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[INFO] [1758718702.924868792] [velocity_smoother]: Deactivating
+[INFO] [1758718702.925219290] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1758718706.097280691] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[INFO] [1758718706.115074055] [waypoint_follower]: Deactivating
+[INFO] [1758718706.135715801] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1758718708.040365588] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[INFO] [1758718708.065413242] [bt_navigator]: Deactivating
+[INFO] [1758718708.090720058] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1758718710.966993612] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[INFO] [1758718711.016005973] [behavior_server]: Deactivating
+[INFO] [1758718711.019728173] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1758718711.214915330] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[INFO] [1758718711.218627812] [planner_server]: Deactivating
+[INFO] [1758718711.218995153] [global_costmap.global_costmap]: Deactivating
+[INFO] [1758718711.241251735] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1758718711.241544493] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1758718711.449915940] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[INFO] [1758718711.454644642] [smoother_server]: Deactivating
+[INFO] [1758718711.454949729] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1758718711.627896075] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[INFO] [1758718711.629578040] [controller_server]: Deactivating
+[INFO] [1758718711.630134493] [local_costmap.local_costmap]: Deactivating
+[INFO] [1758718711.858658997] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1758718712.020248321] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[INFO] [1758718712.021839431] [velocity_smoother]: Cleaning up
+[INFO] [1758718712.083097299] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[INFO] [1758718712.085941704] [waypoint_follower]: Cleaning up
+[INFO] [1758718712.400709020] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[INFO] [1758718712.402857397] [bt_navigator]: Cleaning up
+[INFO] [1758718715.133997098] [bt_navigator]: Completed Cleaning up
+[INFO] [1758718715.135802250] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[INFO] [1758718715.139597688] [behavior_server]: Cleaning up
+[INFO] [1758718716.067961970] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[INFO] [1758718716.069473513] [planner_server]: Cleaning up
+[INFO] [1758718716.371184775] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1758718716.471539014] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1758718716.471956889] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1758718716.747223970] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[INFO] [1758718716.748345942] [smoother_server]: Cleaning up
+[INFO] [1758718717.043862965] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[INFO] [1758718717.044874738] [controller_server]: Cleaning up
+[INFO] [1758718717.231325260] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1758718717.893780033] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1758718718.901151126] [lifecycle_manager_navigation]: [34m[1mSuccessfully re-established connections from server respawns, starting back up.[0m[0m
+[INFO] [1758718718.901472427] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1758718718.901585235] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1758718718.902559670] [controller_server]: Configuring controller interface
+[INFO] [1758718718.902900833] [controller_server]: getting goal checker plugins..
+[INFO] [1758718718.903117804] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1758718718.903435569] [local_costmap.local_costmap]: Configuring
+[INFO] [1758718718.999995714] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1758718719.002100154] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1758718719.060858208] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1758718719.061777257] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1758718719.062491126] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1758718719.219954752] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1758718719.224072220] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1758718719.224305851] [controller_server]: Controller Server has general_goal_checker general_goal_checker  goal checkers available.
+[INFO] [1758718719.254528686] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1758718719.256749560] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1758718719.417585833] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1758718719.418202611] [controller_server]: Critic plugin initialized
+[INFO] [1758718719.418903967] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1758718719.419542514] [controller_server]: Critic plugin initialized
+[INFO] [1758718719.420143650] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1758718719.420727903] [controller_server]: Critic plugin initialized
+[INFO] [1758718719.421311694] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1758718719.422186927] [controller_server]: Critic plugin initialized
+[INFO] [1758718719.431218032] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1758718719.431892121] [controller_server]: Critic plugin initialized
+[INFO] [1758718719.432381800] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1758718719.432631517] [controller_server]: Critic plugin initialized
+[INFO] [1758718719.433558230] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1758718719.433894969] [controller_server]: Critic plugin initialized
+[INFO] [1758718719.434034673] [controller_server]: Controller Server has FollowPath FollowPath  controllers available.
+[INFO] [1758718719.606653904] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1758718719.607936477] [smoother_server]: Configuring smoother server
+[INFO] [1758718719.742442062] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1758718719.743242639] [smoother_server]: Smoother Server has simple_smoother simple_smoother  smoothers available.
+[INFO] [1758718719.875940244] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1758718719.879704368] [planner_server]: Configuring
+[INFO] [1758718719.879991978] [global_costmap.global_costmap]: Configuring
+[INFO] [1758718719.992578024] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1758718719.993455163] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1758718720.017524522] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1758718720.017792306] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1758718720.018180117] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1758718720.079207650] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1758718720.079479692] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1758718720.079994213] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1758718720.265787603] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1758718720.267616666] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1758718720.267835395] [planner_server]: Planner Server has GridBased GridBased  planners available.
+[INFO] [1758718720.267505561] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1758718720.520676557] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1758718720.522653414] [behavior_server]: Configuring
+[INFO] [1758718720.655967670] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1758718720.657849138] [behavior_server]: Configuring spin
+[INFO] [1758718720.801677341] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1758718720.802144584] [behavior_server]: Configuring backup
+[INFO] [1758718720.940126164] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1758718720.945660445] [behavior_server]: Configuring drive_on_heading
+[INFO] [1758718721.074013966] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1758718721.074489336] [behavior_server]: Configuring assisted_teleop
+[INFO] [1758718721.246991661] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1758718721.247532579] [behavior_server]: Configuring wait
+[INFO] [1758718721.373458104] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1758718721.378600702] [bt_navigator]: Configuring
+[INFO] [1758718722.773070863] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1758718722.774358524] [waypoint_follower]: Configuring
+[INFO] [1758718723.109938478] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1758718723.117437143] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1758718723.119069391] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1758718723.190470196] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1758718723.192110848] [controller_server]: Activating
+[INFO] [1758718723.192388924] [local_costmap.local_costmap]: Activating
+[INFO] [1758718723.192512968] [local_costmap.local_costmap]: Checking transform
+[INFO] [1758718723.193106327] [local_costmap.local_costmap]: start
+[INFO] [1758718723.562837484] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1758718723.708196164] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1758718723.708468094] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1758718723.710710362] [smoother_server]: Activating
+[INFO] [1758718723.712553342] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1758718723.882223805] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1758718723.882520929] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1758718723.884239199] [planner_server]: Activating
+[INFO] [1758718723.884473070] [global_costmap.global_costmap]: Activating
+[INFO] [1758718723.884578492] [global_costmap.global_costmap]: Checking transform
+[INFO] [1758718723.885136661] [global_costmap.global_costmap]: start
+[INFO] [1758718725.956037536] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1758718726.022864381] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1758718726.182428317] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1758718726.182696156] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1758718726.184488079] [behavior_server]: Activating
+[INFO] [1758718726.184682928] [behavior_server]: Activating spin
+[INFO] [1758718726.184791255] [behavior_server]: Activating backup
+[INFO] [1758718726.184884552] [behavior_server]: Activating drive_on_heading
+[INFO] [1758718726.184982643] [behavior_server]: Activating assisted_teleop
+[INFO] [1758718726.185077902] [behavior_server]: Activating wait
+[INFO] [1758718726.185233414] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1758718726.330707262] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1758718726.331010975] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1758718726.332920703] [bt_navigator]: Activating
+[INFO] [1758718728.559123849] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1758718728.772129641] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1758718728.772360754] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1758718728.773766161] [waypoint_follower]: Activating
+[INFO] [1758718728.774007898] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1758718728.984530933] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1758718728.989844460] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1758718728.991193464] [velocity_smoother]: Activating
+[INFO] [1758718728.991447900] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1758718729.287564506] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1758718729.287832325] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1758718729.287974565] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1758718748.253850827] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718748.254456421] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1758718748.254739094] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1758718748.792207428] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718748.796386392] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718748.829040417] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718748.912007957] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718748.942600314] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718748.973834144] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.049737372] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.056226162] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.132426129] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.175792514] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.180570082] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.198272307] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.219033327] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.254466978] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.257606508] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.322292046] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.326406986] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.369954382] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.406655277] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.424723873] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.468826867] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.496474857] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.578897946] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.581998228] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.601300815] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.605405707] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.637792424] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.669656389] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.761109770] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.764913834] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.780754450] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.782202483] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.845710468] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.878803836] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.882799643] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.945768093] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718749.957580981] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.029397881] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.033483584] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.048706703] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.128102660] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.132934412] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.149924127] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.215195269] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.215780440] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.231412288] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.317880959] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.345624581] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.368839297] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.398867515] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.401748329] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.403410300] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.484731234] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.518775986] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.528660418] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.535116189] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.607787577] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.631892511] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.651099891] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.715904143] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.740956272] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.768097959] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.786060368] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.793447994] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.838849069] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.845425232] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.873603231] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.933980074] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.952165075] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718750.957920984] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.025144674] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.036460248] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.070156750] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.119826824] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.126814043] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.217110621] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.230567076] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.242027541] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.254986313] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.295601270] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.306649563] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.395813728] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.400370728] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.417568680] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.427516555] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.494008659] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.497996028] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.522969832] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.594358385] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.595816387] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.678602638] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.682436104] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.683968625] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.777086944] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.781562523] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.786032162] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.868331480] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.872017927] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.945947875] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718751.949400367] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.017897344] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.019609072] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.115908690] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.116485169] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.116974842] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.138907779] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.213017116] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.221132620] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.236371329] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.286913943] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.298661544] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.383935451] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.385374123] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.408780446] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.411306679] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.431735382] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1758718752.433608860] [waypoint_follower]: Deactivating
+[INFO] [1758718752.433824311] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1758718752.444417381] [waypoint_follower]: Cleaning up
+[INFO] [1758718752.483381861] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.485033485] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.511656195] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.514650284] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.600795988] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.608141897] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.668371126] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.680089563] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.685745988] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.761932095] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.836702773] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.839564035] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.926029557] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.931844993] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.975753909] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718752.980110078] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.026069656] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.106361145] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.111586025] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.117912942] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.167714256] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1758718753.169744127] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1758718753.171142797] [bt_navigator]: Deactivating
+[INFO] [1758718753.172125923] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1758718753.188525638] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.183730404] [bt_navigator]: Cleaning up
+[INFO] [1758718753.184957904] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.211074459] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.297880801] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.299415870] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.299957970] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.373458958] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.374891140] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.395909240] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.397342015] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.482615230] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.500468890] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.574131240] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.578412670] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.589473904] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.649648664] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.651023796] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.667373660] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.688432933] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.738320202] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.743166695] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.856367997] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.864205410] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.870135232] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.874548157] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.914205984] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.916528361] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718753.936501270] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.005105635] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.045230553] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.047923871] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.113504703] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.185694867] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.188359298] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.193865458] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.277494793] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.287639731] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.289391149] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.352160564] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.365349637] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.390155084] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.448987318] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.451519699] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.544984958] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.549896961] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.562230440] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.564788283] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.623639040] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.637648103] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.719683072] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.722020411] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.727056749] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.737348505] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.820630891] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.823389920] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.840767620] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.853070417] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.924493051] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718754.927118993] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.000554075] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.007315637] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.016376928] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.093487571] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.098220893] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.192673411] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.195177157] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.208610238] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.277284281] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.281880203] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.285105293] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.358096888] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.360282403] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.395239713] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.399308075] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.436238463] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.542507612] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.546272049] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.551308205] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.555553938] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.574123935] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.616895650] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.652186661] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.707984679] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.732380959] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.744729702] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.802022815] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.803884455] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.818285755] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.884603075] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.892740411] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.920885195] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.998407519] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718755.998977751] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.018501293] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.026176037] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.099441115] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.094353752] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.167686152] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.169766697] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.271489267] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.275287140] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.280716884] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718756.331845290] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718758.251666736] [bt_navigator]: Completed Cleaning up
+[INFO] [1758718758.252603175] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1758718758.252741946] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1758718758.252942968] [behavior_server]: Deactivating
+[INFO] [1758718758.253077982] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1758718758.263593141] [behavior_server]: Cleaning up
+[INFO] [1758718758.896845093] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1758718758.897094932] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1758718758.897543351] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1758718759.465893563] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1758718759.466526333] [velocity_smoother]: Deactivating
+[INFO] [1758718759.466668047] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1758718759.477294132] [velocity_smoother]: Cleaning up
+[INFO] [1758718759.477580002] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1758718759.477699288] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1758718759.477853418] [smoother_server]: Deactivating
+[INFO] [1758718759.477960083] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1758718759.488480170] [smoother_server]: Cleaning up
+[INFO] [1758718760.651554317] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1758718760.651850033] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1758718760.652031959] [amcl]: Deactivating
+[INFO] [1758718760.652198748] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1758718760.662888220] [amcl]: Cleaning up
+[INFO] [1758718761.259499915] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1758718761.259742669] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1758718761.260022435] [planner_server]: Deactivating
+[INFO] [1758718761.260189095] [global_costmap.global_costmap]: Deactivating
+[INFO] [1758718761.886053502] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1758718761.886278695] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1758718761.896836209] [planner_server]: Cleaning up
+[INFO] [1758718763.047309775] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.361872122] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1758718763.570122118] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.554705616] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.636371018] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.639808212] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.642537142] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1758718763.642769535] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1758718763.726119928] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.729348027] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.735252703] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.759065993] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.824335133] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.827791036] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.904310511] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.912460472] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718763.917047808] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.009348819] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.014047187] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.016802590] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.034928362] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.111150275] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.117140247] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.129534645] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.158022354] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1758718764.158229877] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1758718764.158418672] [controller_server]: Deactivating
+[INFO] [1758718764.158583521] [local_costmap.local_costmap]: Deactivating
+[INFO] [1758718764.168548068] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.176783278] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.259154830] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.261918283] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.267526409] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.290038340] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.296695831] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1758718764.307371847] [controller_server]: Cleaning up
+[INFO] [1758718764.310976031] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1758718764.351750713] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.362796491] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.437872884] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.444190573] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.540572439] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.542396821] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.539334613] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.556914652] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.621899753] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.623549479] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.655671684] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.713612619] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.718554467] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.752694938] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.754989531] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.835999399] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.841878559] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.891214410] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.896056605] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.990795037] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718764.995214951] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.030873890] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.035847309] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.077398809] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.087677010] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.156684186] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.203863819] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.205745705] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.287892700] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.294265115] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.362989524] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.366342394] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.368344623] [rclcpp]: signal_handler(signum=2)
+[INFO] [1758718765.412912856] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1758718765.413254138] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1758718765.413511239] [map_server]: Deactivating
+[INFO] [1758718765.413684971] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1758718765.424347480] [map_server]: Cleaning up
+[INFO] [1758718765.424995181] [map_server]: Destroying bond (map_server) to lifecycle manager.

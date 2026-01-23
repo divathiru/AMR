@@ -1,0 +1,62 @@
+[INFO] [1745908466.847949906] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745908467.495256099] [controller_server]: Creating controller server
+[INFO] [1745908470.961071614] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745908471.079013267] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745908474.486262108] [controller_server]: Configuring controller interface
+[INFO] [1745908474.523169588] [controller_server]: getting goal checker plugins..
+[INFO] [1745908474.530829563] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745908474.531201783] [local_costmap.local_costmap]: Configuring
+[INFO] [1745908475.360399359] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745908475.513777898] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745908476.110316587] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745908476.113974323] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745908476.129074132] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745908476.575593776] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745908476.582980029] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745908476.599139640] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745908476.626688799] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745908476.645091545] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745908476.816984076] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745908476.848007878] [controller_server]: Critic plugin initialized
+[INFO] [1745908476.852407592] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745908476.883351206] [controller_server]: Critic plugin initialized
+[INFO] [1745908476.888752197] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745908476.897771098] [controller_server]: Critic plugin initialized
+[INFO] [1745908476.903305080] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745908476.926467708] [controller_server]: Critic plugin initialized
+[INFO] [1745908476.927882752] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745908476.930667925] [controller_server]: Critic plugin initialized
+[INFO] [1745908476.942498641] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745908476.960820126] [controller_server]: Critic plugin initialized
+[INFO] [1745908476.968161703] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745908476.985294153] [controller_server]: Critic plugin initialized
+[INFO] [1745908476.985572707] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745908480.751605875] [controller_server]: Activating
+[INFO] [1745908480.751926497] [local_costmap.local_costmap]: Activating
+[INFO] [1745908480.752076670] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745908480.752803303] [local_costmap.local_costmap]: start
+[INFO] [1745908481.125279322] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745908487.917863507] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908487.496 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908487.969849621] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908487.579 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908488.102594134] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908487.663 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908488.149078242] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908487.747 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908488.568855945] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908488.075 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908488.569381270] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908488.166 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908489.544560437] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908489.081 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908489.560781506] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908489.165 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908489.804513436] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908489.424 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908556.128619355] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745908555.738 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745908584.734114060] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745908584.735554108] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745908584.736059232] [controller_server]: Deactivating
+[INFO] [1745908584.736352808] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745908584.756648524] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745908584.799208532] [controller_server]: Cleaning up
+[INFO] [1745908584.799943925] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745908587.070213929] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

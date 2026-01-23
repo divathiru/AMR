@@ -1,0 +1,929 @@
+[INFO] [1745419297.818182508] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745419297.877456714] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745419297.877698676] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745419298.073007609] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419298.170487667] [controller_server]: Creating controller server
+[INFO] [1745419298.362864702] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419298.382104732] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745419298.433187342] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745419298.510170108] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745419298.510394722] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745419298.510493791] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745419298.510576716] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745419298.685043298] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419298.685886193] [map_server]: Creating
+[INFO] [1745419298.700563719] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1745419298.712009890] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745419298.712257906] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745419299.083141451] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419299.115561453] [smoother_server]: Creating smoother server
+[INFO] [1745419299.130259178] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745419299.148379324] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745419299.148615509] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745419299.736528735] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419299.744926787] [amcl]: Creating
+[INFO] [1745419299.857211847] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1745419299.863697976] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745419299.863926275] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745419300.085805159] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419300.124891971] [planner_server]: Creating
+[INFO] [1745419300.407320448] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419300.431001942] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1745419300.500870049] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745419300.507621839] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745419300.507870558] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745419300.676802382] [lifecycle_manager_localization]: Creating
+[INFO] [1745419300.736863192] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745419300.742046479] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1745419300.788852837] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745419300.789344407] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745419300.860686761] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745419300.866475240] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745419300.871168048] [map_server]: Configuring
+[INFO] [1745419300.871788644] [map_io]: Loading yaml file: /home/amr/map_1.yaml
+[INFO] [1745419300.873688310] [map_io]: resolution: 0.05
+[INFO] [1745419300.873900872] [map_io]: origin[0]: -5.98
+[INFO] [1745419300.873989777] [map_io]: origin[1]: -36.2
+[INFO] [1745419300.874058076] [map_io]: origin[2]: 0
+[INFO] [1745419300.874126263] [map_io]: free_thresh: 0.25
+[INFO] [1745419300.874197747] [map_io]: occupied_thresh: 0.65
+[INFO] [1745419300.874277654] [map_io]: mode: trinary
+[INFO] [1745419300.874347082] [map_io]: negate: 0
+[INFO] [1745419300.879270763] [map_io]: Loading image_file: /home/amr/map_1.pgm
+[INFO] [1745419301.134902224] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419301.220552919] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1745419301.233451456] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745419301.233716968] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745419301.479826239] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419301.496409006] [bt_navigator]: Creating
+[INFO] [1745419301.525078370] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1745419301.529807004] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745419301.530043727] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745419301.824544173] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419301.832356159] [waypoint_follower]: Creating
+[INFO] [1745419301.865463189] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1745419301.871455879] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745419301.871666607] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745419302.200335567] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745419302.256720689] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745419302.256953727] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745419302.625777373] [lifecycle_manager_navigation]: Creating
+[INFO] [1745419302.647157796] [map_io]: Read map /home/amr/map_1.pgm: 1413 X 886 map @ 0.05 m/cell
+[INFO] [1745419302.741784952] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745419302.778814380] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745419302.780153678] [amcl]: Configuring
+[INFO] [1745419302.780807654] [amcl]: initTransforms
+[INFO] [1745419303.124561988] [amcl]: initPubSub
+[INFO] [1745419303.158581289] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745419303.164827939] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745419303.174897528] [controller_server]: Configuring controller interface
+[INFO] [1745419303.185135985] [controller_server]: getting goal checker plugins..
+[INFO] [1745419303.197209216] [controller_server]: Controller frequency set to 20.0000Hz
+[INFO] [1745419303.197666868] [local_costmap.local_costmap]: Configuring
+[INFO] [1745419303.277200707] [amcl]: Subscribed to map topic.
+[INFO] [1745419303.406470449] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745419303.408741603] [map_server]: Activating
+[INFO] [1745419303.420883078] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745419303.439430350] [amcl]: Received a 1413 X 886 map @ 0.050 m/pix
+[INFO] [1745419303.655375761] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745419303.691488091] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745419304.259527170] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745419304.259803106] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745419304.265722110] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745419304.265973625] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745419304.267211614] [amcl]: Activating
+[INFO] [1745419304.267520097] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745419304.307939033] [amcl]: createLaserObject
+[INFO] [1745419304.339632639] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745419304.431099359] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745419304.431423376] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745419304.431575859] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745419304.572162294] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745419304.613272236] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745419304.649825761] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745419304.677908952] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745419304.754724672] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745419305.118600875] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745419305.146207494] [controller_server]: Critic plugin initialized
+[INFO] [1745419305.156884608] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745419305.204711907] [controller_server]: Critic plugin initialized
+[INFO] [1745419305.213169596] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745419305.237712969] [controller_server]: Critic plugin initialized
+[INFO] [1745419305.247704132] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745419305.279095737] [controller_server]: Critic plugin initialized
+[INFO] [1745419305.290164982] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745419305.311441211] [controller_server]: Critic plugin initialized
+[INFO] [1745419305.325308691] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745419305.345519113] [controller_server]: Critic plugin initialized
+[INFO] [1745419305.354965960] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745419305.379010042] [controller_server]: Critic plugin initialized
+[INFO] [1745419305.382155677] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745419305.548415654] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745419305.549665788] [smoother_server]: Configuring smoother server
+[INFO] [1745419305.725498823] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745419305.763062559] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1745419305.906027761] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745419305.907492215] [planner_server]: Configuring
+[INFO] [1745419305.907943961] [global_costmap.global_costmap]: Configuring
+[WARN] [1745419305.973950157] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745419305.974915691] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419303.043 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419306.032769646] [global_costmap.global_costmap]: Using plugin "static_layer"
+[ERROR] [1745419306.064056203] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419306.091925114] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745419306.105313614] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745419306.105554687] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745419306.138315288] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745419306.261029121] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745419306.261261418] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745419306.301824566] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745419306.448447383] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745419306.448776880] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745419306.457776888] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 1413 X 886 at 0.050000 m/pix
+[INFO] [1745419306.497735824] [planner_server]: Planner Server has GridBased  planners available.
+[ERROR] [1745419306.662520785] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419306.695492133] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745419306.696862313] [behavior_server]: Configuring
+[INFO] [1745419306.836281870] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745419306.843815794] [behavior_server]: Configuring spin
+[INFO] [1745419306.966150511] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745419306.979170671] [behavior_server]: Configuring backup
+[INFO] [1745419307.112671118] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745419307.119857901] [behavior_server]: Configuring drive_on_heading
+[ERROR] [1745419307.154259065] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419307.248004322] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1745419307.261031111] [behavior_server]: Configuring assisted_teleop
+[INFO] [1745419307.472916702] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745419307.479217007] [behavior_server]: Configuring wait
+[INFO] [1745419307.581134447] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745419307.582475115] [bt_navigator]: Configuring
+[ERROR] [1745419307.664784508] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419307.992486736] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[ERROR] [1745419308.252320430] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419308.667664010] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419308.948242154] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745419308.949697240] [waypoint_follower]: Configuring
+[INFO] [1745419309.166991753] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745419309.193618959] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745419309.194992231] [velocity_smoother]: Configuring velocity smoother
+[ERROR] [1745419309.253222331] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419309.340912031] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745419309.342358545] [controller_server]: Activating
+[INFO] [1745419309.342757952] [local_costmap.local_costmap]: Activating
+[INFO] [1745419309.342957776] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745419309.343704305] [local_costmap.local_costmap]: start
+[INFO] [1745419309.561022815] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745419309.694571395] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745419309.694829761] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745419309.696757273] [smoother_server]: Activating
+[INFO] [1745419309.697043891] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[ERROR] [1745419309.756095374] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419309.841660200] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745419309.841890647] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745419309.843090163] [planner_server]: Activating
+[INFO] [1745419309.843454800] [global_costmap.global_costmap]: Activating
+[INFO] [1745419309.843592379] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745419309.843826787] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745419310.008148511] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[ERROR] [1745419310.259607966] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419310.343965412] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745419310.843941990] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419310.850769506] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419311.343939006] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419311.354573337] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419311.843940158] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419311.855949557] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419312.023119375] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745419312.343941919] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419312.451559351] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419312.843971275] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419312.864094095] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419313.344022752] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419313.454417207] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419313.843950229] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419313.960000401] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419314.039863613] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745419314.343954408] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419314.552497149] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419314.843954614] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419314.964598441] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419315.343947430] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419315.467160219] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419315.553452233] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419315.843949251] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419316.053827877] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419316.137405029] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745419316.343949255] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419316.556787679] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419316.843946303] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419317.063773008] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419317.343933481] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419317.660302805] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419317.843936662] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419318.160019375] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419318.240190273] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745419318.343989235] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419318.665150567] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419318.843960519] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745419319.159692291] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419319.343969809] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745419319.389243180] [amcl]: initialPoseReceived
+[WARN] [1745419319.389913579] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1745419319.389653 but the latest data is at time 1745419319.363614, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1745419319.390121420] [amcl]: Setting pose (1745419319.390116): 34.724 -2.710 -1.560
+[ERROR] [1745419319.663210492] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419319.844052053] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1745419319.796723 but the earliest data is at time 1745419320.325136, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1745419320.250226071] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419320.344024021] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1745419320.302615 but the earliest data is at time 1745419320.325136, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1745419320.753616194] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419320.844350377] [global_costmap.global_costmap]: start
+[ERROR] [1745419321.257026545] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419321.760981595] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419322.010931491] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[ERROR] [1745419322.265020765] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419322.383999227] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1745419322.680930333] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745419322.681514346] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745419322.682993593] [behavior_server]: Activating
+[INFO] [1745419322.683201175] [behavior_server]: Activating spin
+[INFO] [1745419322.683372690] [behavior_server]: Activating backup
+[INFO] [1745419322.683509547] [behavior_server]: Activating drive_on_heading
+[INFO] [1745419322.683631000] [behavior_server]: Activating assisted_teleop
+[INFO] [1745419322.683752139] [behavior_server]: Activating wait
+[INFO] [1745419322.683901845] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1745419322.852946251] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745419322.853208431] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[ERROR] [1745419322.854972316] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419322.856645945] [bt_navigator]: Activating
+[ERROR] [1745419323.361422912] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419323.860282080] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419324.362365584] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419324.950362083] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419325.452731748] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419325.675583773] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745419325.852561000] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745419325.852832141] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745419325.858828855] [waypoint_follower]: Activating
+[INFO] [1745419325.859164221] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[ERROR] [1745419325.962261118] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419326.045837489] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745419326.046139900] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745419326.049082640] [velocity_smoother]: Activating
+[INFO] [1745419326.049507949] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745419326.296814158] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745419326.297076801] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745419326.297179499] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[ERROR] [1745419326.461843119] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419326.970834338] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419327.560648647] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419328.561923202] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419329.061448388] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419329.567437696] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419330.161574199] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419330.656968677] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419331.243767596] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419331.665356412] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419332.166865565] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419332.256105953] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419332.739496351] [bt_navigator]: Begin navigating from current location (34.72, -2.77) to (34.88, -7.57)
+[ERROR] [1745419332.762971964] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419332.774921388] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419332.780836771] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419332.931124568] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419332.962061112] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.007260449] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.011820833] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 3.7777 Hz
+[INFO] [1745419333.043816853] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1745419333.045743479] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[WARN] [1745419333.100045404] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.163343237] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.169187766] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.204691212] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.247832159] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.281823604] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.317101232] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.328127334] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.371942902] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.374230407] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.466604069] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.472024234] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[ERROR] [1745419333.505331079] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419333.523306157] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.593058544] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.642229144] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.662566006] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.663592656] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.696576799] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.697272896] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.723851844] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.838804291] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.883142515] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419333.912664019] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.917437334] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[ERROR] [1745419333.919253005] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419333.932448861] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.948371417] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419333.991622986] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.031751283] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.076084584] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[ERROR] [1745419334.105777012] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419334.122361099] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.213791835] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419334.249564146] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[ERROR] [1745419334.283117435] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419334.286778713] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 4.2356 Hz
+[WARN] [1745419334.292302539] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.323646731] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1745419334.392446305] [controller_server]: Passing new path to controller.
+[WARN] [1745419334.415045938] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419334.437445488] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419334.446569181] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.498867444] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.557603710] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.613968083] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419334.629405659] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.680554856] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.756127096] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419334.885016750] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.038391322] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.044963183] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.072992980] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.133989611] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.138483085] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.191035124] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.318637063] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.363736835] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.374480541] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.425924708] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.430194623] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.508209889] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.526832614] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.529096810] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 6.6261 Hz
+[WARN] [1745419335.571724749] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.611438200] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1745419335.627355165] [controller_server]: Passing new path to controller.
+[WARN] [1745419335.644028640] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.715808338] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.743757820] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.748034326] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.771148655] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.792136793] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[ERROR] [1745419335.798354162] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419335.813907138] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419335.902167189] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419335.993077494] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419336.072511543] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419336.077854708] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419336.223044674] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419336.396719017] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419336.501689186] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419336.538382377] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419336.617870581] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419336.628371936] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419336.631055349] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419336.678646044] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419336.681025157] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419336.761598091] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419336.861863094] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 3.5699 Hz
+[WARN] [1745419336.945628471] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[INFO] [1745419336.951966849] [controller_server]: Passing new path to controller.
+[WARN] [1745419337.063741789] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.064775937] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419337.124914568] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.157311852] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.271248995] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.307852171] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.330265368] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419337.420511074] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.477272028] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419337.480462230] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.555445392] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419337.672157797] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419337.701251978] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.755408185] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419337.846600171] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.923055694] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.925171091] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419337.954033474] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.965712926] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419337.977981111] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.001503365] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.011559343] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.079623541] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.097344922] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419338.119949353] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[ERROR] [1745419338.141000108] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419338.158730672] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.175368638] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419338.180787249] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.263335469] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 3.6770 Hz
+[WARN] [1745419338.263784161] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.271943006] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.283468993] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.285529311] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[INFO] [1745419338.285757258] [controller_server]: Passing new path to controller.
+[WARN] [1745419338.307666943] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.369284417] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.385705767] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419338.459441017] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.495108209] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.503667127] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.534145302] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419338.537886932] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419338.657930771] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419338.814830394] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419339.098283050] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.100685344] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419339.142121714] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1745419339.209352275] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419338.124 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419339.213906346] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419338.124 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARN] [1745419339.225209090] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.269777250] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419339.275668196] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.321152570] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.400529160] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419339.445962675] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.575225708] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 3.4225 Hz
+[WARN] [1745419339.644963649] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.647002194] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419339.694978636] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.705210092] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.717914306] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.731352794] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1745419339.739401275] [controller_server]: Passing new path to controller.
+[WARN] [1745419339.749101873] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.781493604] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.809716989] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419339.839391408] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419339.906592660] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.029752113] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.041366692] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.051326951] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.062745983] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.080502153] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.085819251] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.119060619] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.123062375] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.140763687] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.152641168] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.162556438] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.192526011] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[ERROR] [1745419340.266306626] [DWBLocalPlanner]: No valid trajectories out of 420! 
+[ERROR] [1745419340.270165100] [DWBLocalPlanner]: 1.00: BaseObstacle/Trajectory Goes Off Grid.
+[WARN] [1745419340.278390392] [controller_server]: No valid trajectories out of 420! 
+[WARN] [1745419340.285005262] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.604948898] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.676712222] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.677834091] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.692836383] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.771523524] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.788267689] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.794224138] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.829975571] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.853129154] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.895230982] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.923798066] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.944879093] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419340.949637617] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.956922387] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419340.975175831] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.018239732] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419341.076055262] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419341.105814200] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.109686226] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 2.2736 Hz
+[WARN] [1745419341.164585119] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.222419330] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.230945756] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[INFO] [1745419341.231209751] [controller_server]: Passing new path to controller.
+[WARN] [1745419341.532584044] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.538168469] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419341.668913629] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.671920985] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419341.857310523] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.878215758] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419341.929438876] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.990229011] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419341.993376872] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419342.025525570] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.077143375] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.080360109] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419342.260875618] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419342.264904053] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.376653740] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.443266969] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.449473898] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419342.452268471] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.5010 Hz
+[WARN] [1745419342.478408916] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.493986131] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[INFO] [1745419342.549685266] [controller_server]: Passing new path to controller.
+[WARN] [1745419342.559805748] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.655519328] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419342.656760595] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.818084284] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.888050105] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419342.893757797] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419342.937640973] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[ERROR] [1745419342.979005475] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419343.129984257] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419343.207133521] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419343.271902440] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[ERROR] [1745419343.275266844] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419343.296711288] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419343.297939744] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419343.322818576] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419343.362283779] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419343.396303118] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[ERROR] [1745419343.402634425] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419343.527332349] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419343.564380762] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419343.717455373] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419343.824716162] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419343.879986213] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 2.5842 Hz
+[WARN] [1745419344.010066331] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.066403450] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.159470669] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[INFO] [1745419344.159748956] [controller_server]: Passing new path to controller.
+[WARN] [1745419344.168592291] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.235013754] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.432900072] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.434598918] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419344.505442650] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.609044588] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.614780552] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419344.640544550] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.731419111] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.739485960] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419344.830321752] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.958575835] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419344.968325626] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419345.052312844] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.090043156] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.147154708] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.147564317] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 5.5746 Hz
+[WARN] [1745419345.151504310] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419345.175527360] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.364534043] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.365458514] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[INFO] [1745419345.365705104] [controller_server]: Passing new path to controller.
+[WARN] [1745419345.507437728] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.509049576] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419345.533370002] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.537643306] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.602721101] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.604469899] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[ERROR] [1745419345.627383596] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419345.702418560] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.771135954] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.894819603] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419345.899690472] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419345.961782867] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.051398613] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[WARN] [1745419346.060694659] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.133193621] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.172631482] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.193321382] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[WARN] [1745419346.204834190] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[INFO] [1745419346.208644528] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1745419346.312327638] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.312561732] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for compute_path_to_pose
+[ERROR] [1745419346.342250616] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[INFO] [1745419346.348726224] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[WARN] [1745419346.348726909] [controller_server]: Control loop missed its desired rate of 20.0000Hz
+[INFO] [1745419346.349401012] [controller_server]: Goal was canceled. Stopping the robot.
+[INFO] [1745419346.349515337] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1745419346.353680277] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1745419346.424435867] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 4.0471 Hz
+[WARN] [1745419346.424771733] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.427694370] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to global_costmap/clear_entirely_global_costmap.
+[INFO] [1745419346.449168902] [behavior_server]: Running spin
+[INFO] [1745419346.454877891] [behavior_server]: Turning 1.57 for spin behavior.
+[WARN] [1745419346.512660715] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.512920007] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for spin
+[WARN] [1745419346.536413292] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.536648849] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for wait
+[INFO] [1745419346.545697044] [behavior_server]: Running wait
+[INFO] [1745419346.568543332] [behavior_server]: Running backup
+[INFO] [1745419346.569769862] [behavior_server]: DriveOnHeading: no acceleration or deceleration limits set
+[WARN] [1745419346.624523519] [BehaviorTreeEngine]: Behavior Tree tick rate 100.00 was exceeded!
+[WARN] [1745419346.624789087] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for backup
+[WARN] [1745419346.641123831] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[ERROR] [1745419346.797555990] [bt_navigator]: Goal failed
+[WARN] [1745419347.159622925] [planner_server]: Planner loop missed its desired rate of 20.0000 Hz. Current loop rate is 1.3662 Hz
+[ERROR] [1745419347.767144453] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745419347.770318550] [behavior_server]: Collision Ahead - Exiting DriveOnHeading
+[WARN] [1745419347.770521577] [behavior_server]: backup failed
+[WARN] [1745419347.770641660] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[WARN] [1745419347.772317363] [behavior_server]: Collision Ahead - Exiting Spin
+[WARN] [1745419347.772563936] [behavior_server]: spin failed
+[WARN] [1745419347.772722269] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[ERROR] [1745419348.381320372] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419348.574364529] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419348.697961007] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419348.812143450] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419349.673206039] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745419349.754216529] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419350.584371760] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419345.687 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419350.621312869] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419345.687 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[ERROR] [1745419350.819899058] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745419351.497782901] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.617 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.519047610] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.709 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.529846085] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.785 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.540064102] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.869 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.555764114] [behavior_server]: wait completed successfully
+[INFO] [1745419351.562330227] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.960 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.568249966] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.037 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.575801527] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.212 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.586143783] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.197 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.588424635] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.197 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.601427813] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.289 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.610027730] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.617 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.610627759] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.372 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.611402495] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.617 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.623753171] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.456 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.637047071] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.709 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.644376427] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.709 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.656806296] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.785 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.662030009] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.785 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.664513124] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.869 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.665545288] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.869 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.668552432] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.540 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.679680491] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.960 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.680819329] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419347.960 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.697397335] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.625 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.701725749] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.037 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.704422786] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.037 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.718153705] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.212 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.719155084] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.212 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.746310492] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.709 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.748184684] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.289 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.754633929] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.289 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.768069690] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.372 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.769417475] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.372 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.784611487] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.456 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.785867546] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.456 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.798027101] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.540 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.800307433] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.540 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.806165748] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.792 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.819058521] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.625 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.820964093] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.876 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.822068042] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.625 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.832870360] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.709 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.837577248] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.709 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.844193477] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.792 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.845661658] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.792 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.864272222] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.876 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.865171643] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.876 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.865874335] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.960 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.869542263] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.960 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.869568666] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419348.960 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.877092208] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.047 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.877386327] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.047 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.900981688] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.129 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.902099823] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.129 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.904790399] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.213 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.906890825] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.213 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.922629273] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.297 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.924454147] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.297 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.930464759] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.047 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.966237927] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.129 for reason 'discarding message because the queue is full'
+[INFO] [1745419351.967092618] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.381 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.970897801] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.381 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419351.996092174] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.465 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.004382537] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.465 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.044537911] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.549 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.055767994] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.549 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.105120907] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.634 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.108549625] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.634 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.120500373] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.718 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.123113478] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.718 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.134813074] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.213 for reason 'discarding message because the queue is full'
+[INFO] [1745419352.165558600] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.802 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.166476776] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.802 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.231178166] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.887 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.232114760] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.887 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.266422072] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.971 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.268129497] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.971 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.356953733] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.297 for reason 'discarding message because the queue is full'
+[INFO] [1745419352.435754717] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.056 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.436606443] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.056 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.516287355] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.381 for reason 'discarding message because the queue is full'
+[INFO] [1745419352.532854417] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.465 for reason 'discarding message because the queue is full'
+[INFO] [1745419352.579264054] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.549 for reason 'discarding message because the queue is full'
+[INFO] [1745419352.656511865] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.139 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.659012865] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.139 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.755703858] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.634 for reason 'discarding message because the queue is full'
+[INFO] [1745419352.813887543] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.235 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.815148515] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.235 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.821746502] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.718 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.833242849] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.308 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.833611583] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.308 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.866604897] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.802 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.880349793] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.392 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.880736722] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.392 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.931305786] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.887 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419352.967134912] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419349.971 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.030865363] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.056 for reason 'discarding message because the queue is full'
+[INFO] [1745419353.037297682] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.139 for reason 'discarding message because the queue is full'
+[INFO] [1745419353.056597203] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.476 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.056614320] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.476 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.062645539] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.235 for reason 'discarding message because the queue is full'
+[INFO] [1745419353.086008127] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.308 for reason 'discarding message because the queue is full'
+[INFO] [1745419353.125591589] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.392 for reason 'discarding message because the queue is full'
+[INFO] [1745419353.220661642] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.561 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.221478195] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.561 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.289912283] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.645 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.291916692] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.645 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.303547099] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.729 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.304000814] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.729 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.316411906] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.814 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.316573163] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.814 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.331921472] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.898 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.332840691] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.898 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.337466042] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.982 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.342463216] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.982 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.360678938] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.066 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.364402726] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.066 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.385005227] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.476 for reason 'discarding message because the queue is full'
+[INFO] [1745419353.386413025] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.150 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.387555917] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.150 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.426558455] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.235 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.430241845] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.235 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.684276572] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.319 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.685586940] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.319 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.919792369] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.561 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419353.991192859] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.645 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.003749923] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.729 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.015645903] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.814 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.031664327] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.898 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.038064197] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419350.982 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.063532783] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.066 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.086819157] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.150 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.126289303] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.235 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.346796906] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745419354.347094150] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1745419354.347210582] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[INFO] [1745419354.348243509] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745419354.348542182] [lifecycle_manager_localization]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1745419354.348666300] [lifecycle_manager_localization]: [34m[1mDeactivating amcl[0m[0m
+[INFO] [1745419354.358848859] [velocity_smoother]: Deactivating
+[INFO] [1745419354.359472621] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745419354.370851339] [amcl]: Deactivating
+[INFO] [1745419354.371149418] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745419354.385902200] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.319 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.527464666] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.403 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.527606623] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.403 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.952637711] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.487 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419354.953434061] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.487 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.041257537] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.572 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.045917399] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.572 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.115754529] [lifecycle_manager_localization]: [34m[1mDeactivating map_server[0m[0m
+[INFO] [1745419355.117758772] [map_server]: Deactivating
+[INFO] [1745419355.118094975] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745419355.227390804] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.403 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.294632254] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.656 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.295629429] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.656 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.463779878] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.740 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.464263838] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.740 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.473148253] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[INFO] [1745419355.476895511] [waypoint_follower]: Deactivating
+[INFO] [1745419355.477207248] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745419355.498399699] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.909 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.498455925] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.909 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.584825867] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745419351.487 for reason 'discarding message because the queue is full'
+[INFO] [1745419355.590635784] [lifecycle_manager_localization]: [34m[1mCleaning up amcl[0m[0m
+[INFO] [1745419355.592524179] [amcl]: Cleaning up
+[INFO] [1745419355.665552695] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419352.330 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.666417947] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419352.330 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.761768012] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419352.835 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.761916308] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419352.835 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.806828320] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419352.919 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.809846110] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419352.919 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.836880980] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.004 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.837726852] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.004 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.865054063] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.087 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.865395742] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.087 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.887630660] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.172 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.900414618] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.172 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.910043926] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[INFO] [1745419355.911805743] [bt_navigator]: Deactivating
+[INFO] [1745419355.912121286] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745419355.952279975] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.256 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.957059732] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.256 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.995213843] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.341 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419355.996998010] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.341 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.269266274] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.425 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.270898541] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.425 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.283932433] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.509 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.285045211] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.509 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.289545805] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.593 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.290436944] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.593 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.294857744] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.677 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.296941269] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.677 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.309624449] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.762 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419356.311328417] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419353.762 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419361.224328966] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419357.812 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419361.225062100] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419357.812 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419361.804818638] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[INFO] [1745419361.829199430] [behavior_server]: Deactivating
+[INFO] [1745419361.829579199] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745419362.692118633] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419357.891 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.710294847] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419357.973 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.711186001] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419358.057 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.738738032] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[INFO] [1745419362.740606487] [planner_server]: Deactivating
+[INFO] [1745419362.740996754] [global_costmap.global_costmap]: Deactivating
+[INFO] [1745419362.857588252] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745419362.857896899] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745419362.896369191] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419358.148 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.912559114] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419358.225 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.916527374] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419358.310 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.918489155] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419358.402 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.964160292] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419360.423 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419362.966528018] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419360.423 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419363.044592258] [lifecycle_manager_localization]: [34m[1mCleaning up map_server[0m[0m
+[INFO] [1745419363.046775304] [map_server]: Cleaning up
+[INFO] [1745419363.072344016] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[INFO] [1745419363.074937956] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419361.097 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419363.075824403] [smoother_server]: Deactivating
+[INFO] [1745419363.076104220] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745419363.145017923] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419361.771 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419363.279662943] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419361.932 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419363.300875174] [lifecycle_manager_localization]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1745419363.337599414] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[INFO] [1745419363.340428329] [controller_server]: Deactivating
+[INFO] [1745419363.340826217] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745419363.449527289] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745419363.487077733] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419362.016 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419363.577820298] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745419362.353 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745419363.631715170] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[INFO] [1745419363.635223999] [velocity_smoother]: Cleaning up
+[INFO] [1745419363.752157415] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[INFO] [1745419363.759780310] [waypoint_follower]: Cleaning up
+[INFO] [1745419364.257318296] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[INFO] [1745419364.261192463] [bt_navigator]: Cleaning up
+[INFO] [1745419368.677210728] [bt_navigator]: Completed Cleaning up
+[INFO] [1745419368.690205569] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[INFO] [1745419368.691721020] [behavior_server]: Cleaning up
+[INFO] [1745419370.256473958] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[INFO] [1745419370.259366910] [planner_server]: Cleaning up
+[INFO] [1745419370.790042819] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745419370.881833180] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745419370.882307583] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1745419371.251558328] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[INFO] [1745419371.252809982] [smoother_server]: Cleaning up
+[INFO] [1745419371.718274706] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[INFO] [1745419371.719659260] [controller_server]: Cleaning up
+[INFO] [1745419371.854596349] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745419372.236573962] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1745419415.062786398] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745419415.063481394] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1745419415.064177799] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745419415.064365123] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1745419415.064510448] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745419415.064624091] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745419415.118806632] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1745419415.290637746] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1745419415.290958686] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745419415.291060046] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1745419415.291187251] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745419415.291277625] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1745419415.291396475] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745419415.291484532] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1745419415.291601900] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745419415.291688513] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1745419415.291806047] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745419415.291893530] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1745419415.292006062] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745419415.292090711] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745419415.292200872] [controller_server]: Destroying bond (controller_server) to lifecycle manager.

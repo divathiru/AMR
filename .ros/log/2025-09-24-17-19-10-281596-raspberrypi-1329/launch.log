@@ -1,0 +1,103 @@
+1758714550.2905023 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-09-24-17-19-10-281596-raspberrypi-1329
+1758714550.2917390 [INFO] [launch]: Default logging verbosity is set to INFO
+1758714562.1291158 [INFO] [robot_state_publisher-1]: process started with pid [1392]
+1758714562.1418149 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [1394]
+1758714562.1488223 [INFO] [joint_state_publisher-3]: process started with pid [1396]
+1758714562.1661654 [INFO] [diff-4]: process started with pid [1398]
+1758714562.1726198 [INFO] [imucontrol-5]: process started with pid [1400]
+1758714570.8570344 [joint_state_publisher-3] [INFO] [1758714570.855259454] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1758714572.0987394 [diff-4] [INFO] [1758714572.097320410] [diff_tf]: -I- diff_tf started
+1758714572.4981554 [diff-4] [INFO] [1758714572.496558592] [diff_tf]: Subscribed to /left_encoder_ticks and /right_encoder_ticks topics
+1758714574.0957751 [imucontrol-5] [INFO] [1758714574.094365504] [robot_controller_node]: Connected to Arduino on /dev/arduino
+1758714574.1176198 [imucontrol-5] [INFO] [1758714574.116230112] [robot_controller_node]: Robot controller node initialized
+1758714574.1310866 [imucontrol-5] [INFO] [1758714574.128725411] [robot_controller_node]: Listening for cmd_vel input on /cmd_vel
+1758714574.1461010 [imucontrol-5] [INFO] [1758714574.141619235] [robot_controller_node]: Max linear velocity: 0.8 m/s
+1758714574.1813917 [imucontrol-5] [INFO] [1758714574.180007926] [robot_controller_node]: Max angular velocity: 0.8 rad/s
+1758714574.1992238 [imucontrol-5] [INFO] [1758714574.197650655] [robot_controller_node]: Speed scale: 1.0
+1758714581.6862321 [INFO] [joy_node-6]: process started with pid [1704]
+1758714581.6878695 [INFO] [teleop_node-7]: process started with pid [1706]
+1758714582.0693426 [teleop_node-7] [INFO] [1758714582.062843052] [TeleopTwistJoy]: Teleop enable button 2.
+1758714582.0716200 [teleop_node-7] [INFO] [1758714582.063258040] [TeleopTwistJoy]: Turbo on button 5.
+1758714582.0741229 [teleop_node-7] [INFO] [1758714582.063335318] [TeleopTwistJoy]: Linear axis x on 1 at scale 0.700000.
+1758714582.0768204 [teleop_node-7] [INFO] [1758714582.063410190] [TeleopTwistJoy]: Turbo for linear axis x is scale 1.500000.
+1758714582.0788829 [teleop_node-7] [INFO] [1758714582.063472969] [TeleopTwistJoy]: Angular axis yaw on 0 at scale 0.400000.
+1758714582.0809186 [teleop_node-7] [INFO] [1758714582.063530729] [TeleopTwistJoy]: Turbo for angular axis yaw is scale 1.000000.
+1758714582.7754502 [joy_node-6] [INFO] [1758714582.773972392] [joy_node]: Opened joystick: Xbox 360 Controller.  deadzone: 0.300000
+1758714591.6228662 [INFO] [webserver_pub-8]: process started with pid [1800]
+1758714601.6359339 [INFO] [amr_camera_node-9]: process started with pid [1893]
+1758714603.9684057 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1758714604.4126999 [joy_node-6] [INFO] [1758714603.964367256] [rclcpp]: signal_handler(signum=2)
+1758714604.4212282 [teleop_node-7] [INFO] [1758714603.964403127] [rclcpp]: signal_handler(signum=2)
+1758714604.4948313 [diff-4] Traceback (most recent call last):
+1758714604.4980731 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1758714604.5079756 [diff-4]     sys.exit(load_entry_point('amr-bringup==0.0.0', 'console_scripts', 'diff')())
+1758714604.5226531 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/diff.py", line 179, in main
+1758714604.5285523 [diff-4]     rclpy.spin(diff_tf)
+1758714604.5447910 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1758714604.5534954 [diff-4]     executor.spin_once()
+1758714604.5570133 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1758714604.5592585 [diff-4]     self._spin_once_impl(timeout_sec)
+1758714604.5617883 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 728, in _spin_once_impl
+1758714604.5721622 [diff-4]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+1758714604.5817356 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 711, in wait_for_ready_callbacks
+1758714604.5854902 [diff-4]     return next(self._cb_iter)
+1758714604.5880804 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 608, in _wait_for_ready_callbacks
+1758714604.5904467 [diff-4]     wait_set.wait(timeout_nsec)
+1758714604.5924928 [diff-4] KeyboardInterrupt
+1758714604.6080351 [imucontrol-5] [INFO] [1758714604.035460943] [robot_controller_node]: Shutting down robot controller node
+1758714604.6106074 [imucontrol-5] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1758714604.6128116 [imucontrol-5] [ERROR] [1758714604.078859066] [robot_controller_node]: Error reading serial data: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1758714604.6156149 [imucontrol-5] Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:389
+1758714604.6418970 [ERROR] [amr_camera_node-9]: process has died [pid 1893, exit code -2, cmd '/home/amr/amr_ws/install/amr_camera/lib/amr_camera/amr_camera_node --ros-args'].
+1758714604.7721095 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.8039768 [imucontrol-5] Traceback (most recent call last):
+1758714604.8347118 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.8493874 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.8507991 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.8518903 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.8531017 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.8547840 [ERROR] [teleop_node-7]: process has died [pid 1706, exit code -2, cmd '/opt/ros/humble/lib/teleop_twist_joy/teleop_node --ros-args -r __node:=teleop_twist_joy_node --params-file /opt/ros/humble/share/teleop_twist_joy/config/xbox.config.yaml --params-file /tmp/launch_params_wnfq8o3z -r /cmd_vel:=cmd_vel'].
+1758714604.8586249 [teleop_node-7] [INFO] [1758714604.717896940] [rclcpp]: signal_handler(signum=2)
+1758714604.8621824 [joy_node-6] [INFO] [1758714604.717958126] [rclcpp]: signal_handler(signum=2)
+1758714604.8695455 [imucontrol-5] Traceback (most recent call last):
+1758714604.8709636 [imucontrol-5]     self._wait_for_tstate_lock(timeout=max(timeout, 0))
+1758714604.8719261 [imucontrol-5]   File "/usr/lib/python3.10/threading.py", line 1116, in _wait_for_tstate_lock
+1758714604.8729696 [imucontrol-5]     if lock.acquire(block, timeout):
+1758714604.8740234 [imucontrol-5] KeyboardInterrupt
+1758714604.8750408 [imucontrol-5] "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 388, in main
+1758714604.8761163 [imucontrol-5]     robot_controller_node.destroy_node()
+1758714604.8772254 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/python3.10/site-packages/amr_bringup/imucontrol.py", line 362, in destroy_node
+1758714604.8783317 [imucontrol-5]     self.serial_thread.join(timeout=1.0)
+1758714604.8814566 [imucontrol-5]   File "/usr/lib/python3.10/threading.py", line 1100, in join
+1758714604.8988364 [ERROR] [imucontrol-5]: process has died [pid 1400, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].
+1758714604.9321249 [teleop_node-7] [INFO] [1758714604.727577410] [rclcpp]: signal_handler(signum=2)
+1758714604.9360061 [teleop_node-7] [INFO] [1758714604.730762690] [rclcpp]: signal_handler(signum=2)
+1758714604.9374170 [teleop_node-7] [INFO] [1758714604.733287739] [rclcpp]: signal_handler(signum=2)
+1758714604.9388907 [teleop_node-7] [INFO] [1758714604.736631465] [rclcpp]: signal_handler(signum=2)
+1758714604.9498558 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.9541605 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714604.9588516 [ERROR] [ydlidar_ros2_driver_node-2]: process has died [pid 1394, exit code -2, cmd '/home/amr/amr_ws/install/ydlidar_ros2_driver/lib/ydlidar_ros2_driver/ydlidar_ros2_driver_node --ros-args -r __node:=ydlidar_ros2_driver_node --params-file /tmp/launch_params_1r_2ylr4'].
+1758714604.9607005 [ERROR] [joint_state_publisher-3]: process has died [pid 1396, exit code -2, cmd '/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher --params-file /tmp/launch_params_sxmtw3go'].
+1758714604.9642467 [joy_node-6] [INFO] [1758714604.727050459] [rclcpp]: signal_handler(signum=2)
+1758714604.9655476 [joy_node-6] [INFO] [1758714604.730037866] [rclcpp]: signal_handler(signum=2)
+1758714604.9665475 [joy_node-6] [INFO] [1758714604.737290844] [rclcpp]: signal_handler(signum=2)
+1758714604.9683657 [ERROR] [webserver_pub-8]: process has died [pid 1800, exit code -2, cmd 'ros2 run amr_web webserver_pub'].
+1758714604.9708600 [ERROR] [diff-4]: process has died [pid 1398, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1758714604.9728553 [ERROR] [joy_node-6]: process has died [pid 1704, exit code -2, cmd '/opt/ros/humble/lib/joy/joy_node --ros-args -r __node:=joy_node --params-file /tmp/launch_params_qxz_xg_o'].
+1758714604.9804192 [joint_state_publisher-3] Traceback (most recent call last):
+1758714604.9817877 [joint_state_publisher-3]   File "/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher", line 33, in <module>
+1758714604.9828961 [joint_state_publisher-3]     sys.exit(load_entry_point('joint-state-publisher==2.4.0', 'console_scripts', 'joint_state_publisher')())
+1758714604.9839013 [joint_state_publisher-3]   File "/opt/ros/humble/lib/python3.10/site-packages/joint_state_publisher/joint_state_publisher.py", line 470, in main
+1758714604.9850101 [joint_state_publisher-3]     jsp.destroy_node()
+1758714604.9858468 [joint_state_publisher-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1690, in destroy_node
+1758714604.9867504 [joint_state_publisher-3]     self.__node.destroy_when_not_in_use()
+1758714604.9877057 [joint_state_publisher-3] KeyboardInterrupt
+1758714604.9950311 [joy_node-6] [INFO] [1758714604.829403323] [rclcpp]: signal_handler(signum=2)
+1758714604.9993851 [joy_node-6] [INFO] [1758714604.840676090] [rclcpp]: signal_handler(signum=2)
+1758714605.0006359 [joy_node-6] [INFO] [1758714604.841284042] [rclcpp]: signal_handler(signum=2)
+1758714605.0017476 [joy_node-6] [INFO] [1758714604.842516687] [rclcpp]: signal_handler(signum=2)
+1758714605.0029407 [joy_node-6] [INFO] [1758714604.844541063] [rclcpp]: signal_handler(signum=2)
+1758714605.0359545 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714605.0388186 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714605.0438347 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1758714605.0493650 [ERROR] [robot_state_publisher-1]: process has died [pid 1392, exit code -2, cmd '/opt/ros/humble/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher --params-file /tmp/launch_params_npjx86gp'].

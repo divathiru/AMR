@@ -1,0 +1,863 @@
+[INFO] [1745831535.588946392] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745831535.861886350] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745831535.865069289] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745831535.868837430] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745831535.876763345] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745831536.038151625] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831536.055211840] [map_server]: Creating
+[INFO] [1745831536.085390245] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745831536.122357405] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745831536.122595415] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745831536.352276549] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831536.448638036] [controller_server]: Creating controller server
+[INFO] [1745831536.575543231] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831536.584492851] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745831536.624447254] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745831536.640531430] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745831536.640763477] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745831536.779820138] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831536.786857031] [amcl]: Creating
+[INFO] [1745831536.850528667] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1745831536.863170690] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745831536.863398941] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745831537.016344359] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831537.048109359] [smoother_server]: Creating smoother server
+[INFO] [1745831537.058694458] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745831537.066923809] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745831537.067177837] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745831537.193108231] [lifecycle_manager_localization]: Creating
+[INFO] [1745831537.235737413] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745831537.237080068] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1745831537.244593259] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745831537.244871342] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745831537.325747068] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745831537.327603723] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745831537.330098318] [map_server]: Configuring
+[INFO] [1745831537.330609040] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1745831537.335041639] [map_io]: resolution: 0.05
+[INFO] [1745831537.335269909] [map_io]: origin[0]: -27.5
+[INFO] [1745831537.335351202] [map_io]: origin[1]: -68
+[INFO] [1745831537.335419607] [map_io]: origin[2]: 0
+[INFO] [1745831537.335488512] [map_io]: free_thresh: 0.25
+[INFO] [1745831537.335846795] [map_io]: occupied_thresh: 0.65
+[INFO] [1745831537.335944347] [map_io]: mode: trinary
+[INFO] [1745831537.336645452] [map_io]: negate: 0
+[INFO] [1745831537.339312929] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1745831537.498138634] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831537.536446528] [planner_server]: Creating
+[INFO] [1745831537.768915276] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831537.778261882] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1745831537.857719400] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1745831537.887629430] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745831537.891001086] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745831538.094156275] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831538.168565336] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1745831538.181275453] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745831538.181563405] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745831538.423395808] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831538.424139022] [bt_navigator]: Creating
+[INFO] [1745831538.449010682] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1745831538.454650627] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745831538.456184738] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745831538.666306765] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831538.675893493] [waypoint_follower]: Creating
+[INFO] [1745831538.704792379] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1745831538.710506840] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745831538.710747738] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745831538.944308791] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745831538.964862662] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745831538.965084413] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745831539.160752424] [lifecycle_manager_navigation]: Creating
+[INFO] [1745831539.230731116] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745831539.441540700] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745831539.441861411] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745831539.442849727] [controller_server]: Configuring controller interface
+[INFO] [1745831539.444923782] [controller_server]: getting goal checker plugins..
+[INFO] [1745831539.448863307] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745831539.449292514] [local_costmap.local_costmap]: Configuring
+[INFO] [1745831539.543921119] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745831539.590243123] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745831539.708844423] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745831539.712205172] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745831539.750106331] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745831539.890452184] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745831539.927589536] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745831539.953773060] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745831539.982650672] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745831540.023999653] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745831540.227876252] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745831540.251846561] [controller_server]: Critic plugin initialized
+[INFO] [1745831540.259727705] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745831540.290078398] [controller_server]: Critic plugin initialized
+[INFO] [1745831540.297729680] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745831540.313781643] [controller_server]: Critic plugin initialized
+[INFO] [1745831540.321657250] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745831540.347023139] [controller_server]: Critic plugin initialized
+[INFO] [1745831540.355141793] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745831540.377712005] [controller_server]: Critic plugin initialized
+[INFO] [1745831540.385324825] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745831540.400420026] [controller_server]: Critic plugin initialized
+[INFO] [1745831540.403357940] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745831540.409411001] [controller_server]: Critic plugin initialized
+[INFO] [1745831540.409679954] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745831540.513371913] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745831540.514762567] [smoother_server]: Configuring smoother server
+[INFO] [1745831540.616061463] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745831540.670730008] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1745831540.763494636] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745831540.777865159] [planner_server]: Configuring
+[INFO] [1745831540.778248645] [global_costmap.global_costmap]: Configuring
+[INFO] [1745831540.784319669] [map_io]: Read map /home/amr/amr_map.pgm: 1799 X 1590 map @ 0.05 m/cell
+[INFO] [1745831540.907887917] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745831540.909336013] [amcl]: Configuring
+[INFO] [1745831540.909997064] [amcl]: initTransforms
+[INFO] [1745831540.920028261] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745831540.991507612] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745831541.015733210] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745831541.016016348] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745831541.054965886] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745831541.159161618] [amcl]: initPubSub
+[INFO] [1745831541.174107770] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745831541.174327892] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745831541.218867712] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745831541.273249145] [amcl]: Subscribed to map topic.
+[INFO] [1745831541.393060913] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745831541.394189946] [map_server]: Activating
+[INFO] [1745831541.449552418] [amcl]: Received a 1799 X 1590 map @ 0.050 m/pix
+[INFO] [1745831542.002923403] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745831542.402423606] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1745831541.084 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745831542.643624171] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745831542.643942716] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745831542.664522281] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 1799 X 1590 at 0.050000 m/pix
+[INFO] [1745831542.672632863] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1745831542.789192354] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745831542.789451641] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745831542.790503882] [amcl]: Activating
+[INFO] [1745831542.790758984] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745831542.850181670] [amcl]: createLaserObject
+[INFO] [1745831542.938963592] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745831542.939230508] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745831542.939385910] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745831542.956363140] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745831542.958192631] [behavior_server]: Configuring
+[INFO] [1745831543.096071080] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745831543.104033631] [behavior_server]: Configuring spin
+[INFO] [1745831543.202553368] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745831543.210972310] [behavior_server]: Configuring backup
+[INFO] [1745831543.317548428] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745831543.324563236] [behavior_server]: Configuring drive_on_heading
+[INFO] [1745831543.433377404] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1745831543.446249652] [behavior_server]: Configuring assisted_teleop
+[INFO] [1745831543.568370701] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745831543.575826938] [behavior_server]: Configuring wait
+[INFO] [1745831543.664124276] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745831543.665783588] [bt_navigator]: Configuring
+[INFO] [1745831545.040844937] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745831545.042444584] [waypoint_follower]: Configuring
+[INFO] [1745831545.228197965] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745831545.252398633] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745831545.253987448] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1745831545.332755643] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745831545.334359494] [controller_server]: Activating
+[INFO] [1745831545.334714389] [local_costmap.local_costmap]: Activating
+[INFO] [1745831545.334884031] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745831545.335612339] [local_costmap.local_costmap]: start
+[INFO] [1745831545.700427447] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745831545.842719059] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745831545.843033474] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745831545.844357316] [smoother_server]: Activating
+[INFO] [1745831545.844671287] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1745831545.990916185] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745831545.991250396] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745831545.992903764] [planner_server]: Activating
+[INFO] [1745831545.994279919] [global_costmap.global_costmap]: Activating
+[INFO] [1745831545.994494504] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745831545.994650443] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745831546.494817338] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745831546.937546059] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745831546.994946531] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831547.300927873] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831547.494778925] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831547.894759527] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831547.994751686] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831548.307271413] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831548.494761562] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831548.894170677] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831548.987245256] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745831548.994766661] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831549.405603095] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831549.494776506] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831549.901871644] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831549.994765093] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831550.405805144] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831550.494758407] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831550.993043633] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831550.994779092] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745831551.076097757] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745831551.494758264] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745831551.506163168] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831551.583460121] [amcl]: initialPoseReceived
+[WARN] [1745831551.585882722] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1745831551.583851 but the latest data is at time 1745831551.508129, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1745831551.586183638] [amcl]: Setting pose (1745831551.586176): 4.003 -1.486 -1.571
+[INFO] [1745831551.994839804] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1745831551.906991 but the earliest data is at time 1745831552.578428, when looking up transform from frame [base_footprint] to frame [map]
+[ERROR] [1745831552.000700603] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831552.494888536] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1745831552.407429 but the earliest data is at time 1745831552.578428, when looking up transform from frame [base_footprint] to frame [map]
+[ERROR] [1745831552.505686795] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831552.995906475] [global_costmap.global_costmap]: start
+[ERROR] [1745831553.101050513] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831553.595627457] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831554.099493594] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831554.604377840] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831555.107320775] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831555.470393205] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1745831555.500672308] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[ERROR] [1745831555.611305742] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831556.170646926] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745831556.170996303] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745831556.175207439] [behavior_server]: Activating
+[INFO] [1745831556.175486244] [behavior_server]: Activating spin
+[INFO] [1745831556.175681293] [behavior_server]: Activating backup
+[INFO] [1745831556.175815418] [behavior_server]: Activating drive_on_heading
+[INFO] [1745831556.175930581] [behavior_server]: Activating assisted_teleop
+[INFO] [1745831556.176045077] [behavior_server]: Activating wait
+[INFO] [1745831556.176199146] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[ERROR] [1745831556.199491063] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831556.713741004] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831556.851827524] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745831556.853811846] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1745831556.855417662] [bt_navigator]: Activating
+[ERROR] [1745831557.210318807] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831557.804636356] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831558.126197712] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745831558.278180207] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745831558.278408755] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745831558.281930507] [waypoint_follower]: Activating
+[INFO] [1745831558.282300569] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[ERROR] [1745831558.300589566] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831558.443184635] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745831558.443467607] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745831558.446059928] [velocity_smoother]: Activating
+[INFO] [1745831558.446527227] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745831558.624339855] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745831558.624571921] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745831558.624683195] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[ERROR] [1745831559.308474555] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831559.904679184] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831560.399171816] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831560.900219982] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831561.405614663] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831561.907680023] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831562.496042263] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831562.999941789] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831563.504422226] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831564.007256903] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831564.598881782] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831565.099054154] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831565.613927817] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831566.191707500] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831566.610981839] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831567.205633840] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831567.700914113] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831568.293211382] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831568.563193131] [bt_navigator]: Begin navigating from current location (3.97, -1.52) to (3.99, -2.39)
+[ERROR] [1745831568.797388426] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831568.902144871] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.9870 Hz
+[INFO] [1745831568.966996829] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1745831568.967447296] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[ERROR] [1745831569.308033520] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831569.800522759] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831570.305272843] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831570.310632227] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3946 Hz
+[INFO] [1745831570.368393798] [controller_server]: Passing new path to controller.
+[ERROR] [1745831570.811739063] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831570.901972962] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831571.399697991] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831571.711052697] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.4312 Hz
+[INFO] [1745831571.768399418] [controller_server]: Passing new path to controller.
+[ERROR] [1745831571.898478979] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831572.402994812] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831572.908812895] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831573.135566090] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.1260 Hz
+[INFO] [1745831573.268401705] [controller_server]: Passing new path to controller.
+[ERROR] [1745831573.410867478] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831573.495021842] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831574.006185148] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831574.501961925] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831574.627411142] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.7587 Hz
+[INFO] [1745831574.768506937] [controller_server]: Passing new path to controller.
+[ERROR] [1745831575.098768129] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831575.510169847] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831575.602338108] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831576.097674339] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831576.198433971] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.3193 Hz
+[INFO] [1745831576.268388849] [controller_server]: Passing new path to controller.
+[ERROR] [1745831576.689690859] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831577.104997106] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831577.609813257] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831577.653785918] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.0085 Hz
+[INFO] [1745831577.768380611] [controller_server]: Passing new path to controller.
+[ERROR] [1745831578.195660061] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831578.699703701] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831578.969302965] [controller_server]: Failed to make progress
+[WARN] [1745831578.970085422] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[WARN] [1745831579.059104135] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3992 Hz
+[INFO] [1745831579.064946564] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1745831579.074426974] [controller_server]: Received a goal, begin computing control effort.
+[ERROR] [1745831579.203687663] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831579.349061093] [controller_server]: Passing new path to controller.
+[WARN] [1745831579.361893010] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[ERROR] [1745831579.708288419] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831580.304372832] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831580.459207949] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3992 Hz
+[INFO] [1745831580.562042694] [controller_server]: Passing new path to controller.
+[ERROR] [1745831580.808063508] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831581.305797996] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831581.806887125] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831581.863726947] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3516 Hz
+[INFO] [1745831582.062040341] [controller_server]: Passing new path to controller.
+[ERROR] [1745831582.409760627] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831582.900781197] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831583.376317249] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.8265 Hz
+[ERROR] [1745831583.402225994] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831583.554386209] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831583.570469699] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831583.577925174] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831583.640722531] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1745831583.640987264] [controller_server]: Passing new path to controller.
+[ERROR] [1745831583.663174159] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831583.827313730] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831583.921816099] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[ERROR] [1745831584.639636972] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831584.791918887] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831584.866296527] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1745831584.866552631] [controller_server]: Passing new path to controller.
+[WARN] [1745831584.995006753] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[ERROR] [1745831585.204539779] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831585.484714050] [global_costmap.global_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745831584.918 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745831585.485812906] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745831584.918 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[ERROR] [1745831586.454864721] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831586.567118418] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 1.5367 Hz
+[INFO] [1745831586.721965698] [controller_server]: Passing new path to controller.
+[ERROR] [1745831586.734667573] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831586.850876706] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831587.271727544] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831587.605263179] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831588.150676984] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831588.653812177] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831588.668452163] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 1.0235 Hz
+[WARN] [1745831588.841722832] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1745831588.852287589] [controller_server]: Passing new path to controller.
+[WARN] [1745831588.935583459] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831589.005262516] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831589.006607865] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831589.026969182] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831589.108682868] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831589.110499498] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831589.154232098] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831589.186812235] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831589.254780110] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[ERROR] [1745831589.400491956] [controller_server]: Failed to make progress
+[WARN] [1745831589.418698782] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[ERROR] [1745831589.434587918] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831589.515036531] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1745831589.519140519] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1745831589.542739739] [bt_navigator_navigate_to_pose_rclcpp_node]: Node timed out while executing service call to global_costmap/clear_entirely_global_costmap.
+[INFO] [1745831589.555322844] [behavior_server]: Running spin
+[INFO] [1745831589.556087766] [behavior_server]: Turning 1.57 for spin behavior.
+[ERROR] [1745831589.698341493] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831590.201800460] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831590.707768554] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831591.214213935] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831591.798062978] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831591.923880837] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831592.212523017] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831592.254703715] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831592.300125872] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831592.343803191] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831592.393665088] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831592.831759951] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831593.161734139] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831593.210720141] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831593.353298609] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[ERROR] [1745831593.784918564] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831593.884335062] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831594.015355445] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831594.399323551] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831594.759111977] [behavior_server]: spin completed successfully
+[ERROR] [1745831594.997610480] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831595.230802923] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.0780 Hz
+[INFO] [1745831595.304937516] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1745831595.711442043] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[ERROR] [1745831595.746954394] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831595.920782314] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831596.138595612] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831596.148079484] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831596.242133709] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[ERROR] [1745831596.627203961] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831596.683667651] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.9883 Hz
+[INFO] [1745831596.809589318] [controller_server]: Passing new path to controller.
+[ERROR] [1745831597.017773129] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831597.094623456] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831597.598425345] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831598.109029938] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831598.125781399] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.0100 Hz
+[INFO] [1745831598.209634865] [controller_server]: Passing new path to controller.
+[ERROR] [1745831598.606032840] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831599.193818844] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831599.428046844] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1745831599.532505819] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1745831599.603622365] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.4240 Hz
+[ERROR] [1745831599.611437900] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831599.631648318] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1745831599.635637240] [controller_server]: Controller patience exceeded
+[WARN] [1745831599.641263301] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1745831599.693404356] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1745831599.733578626] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1745831599.810531244] [controller_server]: No valid trajectories out of 110! 
+[INFO] [1745831599.824265201] [controller_server]: Reached the goal!
+[INFO] [1745831599.990378291] [bt_navigator]: Goal succeeded
+[ERROR] [1745831600.119344704] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831600.210356540] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831600.795564412] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831601.299580183] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831601.795404118] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831602.298506248] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831602.809342459] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831603.397053027] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831603.808720900] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831604.395931066] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831604.904494176] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831605.403612135] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831605.907587430] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831606.500289398] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831606.995910242] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831607.509625599] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831608.003060614] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831608.506935968] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831609.093884412] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831609.596690277] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831610.100150319] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831610.612530585] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831611.106641830] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831611.610462535] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831612.196366212] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831612.707409035] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831613.205132651] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831613.708985743] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831614.297468488] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831614.805272583] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831615.306504778] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831615.811995602] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831615.894034626] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831616.311003616] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831616.901331045] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831617.043097623] [bt_navigator]: Begin navigating from current location (3.92, -2.33) to (3.99, -3.41)
+[WARN] [1745831617.363746936] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.1585 Hz
+[ERROR] [1745831617.406395164] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831617.450075271] [controller_server]: Received a goal, begin computing control effort.
+[ERROR] [1745831617.904069954] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831618.405350377] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831618.758273937] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.8164 Hz
+[INFO] [1745831618.855051168] [controller_server]: Passing new path to controller.
+[ERROR] [1745831618.908779160] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831619.504237781] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831619.999728996] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831620.253230394] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.8009 Hz
+[INFO] [1745831620.355092937] [controller_server]: Passing new path to controller.
+[ERROR] [1745831620.503857054] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831621.008206440] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831621.593376507] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831621.725153087] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.0416 Hz
+[INFO] [1745831621.855074901] [controller_server]: Passing new path to controller.
+[ERROR] [1745831622.096352474] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831623.190499236] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831623.282870542] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.3027 Hz
+[INFO] [1745831623.355143263] [controller_server]: Passing new path to controller.
+[ERROR] [1745831623.698458781] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831624.111964513] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831624.195013127] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831624.652686425] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3009 Hz
+[ERROR] [1745831624.698593748] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831624.755061221] [controller_server]: Passing new path to controller.
+[ERROR] [1745831625.208936085] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831625.705261984] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831626.146540642] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.8911 Hz
+[ERROR] [1745831626.208450431] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831626.255871706] [controller_server]: Passing new path to controller.
+[ERROR] [1745831626.798540331] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831627.308288357] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831627.455377479] [controller_server]: Failed to make progress
+[WARN] [1745831627.455846245] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1745831627.547362705] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1745831627.552482332] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1745831627.683208690] [controller_server]: Passing new path to controller.
+[WARN] [1745831627.696724768] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[ERROR] [1745831627.803746255] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831628.306835154] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831628.810012832] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831628.853219651] [controller_server]: Passing new path to controller.
+[ERROR] [1745831629.397233231] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831629.902263766] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831630.153429316] [controller_server]: Passing new path to controller.
+[ERROR] [1745831630.489737026] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831630.907963766] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831631.410814656] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 4.8277 Hz
+[ERROR] [1745831631.502469577] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831631.553202607] [controller_server]: Passing new path to controller.
+[ERROR] [1745831631.998908121] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831632.510792938] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831632.853226361] [controller_server]: Passing new path to controller.
+[ERROR] [1745831633.007828205] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831633.511513264] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831634.053212207] [controller_server]: Passing new path to controller.
+[ERROR] [1745831634.105668210] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831634.602768116] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831635.108031569] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831635.303359798] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 4.8301 Hz
+[INFO] [1745831635.453225549] [controller_server]: Passing new path to controller.
+[ERROR] [1745831635.610022812] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831636.197769477] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831636.705324115] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831636.753206761] [controller_server]: Passing new path to controller.
+[ERROR] [1745831637.207169601] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831637.708018384] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831637.755066389] [controller_server]: Failed to make progress
+[WARN] [1745831637.755665615] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[ERROR] [1745831637.867787440] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for compute_path_to_pose in node halt!
+[INFO] [1745831637.873892696] [behavior_server]: Running wait
+[WARN] [1745831638.065700911] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.1809 Hz
+[ERROR] [1745831638.297410474] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831638.799030771] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831639.302744233] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831639.807058571] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831640.394474619] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831640.897961141] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831641.490052312] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831641.906166118] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831642.410019483] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831642.874717602] [behavior_server]: wait completed successfully
+[ERROR] [1745831642.997861940] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831643.197470746] [controller_server]: Received a goal, begin computing control effort.
+[ERROR] [1745831643.502046062] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831644.006044301] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831644.498270726] [controller_server]: Passing new path to controller.
+[ERROR] [1745831644.593823158] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831645.019027338] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831645.096452101] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831645.599825643] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831645.698242942] [controller_server]: Passing new path to controller.
+[ERROR] [1745831646.106017184] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831646.609787990] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831646.798251955] [controller_server]: Passing new path to controller.
+[ERROR] [1745831647.113741580] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831647.197383138] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831647.700187666] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831648.140148214] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.4556 Hz
+[INFO] [1745831648.198242382] [controller_server]: Passing new path to controller.
+[ERROR] [1745831648.204960205] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831648.708590062] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831649.215375513] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831649.300750214] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831649.399612894] [controller_server]: Passing new path to controller.
+[ERROR] [1745831649.805812995] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831650.309779036] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831650.692011070] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3798 Hz
+[INFO] [1745831650.798244996] [controller_server]: Passing new path to controller.
+[ERROR] [1745831650.815024586] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831651.313744208] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831651.395224536] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831651.900340010] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831651.998234455] [controller_server]: Passing new path to controller.
+[ERROR] [1745831652.409577003] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831652.990474996] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831653.198525809] [controller_server]: Failed to make progress
+[WARN] [1745831653.199066278] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1745831653.247736748] [controller_server]: Received a goal, begin computing control effort.
+[ERROR] [1745831653.408595188] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831653.995933201] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831654.500584393] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831654.661907671] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.7430 Hz
+[INFO] [1745831654.752912138] [controller_server]: Passing new path to controller.
+[ERROR] [1745831655.012524272] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831655.603655057] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831656.095873631] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3713 Hz
+[ERROR] [1745831656.096701519] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831656.252916187] [controller_server]: Passing new path to controller.
+[ERROR] [1745831656.599017663] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831657.102871040] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831657.417690482] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831657.611148414] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831657.732776140] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.1104 Hz
+[WARN] [1745831657.788987903] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1745831657.989176682] [controller_server]: Passing new path to controller.
+[ERROR] [1745831658.021811778] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831658.698055172] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831658.711904027] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831659.009175803] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831659.162689745] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831659.258691755] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[WARN] [1745831659.258744791] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831659.407918534] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 1.7877 Hz
+[WARN] [1745831659.528512085] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1745831659.528760116] [controller_server]: Passing new path to controller.
+[WARN] [1745831659.613759263] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831659.660492843] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[ERROR] [1745831660.183540800] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831660.840738365] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831660.925077906] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 2.6652 Hz
+[ERROR] [1745831660.931141437] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831661.012391028] [controller_server]: Passing new path to controller.
+[ERROR] [1745831661.578786180] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831662.143466532] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831662.230585675] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831662.330472925] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1745831662.366872007] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.2687 Hz
+[WARN] [1745831662.438877819] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1745831662.516114867] [controller_server]: Passing new path to controller.
+[WARN] [1745831662.643872647] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[ERROR] [1745831662.721424002] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831662.837647686] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831662.970116528] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831663.160307903] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831663.313262676] [controller_server]: Failed to make progress
+[WARN] [1745831663.314417095] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1745831663.395645896] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1745831663.397844070] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1745831663.700928957] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1745831663.702715881] [controller_server]: Passing new path to controller.
+[ERROR] [1745831663.902594693] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831664.404785228] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831664.912991677] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831665.001097871] [controller_server]: Passing new path to controller.
+[ERROR] [1745831665.496844254] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831666.001448554] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831666.301105549] [controller_server]: Passing new path to controller.
+[ERROR] [1745831666.506164401] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831667.014376562] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831667.501759186] [controller_server]: Passing new path to controller.
+[ERROR] [1745831667.514056975] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831668.110769295] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831668.687815811] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745831668.844690945] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.3842 Hz
+[INFO] [1745831669.001091905] [controller_server]: Passing new path to controller.
+[ERROR] [1745831669.106923576] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831669.694230723] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831670.114695131] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831670.301122646] [controller_server]: Passing new path to controller.
+[ERROR] [1745831670.709388715] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831671.214111242] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831671.501081265] [controller_server]: Passing new path to controller.
+[ERROR] [1745831671.710677527] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831672.296255076] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831672.798807301] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831672.801600612] [controller_server]: Passing new path to controller.
+[ERROR] [1745831673.305026532] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831673.701421285] [controller_server]: Failed to make progress
+[WARN] [1745831673.701953070] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[ERROR] [1745831673.809150032] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831673.817130215] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for compute_path_to_pose in node halt!
+[INFO] [1745831673.823693318] [behavior_server]: Running backup
+[INFO] [1745831673.825213064] [behavior_server]: DriveOnHeading: no acceleration or deceleration limits set
+[ERROR] [1745831674.270846526] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for backup in node halt!
+[INFO] [1745831674.271265313] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1745831674.272612452] [bt_navigator]: Goal canceled
+[ERROR] [1745831674.311337306] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831674.424320712] [behavior_server]: Canceling backup
+[INFO] [1745831674.425034752] [behavior_server]: [backup] [ActionServer] Client requested to cancel the goal. Cancelling.
+[ERROR] [1745831674.896967773] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831675.401933878] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831675.996792820] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831676.409250964] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831676.995360719] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831677.502218170] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831678.002720957] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831678.506702053] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831679.012785033] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831679.597204047] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831680.100972872] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831680.605154486] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831681.108919157] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831681.696244797] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831682.200296147] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831682.703928276] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831683.209635253] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831683.805290189] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831684.298780190] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831684.808795583] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831685.310733445] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831685.810614514] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831686.405115234] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831686.899870082] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831687.406614637] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831687.907490077] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831688.497670780] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831688.998867631] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831689.509992964] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831689.598495029] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831690.006111184] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831690.509363163] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831691.013650937] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831691.097769122] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831691.603433157] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831692.105217183] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831692.694782517] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831693.196641690] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831693.705320280] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831694.297296372] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831694.714206780] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831695.296239080] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831695.811256884] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831696.303751125] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831696.893357659] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831697.395139741] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831697.900757706] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831698.404877736] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831698.995744392] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831699.496248267] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831699.998348131] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831700.503295488] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831701.013881946] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831701.511973939] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831702.097406125] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831702.602369723] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831703.105382403] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831703.610183772] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831704.204848017] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831704.701033015] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831705.204820096] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831705.709263600] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831706.307382734] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831706.803232957] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831707.304060655] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831707.892818000] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831708.403143859] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831708.899062004] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831709.404337204] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831709.906573226] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831710.410486199] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831710.493984578] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831711.008578502] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831711.503220933] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831712.006005406] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831712.510928017] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831713.013391393] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831713.096480653] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831713.601312163] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831714.107223347] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831714.693063150] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831715.195855978] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831715.702971334] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831716.205724654] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831716.706631643] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831717.211326603] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831717.294211360] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831717.807213373] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831718.311675113] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831718.806508794] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831719.308088054] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831719.895001801] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831720.398462767] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831720.902390920] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831721.405898874] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831721.910428727] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831722.501933472] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831723.002117312] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831723.588193946] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831724.094928601] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831724.511150220] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831725.098042901] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831725.604898745] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745831726.105241908] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831726.418720156] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745831726.419118964] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1745831726.419554976] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[ERROR] [1745831726.609357341] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745831728.881740623] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1745831728.883409911] [waypoint_follower]: Deactivating
+[INFO] [1745831728.883640741] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745831728.894378921] [waypoint_follower]: Cleaning up
+[INFO] [1745831729.089910419] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745831729.093989688] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1745831729.097806293] [bt_navigator]: Deactivating
+[INFO] [1745831729.102877157] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745831729.113636411] [bt_navigator]: Cleaning up
+[INFO] [1745831730.160413567] [bt_navigator]: Completed Cleaning up
+[INFO] [1745831730.160766543] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745831730.160881893] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1745831730.161070668] [velocity_smoother]: Deactivating
+[INFO] [1745831730.161225647] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745831730.171818423] [velocity_smoother]: Cleaning up
+[INFO] [1745831730.172096622] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745831730.172215954] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745831730.172351915] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745831730.275536184] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1745831730.275879493] [planner_server]: Deactivating
+[INFO] [1745831730.276435059] [global_costmap.global_costmap]: Deactivating
+[INFO] [1745831730.997811736] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745831730.998072232] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745831731.008575306] [planner_server]: Cleaning up
+[INFO] [1745831731.124614381] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745831731.172500181] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745831731.173714902] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1745831731.280359218] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745831731.280586011] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1745831731.280831229] [smoother_server]: Deactivating
+[INFO] [1745831731.281014115] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745831731.291748946] [smoother_server]: Cleaning up
+[INFO] [1745831731.378735313] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745831731.378956087] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1745831731.379119437] [amcl]: Deactivating
+[INFO] [1745831731.379293601] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745831731.389810194] [amcl]: Cleaning up
+[INFO] [1745831731.449095165] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745831731.449311273] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1745831731.449582694] [behavior_server]: Deactivating
+[INFO] [1745831731.449771506] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745831731.460280414] [behavior_server]: Cleaning up
+[INFO] [1745831731.493203987] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745831731.493411428] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745831731.493663406] [controller_server]: Deactivating
+[INFO] [1745831731.493958309] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745831731.680770081] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745831731.691456894] [controller_server]: Cleaning up
+[INFO] [1745831731.696491740] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745831731.765410596] [rclcpp]: signal_handler(signum=15)
+[INFO] [1745831731.870795710] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745831731.871001411] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1745831731.871191111] [map_server]: Deactivating
+[INFO] [1745831731.871345479] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745831731.881839758] [map_server]: Cleaning up
+[INFO] [1745831731.883200533] [map_server]: Destroying bond (map_server) to lifecycle manager.

@@ -1,0 +1,1066 @@
+[INFO] [1745572669.426862085] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745572669.859556548] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745572669.859855195] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745572669.859964307] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745572669.860053411] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745572669.995516682] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572669.999251240] [map_server]: Creating
+[INFO] [1745572670.017149784] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745572670.099187810] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745572670.099446814] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745572670.305312387] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572670.522270141] [controller_server]: Creating controller server
+[INFO] [1745572671.810423010] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572671.837275143] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745572671.889631095] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745572671.945256866] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745572671.945495892] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745572672.123954284] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572672.136805012] [amcl]: Creating
+[INFO] [1745572672.213001451] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1745572672.257279378] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745572672.257523041] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745572672.449321703] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572672.482820158] [smoother_server]: Creating smoother server
+[INFO] [1745572672.501699358] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745572672.524446699] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745572672.524701492] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745572672.691814289] [lifecycle_manager_localization]: Creating
+[INFO] [1745572672.747691826] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745572672.757040578] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1745572672.785062849] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745572672.785935918] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745572672.843244837] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745572672.844921221] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745572672.847077255] [map_server]: Configuring
+[INFO] [1745572672.847631104] [map_io]: Loading yaml file: /home/amr/3d/amr_map.yaml
+[INFO] [1745572672.859608174] [map_io]: resolution: 0.05
+[INFO] [1745572672.860844984] [map_io]: origin[0]: -6.91
+[INFO] [1745572672.861022658] [map_io]: origin[1]: -7.19
+[INFO] [1745572672.861099447] [map_io]: origin[2]: 0
+[INFO] [1745572672.861171332] [map_io]: free_thresh: 0.25
+[INFO] [1745572672.861239341] [map_io]: occupied_thresh: 0.65
+[INFO] [1745572672.861347591] [map_io]: mode: trinary
+[INFO] [1745572672.861427392] [map_io]: negate: 0
+[INFO] [1745572672.910776403] [map_io]: Loading image_file: /home/amr/3d/amr_map.pgm
+[INFO] [1745572673.021927804] [map_io]: Read map /home/amr/3d/amr_map.pgm: 279 X 182 map @ 0.05 m/cell
+[INFO] [1745572673.132408789] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572673.156208201] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745572673.157461494] [amcl]: Configuring
+[INFO] [1745572673.159901694] [amcl]: initTransforms
+[INFO] [1745572673.180693281] [planner_server]: Creating
+[INFO] [1745572673.375958629] [amcl]: initPubSub
+[INFO] [1745572673.486261914] [amcl]: Subscribed to map topic.
+[INFO] [1745572673.570383644] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745572673.571617725] [map_server]: Activating
+[INFO] [1745572673.573302986] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572673.576432623] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745572673.582126920] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1745572673.587664052] [amcl]: Received a 279 X 182 map @ 0.050 m/pix
+[INFO] [1745572673.734111643] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1745572673.807044870] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745572673.807734288] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745572673.809002913] [amcl]: Activating
+[INFO] [1745572673.809261447] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745572673.828996653] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745572673.829245738] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745572673.848431630] [amcl]: createLaserObject
+[INFO] [1745572673.954840246] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745572673.955131908] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745572673.955320308] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745572674.142271862] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572674.219555061] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1745572674.263019910] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745572674.263330790] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[ERROR] [1745572674.270471477] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572674.342316952] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572674.531243018] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572674.532675762] [bt_navigator]: Creating
+[INFO] [1745572674.559985252] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1745572674.579618533] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745572674.580070190] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[ERROR] [1745572674.758952913] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572674.887391982] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745572674.902458063] [waypoint_follower]: Creating
+[INFO] [1745572674.941686888] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1745572674.966221414] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745572674.967123200] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[WARN] [1745572675.184796397] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572675.244763180] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[ERROR] [1745572675.256998709] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572675.273849932] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745572675.278109089] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745572675.484774690] [lifecycle_manager_navigation]: Creating
+[INFO] [1745572675.543922962] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[ERROR] [1745572675.671457653] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572675.755662013] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572675.791697617] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745572675.792061686] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745572675.795698214] [controller_server]: Configuring controller interface
+[INFO] [1745572675.799377147] [controller_server]: getting goal checker plugins..
+[INFO] [1745572675.808495369] [controller_server]: Controller frequency set to 20.0000Hz
+[INFO] [1745572675.808931158] [local_costmap.local_costmap]: Configuring
+[INFO] [1745572675.904814318] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745572676.010716387] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745572676.183831703] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745572676.190913871] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745572676.233968597] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[ERROR] [1745572676.266373068] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572676.383770121] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745572676.409756067] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745572676.436403871] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745572676.490451656] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745572676.549960437] [controller_server]: Setting transform_tolerance to 0.200000
+[ERROR] [1745572676.759853406] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572676.846332120] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745572676.869536411] [controller_server]: Critic plugin initialized
+[INFO] [1745572676.873980346] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745572676.908682679] [controller_server]: Critic plugin initialized
+[INFO] [1745572676.914244480] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745572676.927955848] [controller_server]: Critic plugin initialized
+[INFO] [1745572676.935983440] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745572676.953906990] [controller_server]: Critic plugin initialized
+[INFO] [1745572676.960121527] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745572676.981842098] [controller_server]: Critic plugin initialized
+[INFO] [1745572676.988723265] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745572677.002594878] [controller_server]: Critic plugin initialized
+[INFO] [1745572677.010670843] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745572677.025930257] [controller_server]: Critic plugin initialized
+[INFO] [1745572677.026235554] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745572677.161113265] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745572677.162031129] [smoother_server]: Configuring smoother server
+[ERROR] [1745572677.183497004] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572677.260450520] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572677.298306829] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745572677.336607294] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1745572677.438498005] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745572677.440213533] [planner_server]: Configuring
+[INFO] [1745572677.440675406] [global_costmap.global_costmap]: Configuring
+[INFO] [1745572677.544066720] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745572677.587044209] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745572677.606562136] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745572677.606840756] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745572677.637321791] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[ERROR] [1745572677.761477607] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572677.779414771] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745572677.781863271] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745572677.818425846] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745572677.981090378] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 279 X 182 at 0.050000 m/pix
+[INFO] [1745572677.996056017] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745572678.001497262] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745572678.111801734] [planner_server]: Planner Server has GridBased  planners available.
+[ERROR] [1745572678.255383782] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572678.348847152] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745572678.350264873] [behavior_server]: Configuring
+[INFO] [1745572678.475394272] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745572678.494858427] [behavior_server]: Configuring spin
+[INFO] [1745572678.666107626] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745572678.683637674] [behavior_server]: Configuring backup
+[ERROR] [1745572678.755028598] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572678.819564747] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745572678.839353534] [behavior_server]: Configuring drive_on_heading
+[INFO] [1745572678.944293373] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1745572678.977717433] [behavior_server]: Configuring assisted_teleop
+[INFO] [1745572679.124677687] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745572679.140759626] [behavior_server]: Configuring wait
+[INFO] [1745572679.231260456] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745572679.232787409] [bt_navigator]: Configuring
+[ERROR] [1745572679.256521141] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572679.347371823] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[ERROR] [1745572679.677714649] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572679.762976882] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572680.252143836] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572680.784010738] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572680.922941617] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745572680.924598316] [waypoint_follower]: Configuring
+[ERROR] [1745572681.173171328] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572681.184635619] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745572681.205322862] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745572681.207002180] [velocity_smoother]: Configuring velocity smoother
+[ERROR] [1745572681.255080182] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572681.313500080] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745572681.315381418] [controller_server]: Activating
+[INFO] [1745572681.316298598] [local_costmap.local_costmap]: Activating
+[INFO] [1745572681.316719868] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745572681.317519751] [local_costmap.local_costmap]: start
+[WARN] [1745572681.426358908] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572681.531593348] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745572681.666967502] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745572681.667282241] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745572681.670269576] [smoother_server]: Activating
+[INFO] [1745572681.670737529] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[ERROR] [1745572681.760572139] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572681.822755969] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745572681.822991543] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745572681.824327740] [planner_server]: Activating
+[INFO] [1745572681.824941779] [global_costmap.global_costmap]: Activating
+[INFO] [1745572681.825090155] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745572681.825220914] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572682.254719243] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572682.325347988] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572682.758470582] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572682.825347893] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572683.262114058] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572683.325355167] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745572683.504658929] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[ERROR] [1745572683.767119078] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572683.825340600] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572684.263230242] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572684.325329850] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572684.762103052] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572684.825357687] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572685.262169749] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572685.325341694] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745572685.512515158] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[ERROR] [1745572685.763291967] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572685.825431837] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572686.265054914] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572686.325362048] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745572686.825323101] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572686.844124918] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572687.261435002] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572687.325333065] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745572687.515489261] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[ERROR] [1745572687.762415757] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572687.825339770] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745572688.325328846] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572688.355537666] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572688.825371553] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572688.856588021] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572689.325330972] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572689.357901380] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572689.521409050] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572689.825378024] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572689.862213590] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572690.325331436] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572690.361000422] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572690.825327296] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572690.865120535] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572691.325328929] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572691.355544180] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572691.528693726] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572691.825390545] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572691.865466380] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572692.325522471] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572692.361751287] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572692.825666377] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572692.864232087] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572693.325345649] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572693.444581897] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572693.537298993] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572693.825355366] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572693.945392893] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572694.325426695] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572694.363777538] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572694.825378093] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572694.866815164] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572695.325303258] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572695.452653271] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572695.537925935] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572695.825340670] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572695.954493968] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572696.325343655] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572696.461735188] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572696.825347276] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572696.963201802] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572697.325337610] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572697.465051164] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572697.545387051] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572697.825351410] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572697.966004403] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572698.325820493] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572698.415988321] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572698.480201299] [amcl]: New subscription discovered on topic '/particle_cloud', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1745572698.825354529] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572698.914040418] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572699.045770466] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572699.325766705] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572699.407247860] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572699.604596477] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572699.825563606] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572699.968148674] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572700.325349727] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572700.558163653] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572700.825511151] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572700.968609599] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572701.055491995] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572701.325346006] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572701.553026646] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572701.648307046] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572701.825336460] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572702.060686940] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572702.325336591] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572702.561060714] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572702.825348838] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572703.062769671] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572703.325302038] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572703.560458091] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572703.718050163] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572703.825731149] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572704.060223976] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572704.325316309] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572704.551052025] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572704.825344313] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572704.966635142] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572705.325313098] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572705.465894344] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572705.793649965] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572705.825316967] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572705.963543010] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572706.325339525] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572706.460249255] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572706.825808861] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572706.957786820] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572707.325334214] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572707.449446975] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572707.825339655] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745572707.872679648] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[ERROR] [1745572707.958620911] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572708.325332459] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572708.456866073] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572708.825358641] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572708.952164228] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572709.325328978] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572709.366717237] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572709.447184225] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572709.825348880] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572709.858247998] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572709.940858436] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572710.325340520] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572710.448966810] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572710.825325938] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572710.867650904] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572711.325330791] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572711.355196659] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572711.825324761] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572711.863913111] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572712.024393328] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572712.325336725] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572712.355097103] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572712.825339465] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572712.856097077] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572713.325353171] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572713.356913403] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572713.825374378] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572713.856648245] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572714.031371007] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572714.325426829] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572714.357981059] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572714.825483628] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572714.858681046] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572715.325333168] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572715.358712425] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572715.825331685] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572715.943261569] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572716.109752191] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572716.325344453] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572716.360209545] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572716.825316702] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572716.944135653] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572717.325328295] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572717.452835570] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572717.825348262] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572717.863268386] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572718.113074266] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572718.325328375] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572718.364464064] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572718.825341140] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572718.865634407] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572719.325782508] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572719.449718019] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572719.825377093] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572719.950658003] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572720.117393824] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572720.325335985] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572720.451826552] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572720.825337444] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572720.952888979] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572721.325362262] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572721.461563407] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572721.825348929] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572721.955523409] [amcl]: Couldn't determine robot's pose associated with laser scan
+[WARN] [1745572722.123718288] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745572722.325339174] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572722.464007525] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572722.825333508] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572722.957806657] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572723.284727698] [amcl]: initialPoseReceived
+[WARN] [1745572723.285390239] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1745572723.285111 but the latest data is at time 1745572723.264035, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1745572723.285625154] [amcl]: Setting pose (1745572723.285619): 0.022 -0.010 0.016
+[INFO] [1745572723.325341345] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[ERROR] [1745572723.459932724] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572723.825521611] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1745572723.790120 but the earliest data is at time 1745572724.213829, when looking up transform from frame [base_link] to frame [map]
+[ERROR] [1745572724.044961012] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572724.325764824] [global_costmap.global_costmap]: start
+[ERROR] [1745572724.461937537] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572724.963467603] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572725.339824025] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1745572725.373015923] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[ERROR] [1745572725.465857869] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572725.512527268] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745572725.513029429] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745572725.514587834] [behavior_server]: Activating
+[INFO] [1745572725.514832967] [behavior_server]: Activating spin
+[INFO] [1745572725.515026677] [behavior_server]: Activating backup
+[INFO] [1745572725.515173050] [behavior_server]: Activating drive_on_heading
+[INFO] [1745572725.515310396] [behavior_server]: Activating assisted_teleop
+[INFO] [1745572725.515447077] [behavior_server]: Activating wait
+[INFO] [1745572725.515577172] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1745572725.677783118] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745572725.678038943] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1745572725.679399163] [bt_navigator]: Activating
+[ERROR] [1745572725.975419048] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572726.559077169] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572726.971496463] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572727.055771626] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572727.231003181] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745572727.438384828] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745572727.438685054] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745572727.442643386] [waypoint_follower]: Activating
+[INFO] [1745572727.442999022] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[ERROR] [1745572727.473463718] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572727.655374308] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745572727.655637016] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745572727.656828744] [velocity_smoother]: Activating
+[INFO] [1745572727.657219235] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745572727.828745174] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745572727.828995319] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745572727.829119957] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[ERROR] [1745572728.055561431] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572728.567769679] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572729.058978156] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572729.563274578] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572730.062428819] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572730.649610885] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572731.151052109] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572731.650285978] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572732.160196180] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572732.665454716] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572733.155416885] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572733.659779092] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572734.159832086] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572734.661304792] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572735.166113349] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572735.762669717] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572736.357774117] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572736.961973511] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572737.464613718] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572737.965314794] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572738.558432676] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572739.064524712] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572739.656056688] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572740.251775094] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572740.759847867] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572741.257570552] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572741.765242143] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572742.354984251] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572742.858623034] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572743.454831020] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572743.959275806] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572744.467323648] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572744.968664134] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572745.465566620] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572746.053183375] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572746.559852744] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572747.152956616] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572747.566430963] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572748.151456124] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572748.663278365] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572749.170905788] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572749.251685329] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572749.755996022] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572750.257769828] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572750.761210290] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572751.265512554] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572751.852699413] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572752.263973664] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572752.849718818] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572753.361423403] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572753.856103142] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572754.359994101] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572754.946906464] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572755.449244279] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572755.953906493] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572756.469336094] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572756.964902293] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572757.460471683] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572757.962468974] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572758.549244900] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572759.051528858] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572759.554904154] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572760.056729801] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572760.560323525] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572761.063866693] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572761.566697036] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572762.068619413] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572762.653763364] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572763.156316268] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572763.658720234] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572764.161286900] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572764.664498601] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572765.166356401] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572765.755150280] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572766.256798269] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572766.765202432] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572767.263463146] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572767.771040142] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572768.265376278] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572768.768328325] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572769.352797121] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572769.856406342] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572770.360813197] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572770.873041383] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572771.361843250] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572771.952224107] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572772.367069190] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572772.871887172] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572773.370241932] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572773.454108797] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572773.957261349] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572774.459282227] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572774.962935364] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572775.550091425] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572775.966403337] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572776.472500086] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572776.552903282] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572777.055174169] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572777.563138722] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572778.066132393] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572778.567034350] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572779.065041521] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572779.565994407] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572780.072071632] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572780.152077335] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572780.653524755] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572781.157294375] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572781.658159608] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572782.160614058] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572782.662288697] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572783.165618530] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572784.673190883] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572785.266946438] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572785.759861646] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572786.261525056] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572786.763513334] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572787.270207129] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572787.769105293] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572788.272277380] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572788.360359189] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572788.857921619] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572789.363430640] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572789.861715141] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572790.363928391] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572790.866099184] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572791.379252944] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572791.953271106] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572792.455604012] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572792.957766578] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572793.460066934] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572793.961625901] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572794.464901090] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572795.475942942] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572796.054971283] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572796.557304593] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572797.058156063] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572797.561182590] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572798.064436168] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572798.565187014] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572799.068122101] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572799.152161119] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572799.656235498] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572800.155094353] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572800.665896438] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572801.159659580] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572801.661978876] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572802.165251914] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572802.666266545] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572803.251534826] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572803.756070407] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572804.267250620] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572804.759050424] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572805.261983957] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572805.764192940] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572806.266172824] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572806.767911875] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572807.353112727] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572807.855780356] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572808.358189181] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572808.867969109] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572808.952124529] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572809.363276243] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572809.950839549] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572810.367304681] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572810.461832884] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572810.960711705] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572811.372424773] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572811.455385943] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572811.961052598] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572812.460467729] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572813.053273866] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572813.554891429] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572813.966762264] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572814.552083960] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572815.055376945] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572815.556712786] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572816.062214102] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572816.563886524] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572817.067023352] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572817.568041816] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572818.151749789] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572818.652821911] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572819.155364458] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572819.657151874] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572820.159173880] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572820.753463684] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572821.163754091] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572821.665711328] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572822.167306755] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572822.250842637] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572822.673486281] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572823.263131173] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572823.775397774] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572824.267666470] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572824.761147814] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572825.263154970] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572826.269113350] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572826.854707355] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572827.359763962] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572827.773266409] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572828.358807801] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572828.860137888] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572829.363202490] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572829.871901692] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572829.956729877] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572830.367454771] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572830.960322649] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572831.453378900] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572831.956093218] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572832.462701349] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572832.955497259] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572833.455677000] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572833.955194067] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572834.454891575] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572834.956721962] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572835.463051574] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572835.955284302] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572836.463382710] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572836.963304690] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572837.456667210] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572837.956315316] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572838.457611210] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572838.965538044] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572839.466386456] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572839.968083579] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572840.459779369] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572840.970881724] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572841.460735137] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572842.045508635] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572842.464741592] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572842.963084698] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572843.463356808] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572843.964165573] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572844.466193482] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572844.969368654] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572845.466856772] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572845.552901712] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572846.055773937] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572846.553226088] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572847.063153701] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572847.562399355] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572848.057643076] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572848.557591780] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572849.560521673] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572850.061343099] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572850.647694103] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572851.150204918] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572851.649987655] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572852.065994957] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572852.659047645] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572853.152980279] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572853.661347092] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572854.163561967] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572854.667889224] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572855.157907693] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572855.659395124] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572856.161085189] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572856.746301891] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572857.164009722] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572857.665864682] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572858.167135362] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572858.252680566] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572858.668458300] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572858.759016173] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572859.178631925] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572859.263066931] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572859.764625010] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572860.256731849] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572860.766198459] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572861.259975253] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572861.760828165] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572862.262911806] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572862.764594759] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572863.349820509] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572863.853137914] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572864.273011888] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572864.856839933] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572865.364739928] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572865.859162266] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572866.359600133] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572866.868966462] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572867.362629110] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572867.868903989] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572868.449367756] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572868.868154786] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572869.371818306] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572869.954939589] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572870.456927308] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572870.959104502] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572871.461397240] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572872.045216978] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572872.471887216] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572873.048224877] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572873.549950347] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572873.968516735] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572874.051695036] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572874.553172225] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572875.063877283] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572875.557166034] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572876.058764063] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572876.569371978] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572877.146321184] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572877.656414167] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572878.157209059] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572878.659363184] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572879.153494630] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572879.663265555] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572880.157262987] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572880.659276489] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572881.170193799] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572881.246069498] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572881.665056477] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572882.250641391] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572882.756070789] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572883.253806104] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572883.755241030] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572884.173992556] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572884.257214675] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572884.766599655] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572885.351919631] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572885.768129528] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572886.349398041] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572886.850919732] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572887.352920513] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572887.853654630] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572888.356654711] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572888.858220737] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572889.361692144] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572889.869983897] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572889.946976024] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572890.365363822] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572890.866444578] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572891.451824508] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572891.953300748] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572892.463545973] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572892.965204536] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572893.544237160] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572893.971459710] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572894.055429055] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572894.464066890] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572894.979179778] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572895.469153071] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572895.558583554] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572896.059602343] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572896.554103379] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572897.056606909] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572897.558448357] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572898.145001283] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572898.648398435] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572899.065784626] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572899.568584260] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572899.657992402] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572900.152100392] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572900.571148339] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572900.654317349] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572901.165665741] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572901.659316390] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572902.170793478] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572902.245674971] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572902.672015070] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572902.753772541] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572903.165102792] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572903.667932929] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572904.260483519] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572904.756239110] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572905.257518981] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572905.763291690] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572906.271722854] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572906.765649733] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572907.266233544] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572907.769091110] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572907.852590891] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572908.361471068] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572908.856603471] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572909.358778587] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572909.863010457] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572910.363308904] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572910.865177592] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572911.451473392] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572911.960620429] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572912.454877844] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572912.957647004] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572913.458691911] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572914.051862997] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572914.553224293] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572914.964082394] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572915.553442623] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572916.053718354] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572916.555455347] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572917.055205503] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572917.569178831] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572918.146298715] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572918.561334399] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572919.147338261] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572919.565195876] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572920.158599841] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572920.654243024] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572921.154692954] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572921.664482320] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572922.167705235] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572922.753469710] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572923.162907605] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572923.748994886] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572924.252350157] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572924.753399135] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572925.254986113] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572925.758493256] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572926.266372095] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572926.762866979] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572927.358116636] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572927.849279519] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572928.359270177] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572928.852521855] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572929.364608927] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572929.860914630] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572930.365936765] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572930.859683129] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572931.361771486] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572931.948923674] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572932.365914502] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572932.868124478] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572932.951896225] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572933.453661624] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572933.955102247] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572934.456905573] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572934.967519194] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572935.460977546] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572935.962875693] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572936.465322683] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572937.058836007] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572937.559646090] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572938.063199097] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572938.564951527] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572939.060464459] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572939.644610244] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572940.153086359] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572940.563477182] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572941.066655452] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572941.651196527] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572942.165565206] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572942.662788414] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572943.165446775] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572943.665973338] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572944.160439314] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572944.662735681] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572945.165011382] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572945.757934117] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572946.254680795] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572946.753753713] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572947.262581663] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572947.758435603] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572948.259968256] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572948.763326182] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572949.347097438] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572949.848851756] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572950.357999909] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572950.860149129] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572951.363177550] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572951.856469416] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572952.366158559] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572952.860235300] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572953.362647740] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572953.863598523] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572954.365409833] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572954.960799573] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572955.461696131] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572955.962486331] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572956.457582283] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572956.968016280] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572957.043455530] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572957.552922178] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572957.963504464] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572958.465116740] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572959.059037078] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572959.556785414] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572960.054210755] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572960.472203331] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572961.066052216] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572961.568417861] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572961.644378397] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572962.062602369] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572962.646617619] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572963.065247028] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572963.566827071] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572963.650905168] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572964.070406648] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572964.657580892] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572965.157415402] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572965.667227500] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572966.161029738] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572966.662237743] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572967.248993542] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572967.756377527] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572968.259763568] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572968.754711796] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572969.254941027] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572969.765575840] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572970.259231056] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572970.760371426] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572971.359427922] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572971.766194213] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572972.266037789] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572972.858294174] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572973.352978034] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572973.863699407] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572974.365375171] [amcl]: Couldn't determine robot's pose associated with laser scan
+[ERROR] [1745572974.859929382] [amcl]: Couldn't determine robot's pose associated with laser scan
+[INFO] [1745572976.068563544] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745572976.071372967] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1745572976.071968775] [waypoint_follower]: Deactivating
+[INFO] [1745572976.072223192] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745572977.054221181] [waypoint_follower]: Cleaning up
+[INFO] [1745572977.817718288] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745572977.820568769] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1745572977.820878285] [velocity_smoother]: Deactivating
+[INFO] [1745572977.821092123] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745572977.866181201] [velocity_smoother]: Cleaning up
+[INFO] [1745572977.868991381] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745572977.869413354] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1745572977.869734482] [bt_navigator]: Deactivating
+[INFO] [1745572977.869936059] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745572977.887233965] [bt_navigator]: Cleaning up
+[INFO] [1745572977.947502882] [lifecycle_manager_navigation]: [34m[1mHave not received a heartbeat from bt_navigator.[0m[0m
+[ERROR] [1745572977.947814639] [lifecycle_manager_navigation]: CRITICAL FAILURE: SERVER bt_navigator IS DOWN after not receiving a heartbeat for 4000 ms. Shutting down related nodes.
+[INFO] [1745572977.948054943] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745572977.948180420] [lifecycle_manager_navigation]: [34m[1mResetting managed nodes...[0m[0m
+[INFO] [1745572977.948280245] [lifecycle_manager_navigation]: [34m[1mDeactivating velocity_smoother[0m[0m
+[WARN] [1745572978.040692371] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[ERROR] [1745572978.041323902] [velocity_smoother]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[ERROR] [1745572978.043873310] [lifecycle_manager_navigation]: Failed to change state for node: velocity_smoother
+[INFO] [1745572978.044162082] [lifecycle_manager_navigation]: [34m[1mDeactivating waypoint_follower[0m[0m
+[WARN] [1745572978.045504062] [rcl_lifecycle]: No transition matching 4 found for current state unconfigured
+[ERROR] [1745572978.045667339] [waypoint_follower]: Unable to start transition 4 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[ERROR] [1745572978.047891952] [lifecycle_manager_navigation]: Failed to change state for node: waypoint_follower
+[INFO] [1745572978.048129145] [lifecycle_manager_navigation]: [34m[1mDeactivating bt_navigator[0m[0m
+[WARN] [1745572978.218634727] [rcl_lifecycle]: No transition matching 4 found for current state cleaningup
+[ERROR] [1745572978.222642738] [bt_navigator]: Unable to start transition 4 from current state cleaningup: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[ERROR] [1745572978.231518392] [lifecycle_manager_navigation]: Failed to change state for node: bt_navigator
+[INFO] [1745572978.231837723] [lifecycle_manager_navigation]: [34m[1mDeactivating behavior_server[0m[0m
+[INFO] [1745572978.233488829] [behavior_server]: Deactivating
+[INFO] [1745572978.234221723] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745572978.387955717] [lifecycle_manager_navigation]: [34m[1mDeactivating planner_server[0m[0m
+[INFO] [1745572978.389987975] [planner_server]: Deactivating
+[INFO] [1745572978.390347959] [global_costmap.global_costmap]: Deactivating
+[INFO] [1745572979.088502388] [bt_navigator]: Completed Cleaning up
+[INFO] [1745572979.088843795] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745572979.088970272] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745572979.089095933] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745572979.156840179] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1745572979.157159640] [behavior_server]: Cleaning up
+[INFO] [1745572979.209737321] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745572979.209940732] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1745572979.210102601] [amcl]: Deactivating
+[INFO] [1745572979.210261581] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745572979.220813314] [amcl]: Cleaning up
+[INFO] [1745572979.326633285] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745572979.326913908] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745572979.358843580] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1745572979.359441756] [smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[INFO] [1745572979.359872377] [smoother_server]: Deactivating
+[INFO] [1745572979.360111402] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745572979.375515141] [smoother_server]: Cleaning up
+[INFO] [1745572979.499005429] [lifecycle_manager_navigation]: [34m[1mDeactivating smoother_server[0m[0m
+[WARN] [1745572979.512990255] [rcl_lifecycle]: No transition matching 4 found for current state cleaningup
+[ERROR] [1745572979.513154513] [smoother_server]: Unable to start transition 4 from current state cleaningup: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[ERROR] [1745572979.515050662] [lifecycle_manager_navigation]: Failed to change state for node: smoother_server
+[INFO] [1745572979.515268593] [lifecycle_manager_navigation]: [34m[1mDeactivating controller_server[0m[0m
+[INFO] [1745572979.516604164] [controller_server]: Deactivating
+[INFO] [1745572979.517161428] [local_costmap.local_costmap]: Deactivating
+[INFO] [1745572979.519077672] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745572979.595923345] [smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[INFO] [1745572979.596171057] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1745572979.596301090] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1745572979.596400656] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1745572979.664005517] [lifecycle_manager_navigation]: [34m[1mCleaning up velocity_smoother[0m[0m
+[WARN] [1745572979.665076947] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[ERROR] [1745572979.665212610] [velocity_smoother]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[INFO] [1745572979.668614996] [lifecycle_manager_navigation]: [34m[1mCleaning up waypoint_follower[0m[0m
+[WARN] [1745572979.670252340] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[ERROR] [1745572979.670399763] [waypoint_follower]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[INFO] [1745572979.673766590] [lifecycle_manager_navigation]: [34m[1mCleaning up bt_navigator[0m[0m
+[WARN] [1745572979.922611404] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[ERROR] [1745572979.922774514] [bt_navigator]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[INFO] [1745572979.924642753] [lifecycle_manager_navigation]: [34m[1mCleaning up behavior_server[0m[0m
+[WARN] [1745572979.963127671] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[ERROR] [1745572979.963303394] [behavior_server]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[INFO] [1745572979.964958980] [lifecycle_manager_navigation]: [34m[1mCleaning up planner_server[0m[0m
+[INFO] [1745572979.966148460] [planner_server]: Cleaning up
+[INFO] [1745572980.081137162] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745572980.117992274] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745572980.118406966] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1745572980.191647566] [lifecycle_manager_navigation]: [34m[1mCleaning up smoother_server[0m[0m
+[WARN] [1745572980.206698955] [rcl_lifecycle]: No transition matching 2 found for current state unconfigured
+[ERROR] [1745572980.206866028] [smoother_server]: Unable to start transition 2 from current state unconfigured: Transition is not registered., at ./src/rcl_lifecycle.c:355
+[INFO] [1745572980.208470145] [lifecycle_manager_navigation]: [34m[1mCleaning up controller_server[0m[0m
+[INFO] [1745572980.209967805] [controller_server]: Cleaning up
+[INFO] [1745572980.252518471] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1745572980.445188596] [lifecycle_manager_navigation]: [34m[1mManaged nodes have been reset[0m[0m
+[INFO] [1745572980.671026290] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1745572980.671294226] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745572980.671398441] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1745572980.671605481] [map_server]: Deactivating
+[INFO] [1745572980.671777963] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1745572980.682311331] [map_server]: Cleaning up
+[INFO] [1745572980.682647348] [map_server]: Destroying bond (map_server) to lifecycle manager.

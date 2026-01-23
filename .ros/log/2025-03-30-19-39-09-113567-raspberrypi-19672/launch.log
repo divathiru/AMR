@@ -1,0 +1,39 @@
+1743363549.1168659 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-03-30-19-39-09-113567-raspberrypi-19672
+1743363549.1174889 [INFO] [launch]: Default logging verbosity is set to INFO
+1743363549.5598247 [INFO] [robot_state_publisher-1]: process started with pid [19682]
+1743363549.5609360 [INFO] [pub-2]: process started with pid [19684]
+1743363549.5619159 [INFO] [ydlidar_ros2_driver_node-3]: process started with pid [19686]
+1743363549.5631964 [INFO] [static_transform_publisher-4]: process started with pid [19688]
+1743363549.5643446 [INFO] [joint_state_publisher-5]: process started with pid [19691]
+1743363549.5653963 [INFO] [amr_camera_node-6]: process started with pid [19704]
+1743363549.6824734 [static_transform_publisher-4] [WARN] [1743363549.681436875] []: Old-style arguments are deprecated; see --help for new-style arguments
+1743363550.4237065 [static_transform_publisher-4] [INFO] [1743363550.422850117] [lidar_transform_publisher]: Spinning until stopped - publishing transform
+1743363550.4258692 [static_transform_publisher-4] translation: ('0.160000', '0.000000', '0.050000')
+1743363550.4290357 [static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+1743363550.4438756 [static_transform_publisher-4] from 'base_footprint' to 'lidar_link'
+1743363552.0206206 [joint_state_publisher-5] [INFO] [1743363552.019835010] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1743363669.0067246 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1743363669.0911610 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743363669.0967398 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743363669.1021829 [static_transform_publisher-4] [INFO] [1743363669.004061222] [rclcpp]: signal_handler(signum=2)
+1743363669.1302774 [ERROR] [static_transform_publisher-4]: process has died [pid 19688, exit code -2, cmd '/opt/ros/humble/lib/tf2_ros/static_transform_publisher 0.16 0 0.05 0 0 0 base_footprint lidar_link --ros-args -r __node:=lidar_transform_publisher'].
+1743363669.1487455 [ERROR] [amr_camera_node-6]: process has died [pid 19704, exit code -2, cmd '/home/amr/amr_ws/install/amr_camera/lib/amr_camera/amr_camera_node --ros-args'].
+1743363669.1505644 [static_transform_publisher-4] [INFO] [1743363669.019961544] [rclcpp]: signal_handler(signum=2)
+1743363669.1516447 [static_transform_publisher-4] [INFO] [1743363669.022568313] [rclcpp]: signal_handler(signum=2)
+1743363669.2236397 [joint_state_publisher-5] Traceback (most recent call last):
+1743363669.2252228 [joint_state_publisher-5]   File "/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher", line 33, in <module>
+1743363669.2269311 [joint_state_publisher-5]     sys.exit(load_entry_point('joint-state-publisher==2.4.0', 'console_scripts', 'joint_state_publisher')())
+1743363669.2288923 [joint_state_publisher-5]   File "/opt/ros/humble/lib/python3.10/site-packages/joint_state_publisher/joint_state_publisher.py", line 470, in main
+1743363669.2435553 [joint_state_publisher-5]     jsp.destroy_node()
+1743363669.2481780 [joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1679, in destroy_node
+1743363669.2493699 [joint_state_publisher-5]     self.destroy_publisher(self._publishers[0])
+1743363669.2514632 [joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 1559, in destroy_publisher
+1743363669.2534764 [joint_state_publisher-5]     publisher.destroy()
+1743363669.2591960 [joint_state_publisher-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/publisher.py", line 93, in destroy
+1743363669.2644186 [joint_state_publisher-5]     self.__publisher.destroy_when_not_in_use()
+1743363669.2660542 [joint_state_publisher-5] KeyboardInterrupt
+1743363669.5290089 [ERROR] [joint_state_publisher-5]: process has died [pid 19691, exit code -2, cmd '/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher --params-file /tmp/launch_params_62tp9dg1'].
+1743363670.3142211 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 19682]
+1743363670.9625242 [INFO] [ydlidar_ros2_driver_node-3]: process has finished cleanly [pid 19686]
+1743363672.4535306 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT) again, ignoring...
+1743363672.4735084 [ERROR] [pub-2]: process has died [pid 19684, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/pub --ros-args -r __node:=arduino_robot_controller --params-file /tmp/launch_params_iwgdvfe3'].

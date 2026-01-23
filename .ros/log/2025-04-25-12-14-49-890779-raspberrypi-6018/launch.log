@@ -1,0 +1,13 @@
+1745563489.8989942 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-25-12-14-49-890779-raspberrypi-6018
+1745563489.9005153 [INFO] [launch]: Default logging verbosity is set to INFO
+1745563501.2830338 [INFO] [component_container_isolated-1]: process started with pid [6096]
+1745563504.7227402 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1745563505.2005484 [ERROR] [launch_ros.actions.load_composable_nodes]: Failed to load node 'amcl' of type 'nav2_amcl::AmclNode' in container '/nav2_container': Component constructor threw an exception: parameter 'initial_pose.yaw' has invalid type: Wrong parameter type, parameter {initial_pose.yaw} is of type {double}, setting it to {integer} is not allowed.
+1745563505.4241180 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
+1745563522.1258376 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1745563523.0539615 [WARNING] [launch_ros.actions.load_composable_nodes]: Abandoning wait for the '/nav2_container/_container/load_node' service response, due to shutdown.
+1745563527.5734310 [ERROR] [component_container_isolated-1]: process[component_container_isolated-1] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745563527.5763581 [INFO] [component_container_isolated-1]: sending signal 'SIGTERM' to process[component_container_isolated-1]
+1745563532.5749338 [ERROR] [component_container_isolated-1]: process[component_container_isolated-1] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1745563532.5776656 [INFO] [component_container_isolated-1]: sending signal 'SIGKILL' to process[component_container_isolated-1]
+1745563532.5970528 [ERROR] [component_container_isolated-1]: process has died [pid 6096, exit code -9, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_101iw6d8 --params-file /tmp/launch_params_71aies8b -r /tf:=tf -r /tf_static:=tf_static'].

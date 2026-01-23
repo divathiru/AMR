@@ -1,0 +1,130 @@
+1745837635.0396745 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-28-16-23-55-031884-raspberrypi-13978
+1745837635.0409243 [INFO] [launch]: Default logging verbosity is set to INFO
+1745837636.3579984 [INFO] [robot_state_publisher-1]: process started with pid [14005]
+1745837636.3597658 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [14007]
+1745837636.3773346 [INFO] [joint_state_publisher-3]: process started with pid [14009]
+1745837636.3790340 [INFO] [diff-4]: process started with pid [14011]
+1745837636.3804398 [INFO] [imucontrol-5]: process started with pid [14013]
+1745837636.3819599 [INFO] [ekf_node-6]: process started with pid [14016]
+1745837636.3916907 [INFO] [imu_filter_madgwick_node-7]: process started with pid [14018]
+1745837636.4138451 [INFO] [static_transform_publisher-8]: process started with pid [14020]
+1745837639.4683695 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1745837639.9471862 [ERROR] [imucontrol-5]: process has died [pid 14013, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args'].
+1745837639.9686024 [INFO] [static_transform_publisher-8]: process has finished cleanly [pid 14020]
+1745837639.9814968 [joint_state_publisher-3] Traceback (most recent call last):
+1745837639.9990447 [joint_state_publisher-3]   File "/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher", line 33, in <module>
+1745837640.0151060 [joint_state_publisher-3]     sys.exit(load_entry_point('joint-state-publisher==2.4.0', 'console_scripts', 'joint_state_publisher')())
+1745837640.0225642 [joint_state_publisher-3]   File "/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher", line 25, in importlib_load_entry_point
+1745837640.0297811 [joint_state_publisher-3]     return next(matches).load()
+1745837640.0357535 [joint_state_publisher-3]   File "/usr/lib/python3.10/importlib/metadata/__init__.py", line 171, in load
+1745837640.0524192 [diff-4] Traceback (most recent call last):
+1745837640.0755107 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1745837640.0818567 [diff-4]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'diff')())
+1745837640.0862160 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 25, in importlib_load_entry_point
+1745837640.1001623 [diff-4]     return next(matches).load()
+1745837640.1052790 [diff-4]   File "/usr/lib/python3.10/importlib/metadata/__init__.py", line 171, in load
+1745837640.1655521 [joint_state_publisher-3]     module = import_module(match.group('module'))
+1745837640.1720684 [joint_state_publisher-3]   File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+1745837640.1870310 [joint_state_publisher-3]     return _bootstrap._gcd_import(name[level:], package, level)
+1745837640.1880624 [joint_state_publisher-3]   File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+1745837640.1890221 [joint_state_publisher-3]   File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+1745837640.1957777 [joint_state_publisher-3]   File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+1745837640.2033801 [joint_state_publisher-3]   File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+1745837640.2130029 [joint_state_publisher-3]   File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+1745837640.2216911 [joint_state_publisher-3]   File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+1745837640.2260883 [joint_state_publisher-3]   File "/opt/ros/humble/lib/python3.10/site-packages/joint_state_publisher/joint_state_publisher.py", line 44, in <module>
+1745837640.2340014 [joint_state_publisher-3]     import sensor_msgs.msg
+1745837640.2362411 [joint_state_publisher-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/sensor_msgs/msg/__init__.py", line 2, in <module>
+1745837640.2384286 [joint_state_publisher-3]     from sensor_msgs.msg._camera_info import CameraInfo  # noqa: F401
+1745837640.2440412 [joint_state_publisher-3]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/sensor_msgs/msg/_camera_info.py", line 18, in <module>
+1745837640.2454545 [joint_state_publisher-3]     import numpy  # noqa: E402, I100
+1745837640.2589343 [joint_state_publisher-3]   File "/usr/lib/python3/dist-packages/numpy/__init__.py", line 228, in <module>
+1745837640.2621439 [joint_state_publisher-3]     core.getlimits._register_known_types()
+1745837640.2671583 [joint_state_publisher-3]   File "/usr/lib/python3/dist-packages/numpy/core/getlimits.py", line 189, in _register_known_types
+1745837640.2691810 [joint_state_publisher-3]     float80_ma = MachArLike(ld,
+1745837640.2709389 [joint_state_publisher-3]   File "/usr/lib/python3/dist-packages/numpy/core/getlimits.py", line 55, in __init__
+1745837640.2719049 [joint_state_publisher-3]     self._str_xmin = float_to_str(self.xmin)
+1745837640.2729111 [joint_state_publisher-3]   File "/usr/lib/python3/dist-packages/numpy/core/getlimits.py", line 41, in <lambda>
+1745837640.2742579 [joint_state_publisher-3]     float_to_str = lambda v: (params['fmt'] % array(_fr0(v)[0], ftype))
+1745837640.2752194 [joint_state_publisher-3]   File "/usr/lib/python3/dist-packages/numpy/core/arrayprint.py", line 1549, in _array_str_implementation
+1745837640.2761748 [joint_state_publisher-3]     return _guarded_repr_or_str(np.ndarray.__getitem__(a, ()))
+1745837640.2770305 [joint_state_publisher-3]   File "/usr/lib/python3/dist-packages/numpy/core/arrayprint.py", line 475, in wrapper
+1745837640.2780461 [joint_state_publisher-3]     return f(self, *args, **kwargs)
+1745837640.2789490 [joint_state_publisher-3]   File "/usr/lib/python3/dist-packages/numpy/core/arrayprint.py", line 1531, in _guarded_repr_or_str
+1745837640.2798998 [joint_state_publisher-3]     return str(v)
+1745837640.2808251 [joint_state_publisher-3] KeyboardInterrupt
+1745837640.2831423 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 14005]
+1745837640.2896967 [diff-4]     module = import_module(match.group('module'))
+1745837640.2907040 [diff-4]   File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+1745837640.2915766 [diff-4]     return _bootstrap._gcd_import(name[level:], package, level)
+1745837640.2923799 [diff-4]   File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+1745837640.2933249 [diff-4]   File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+1745837640.2941945 [diff-4]   File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+1745837640.2950141 [diff-4]   File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+1745837640.2958243 [diff-4]   File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+1745837640.2967231 [diff-4]   File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+1745837640.2979822 [diff-4]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/diff.py", line 6, in <module>
+1745837640.2990539 [diff-4]     from geometry_msgs.msg import Quaternion
+1745837640.2999396 [diff-4]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/geometry_msgs/msg/__init__.py", line 1, in <module>
+1745837640.3008995 [diff-4]     from geometry_msgs.msg._accel import Accel  # noqa: F401
+1745837640.3020039 [diff-4]   File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+1745837640.3028171 [diff-4]   File "<frozen importlib._bootstrap>", line 1002, in _find_and_load_unlocked
+1745837640.3035688 [diff-4]   File "<frozen importlib._bootstrap>", line 945, in _find_spec
+1745837640.3044484 [diff-4]   File "<frozen importlib._bootstrap_external>", line 1439, in find_spec
+1745837640.3055465 [diff-4]   File "<frozen importlib._bootstrap_external>", line 1411, in _get_spec
+1745837640.3063626 [diff-4]   File "<frozen importlib._bootstrap_external>", line 1548, in find_spec
+1745837640.3071446 [diff-4]   File "<frozen importlib._bootstrap_external>", line 1591, in _fill_cache
+1745837640.3081000 [diff-4] KeyboardInterrupt
+1745837640.3102210 [ERROR] [diff-4]: process has died [pid 14011, exit code -2, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args'].
+1745837640.3117945 [INFO] [ekf_node-6]: process has finished cleanly [pid 14016]
+1745837640.3131232 [INFO] [imu_filter_madgwick_node-7]: process has finished cleanly [pid 14018]
+1745837640.3148956 [ERROR] [joint_state_publisher-3]: process has died [pid 14009, exit code -2, cmd '/opt/ros/humble/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher --params-file /tmp/launch_params_muo_dwn9'].
+1745837640.3203869 [imucontrol-5] Traceback (most recent call last):
+1745837640.3214397 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1745837640.3223350 [imucontrol-5]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'imucontrol')())
+1745837640.3231466 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 25, in importlib_load_entry_point
+1745837640.3238523 [imucontrol-5]     return next(matches).load()
+1745837640.3246069 [imucontrol-5]   File "/usr/lib/python3.10/importlib/metadata/__init__.py", line 171, in load
+1745837640.3256097 [imucontrol-5]     module = import_module(match.group('module'))
+1745837640.3267109 [imucontrol-5]   File "/usr/lib/python3.10/importlib/__init__.py", line 126, in import_module
+1745837640.3275456 [imucontrol-5]     return _bootstrap._gcd_import(name[level:], package, level)
+1745837640.3285108 [imucontrol-5]   File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+1745837640.3295255 [imucontrol-5]   File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+1745837640.3304598 [imucontrol-5]   File "<frozen importlib._bootstrap>", line 1006, in _find_and_load_unlocked
+1745837640.3313954 [imucontrol-5]   File "<frozen importlib._bootstrap>", line 688, in _load_unlocked
+1745837640.3323851 [imucontrol-5]   File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+1745837640.3333702 [imucontrol-5]   File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+1745837640.3343961 [imucontrol-5]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/imucontrol.py", line 4, in <module>
+1745837640.3352809 [imucontrol-5]     from rclpy.node import Node
+1745837640.3361189 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 58, in <module>
+1745837640.3369410 [imucontrol-5]     from rclpy.executors import Executor
+1745837640.3379600 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 15, in <module>
+1745837640.3389039 [imucontrol-5]     from concurrent.futures import ThreadPoolExecutor
+1745837640.3398948 [imucontrol-5]   File "/usr/lib/python3.10/concurrent/futures/__init__.py", line 8, in <module>
+1745837640.3408449 [imucontrol-5]     from concurrent.futures._base import (FIRST_COMPLETED,
+1745837640.3418090 [imucontrol-5]   File "/usr/lib/python3.10/concurrent/futures/_base.py", line 7, in <module>
+1745837640.3426564 [imucontrol-5]     import logging
+1745837640.3435619 [imucontrol-5]   File "/usr/lib/python3.10/logging/__init__.py", line 445, in <module>
+1745837640.3444397 [imucontrol-5]     class StrFormatStyle(PercentStyle):
+1745837640.3455136 [imucontrol-5]   File "/usr/lib/python3.10/logging/__init__.py", line 450, in StrFormatStyle
+1745837640.3464637 [imucontrol-5]     fmt_spec = re.compile(r'^(.?[<>=^])?[+ -]?#?0?(\d+|{\w+})?[,_]?(\.(\d+|{\w+}))?[bcdefgnosx%]?$', re.I)
+1745837640.3474698 [imucontrol-5]   File "/usr/lib/python3.10/re.py", line 251, in compile
+1745837640.3483589 [imucontrol-5]     return _compile(pattern, flags)
+1745837640.3494184 [imucontrol-5]   File "/usr/lib/python3.10/re.py", line 303, in _compile
+1745837640.3504536 [imucontrol-5]     p = sre_compile.compile(pattern, flags)
+1745837640.3513689 [imucontrol-5]   File "/usr/lib/python3.10/sre_compile.py", line 788, in compile
+1745837640.3523457 [imucontrol-5]     p = sre_parse.parse(p, flags)
+1745837640.3536093 [imucontrol-5]   File "/usr/lib/python3.10/sre_parse.py", line 955, in parse
+1745837640.3545668 [imucontrol-5]     p = _parse_sub(source, state, flags & SRE_FLAG_VERBOSE, 0)
+1745837640.3556404 [imucontrol-5]   File "/usr/lib/python3.10/sre_parse.py", line 444, in _parse_sub
+1745837640.3567779 [imucontrol-5]     itemsappend(_parse(source, state, verbose, nested + 1,
+1745837640.3578539 [imucontrol-5]   File "/usr/lib/python3.10/sre_parse.py", line 841, in _parse
+1745837640.3585649 [imucontrol-5]     p = _parse_sub(source, state, sub_verbose, nested + 1)
+1745837640.3592875 [imucontrol-5]   File "/usr/lib/python3.10/sre_parse.py", line 444, in _parse_sub
+1745837640.3601673 [imucontrol-5]     itemsappend(_parse(source, state, verbose, nested + 1,
+1745837640.3612094 [imucontrol-5]   File "/usr/lib/python3.10/sre_parse.py", line 664, in _parse
+1745837640.3620903 [imucontrol-5]     if subpattern:
+1745837640.3633318 [imucontrol-5]   File "/usr/lib/python3.10/sre_parse.py", line 162, in __len__
+1745837640.3641832 [imucontrol-5]     return len(self.data)
+1745837640.3649626 [imucontrol-5] KeyboardInterrupt
+1745837640.7150228 [INFO] [ydlidar_ros2_driver_node-2]: process has finished cleanly [pid 14007]

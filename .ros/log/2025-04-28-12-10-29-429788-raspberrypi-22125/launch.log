@@ -1,0 +1,36 @@
+1745822429.4373932 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-28-12-10-29-429788-raspberrypi-22125
+1745822429.4388144 [INFO] [launch]: Default logging verbosity is set to INFO
+1745822430.5123107 [INFO] [robot_state_publisher-1]: process started with pid [22138]
+1745822430.5226867 [INFO] [ydlidar_ros2_driver_node-2]: process started with pid [22140]
+1745822430.5354702 [INFO] [joint_state_publisher-3]: process started with pid [22142]
+1745822430.5388746 [INFO] [diff-4]: process started with pid [22144]
+1745822430.5472383 [INFO] [imucontrol-5]: process started with pid [22146]
+1745822430.5583184 [INFO] [ekf_node-6]: process started with pid [22148]
+1745822434.9103019 [joint_state_publisher-3] [INFO] [1745822434.908519091] [joint_state_publisher]: Waiting for robot_description to be published on the robot_description topic...
+1745822435.0629983 [diff-4] Traceback (most recent call last):
+1745822435.0671093 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 33, in <module>
+1745822435.0720365 [diff-4]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'diff')())
+1745822435.0863872 [diff-4]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff", line 25, in importlib_load_entry_point
+1745822435.0911260 [diff-4]     return next(matches).load()
+1745822435.0938976 [diff-4]   File "/usr/lib/python3.10/importlib/metadata/__init__.py", line 173, in load
+1745822435.0990863 [diff-4]     return functools.reduce(getattr, attrs, module)
+1745822435.1008596 [diff-4] AttributeError: module 'amr_bringup.diff' has no attribute 'main'
+1745822435.4287949 [ERROR] [diff-4]: process has died [pid 22144, exit code 1, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/diff --ros-args --params-file /tmp/launch_params__8c6gpl4'].
+1745822435.5967369 [imucontrol-5] Traceback (most recent call last):
+1745822435.5982354 [imucontrol-5]   File "/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol", line 33, in <module>
+1745822435.6021690 [imucontrol-5]     sys.exit(load_entry_point('amr-bringup', 'console_scripts', 'imucontrol')())
+1745822435.6039577 [imucontrol-5]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/imucontrol.py", line 436, in main
+1745822435.6058180 [imucontrol-5]     robot_controller_node = RobotControllerNode()
+1745822435.6076820 [imucontrol-5]   File "/home/amr/amr_ws/build/amr_bringup/amr_bringup/imucontrol.py", line 29, in __init__
+1745822435.6102958 [imucontrol-5]     self.declare_parameter('use_sim_time', False)  # Add use_sim_time parameter
+1745822435.6126082 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 367, in declare_parameter
+1745822435.6143060 [imucontrol-5]     return self.declare_parameters('', [args], ignore_override)[0]
+1745822435.6162241 [imucontrol-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/node.py", line 490, in declare_parameters
+1745822435.6213856 [imucontrol-5]     raise ParameterAlreadyDeclaredException(parameters_already_declared)
+1745822435.6233122 [imucontrol-5] rclpy.exceptions.ParameterAlreadyDeclaredException: ('Parameter(s) already declared', ['use_sim_time'])
+1745822436.0587852 [ERROR] [imucontrol-5]: process has died [pid 22146, exit code 1, cmd '/home/amr/amr_ws/install/amr_bringup/lib/amr_bringup/imucontrol --ros-args --params-file /tmp/launch_params_k9wbfvpw'].
+1745822575.4841909 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1745822575.7706358 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 22138]
+1745822575.8739769 [INFO] [ekf_node-6]: process has finished cleanly [pid 22148]
+1745822576.0812204 [INFO] [joint_state_publisher-3]: process has finished cleanly [pid 22142]
+1745822576.7351682 [INFO] [ydlidar_ros2_driver_node-2]: process has finished cleanly [pid 22140]

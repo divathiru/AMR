@@ -1,0 +1,504 @@
+[INFO] [1746257742.186613856] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1746257742.439717988] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1746257742.440021819] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1746257742.440491797] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746257742.440616737] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746257742.818614249] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257742.820663997] [map_server]: Creating
+[INFO] [1746257742.851814464] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1746257742.959365978] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746257742.959610394] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746257743.208394622] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257743.491647121] [controller_server]: Creating controller server
+[INFO] [1746257743.787948294] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257743.827834751] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1746257743.881817461] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1746257743.960192441] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746257743.960657752] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746257744.342903693] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257744.384846909] [amcl]: Creating
+[INFO] [1746257744.745109872] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1746257744.785995656] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746257744.786453244] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746257745.223087492] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257745.260833425] [smoother_server]: Creating smoother server
+[INFO] [1746257745.319251967] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1746257745.328389658] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746257745.328753902] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746257745.677655032] [lifecycle_manager_localization]: Creating
+[INFO] [1746257745.780927808] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746257745.804662624] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1746257745.839920080] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746257745.840237689] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746257745.957474243] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746257745.959273107] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1746257745.961192578] [map_server]: Configuring
+[INFO] [1746257745.961713172] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1746257745.965126696] [map_io]: resolution: 0.05
+[INFO] [1746257745.965375075] [map_io]: origin[0]: -5.72
+[INFO] [1746257745.965468771] [map_io]: origin[1]: -8.08
+[INFO] [1746257745.965542872] [map_io]: origin[2]: 0
+[INFO] [1746257745.965615491] [map_io]: free_thresh: 0.25
+[INFO] [1746257745.965684517] [map_io]: occupied_thresh: 0.65
+[INFO] [1746257745.965772341] [map_io]: mode: trinary
+[INFO] [1746257745.965843701] [map_io]: negate: 0
+[INFO] [1746257746.034811960] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1746257746.512934981] [map_io]: Read map /home/amr/amr_map.pgm: 775 X 349 map @ 0.05 m/cell
+[INFO] [1746257746.719017381] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1746257746.720250090] [amcl]: Configuring
+[INFO] [1746257746.721682414] [amcl]: initTransforms
+[INFO] [1746257746.978628161] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257747.077861428] [planner_server]: Creating
+[INFO] [1746257747.206026315] [amcl]: initPubSub
+[INFO] [1746257747.582522846] [amcl]: Subscribed to map topic.
+[INFO] [1746257747.756186003] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1746257747.757607454] [map_server]: Activating
+[INFO] [1746257747.773741360] [amcl]: Received a 775 X 349 map @ 0.050 m/pix
+[INFO] [1746257747.796048420] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1746257748.134935131] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257748.172675702] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1746257748.226055653] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1746257748.226349315] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1746257748.228011550] [amcl]: Activating
+[INFO] [1746257748.228329140] [amcl]: initialPoseReceived
+[INFO] [1746257748.229034958] [amcl]: Setting pose (1746257748.229031): 0.003 0.001 0.000
+[INFO] [1746257748.231234159] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1746257748.235645044] [amcl]: createLaserObject
+[INFO] [1746257748.573767037] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1746257748.666268136] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746257748.666583948] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746257748.679707629] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1746257748.707778875] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746257748.708236998] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746257749.183565112] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257749.311519370] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1746257749.381032087] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746257749.381294874] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746257749.982018900] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257749.982500378] [bt_navigator]: Creating
+[INFO] [1746257750.024913383] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1746257750.055666108] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746257750.055958750] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746257750.612568235] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257750.640067425] [waypoint_follower]: Creating
+[INFO] [1746257750.763425120] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1746257750.800333468] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746257750.800629204] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746257751.949031346] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746257752.024159909] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746257752.024468775] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746257752.681037413] [lifecycle_manager_navigation]: Creating
+[INFO] [1746257752.844704443] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746257753.624393889] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746257753.624785912] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1746257753.626166928] [controller_server]: Configuring controller interface
+[INFO] [1746257753.641146455] [controller_server]: getting goal checker plugins..
+[INFO] [1746257753.694479740] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1746257753.701787068] [local_costmap.local_costmap]: Configuring
+[INFO] [1746257753.938304897] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1746257754.175705676] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1746257754.658887215] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1746257754.659144335] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1746257754.770060167] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746257755.133245428] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1746257755.195418472] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1746257755.272070866] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1746257755.416390101] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1746257755.744842627] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1746257756.580827768] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1746257756.623184680] [controller_server]: Critic plugin initialized
+[INFO] [1746257756.650516138] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1746257756.807376701] [controller_server]: Critic plugin initialized
+[INFO] [1746257756.871686215] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1746257756.945601489] [controller_server]: Critic plugin initialized
+[INFO] [1746257756.991423800] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1746257757.085188046] [controller_server]: Critic plugin initialized
+[INFO] [1746257757.110481298] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1746257757.167122282] [controller_server]: Critic plugin initialized
+[INFO] [1746257757.179989801] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1746257757.225664944] [controller_server]: Critic plugin initialized
+[INFO] [1746257757.269227720] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1746257757.351932351] [controller_server]: Critic plugin initialized
+[INFO] [1746257757.352206694] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1746257757.752443081] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1746257757.753794869] [smoother_server]: Configuring smoother server
+[INFO] [1746257758.073095108] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1746257758.160587416] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1746257758.694381153] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1746257758.695686103] [planner_server]: Configuring
+[INFO] [1746257758.696162078] [global_costmap.global_costmap]: Configuring
+[INFO] [1746257759.068332604] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1746257759.143515476] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1746257759.209688755] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1746257759.209937855] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1746257759.299173170] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1746257759.658353606] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1746257759.659389731] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1746257759.752696872] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746257760.161168631] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1746257760.161537243] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1746257760.179463613] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1746257760.250087206] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1746257760.898507109] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1746257760.899994390] [behavior_server]: Configuring
+[INFO] [1746257761.382726083] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1746257761.406496632] [behavior_server]: Configuring spin
+[INFO] [1746257761.821138660] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1746257761.847501400] [behavior_server]: Configuring backup
+[INFO] [1746257762.136620551] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1746257762.184144868] [behavior_server]: Configuring drive_on_heading
+[INFO] [1746257762.337443443] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1746257762.387669292] [behavior_server]: Configuring assisted_teleop
+[INFO] [1746257762.630550539] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1746257762.660815811] [behavior_server]: Configuring wait
+[INFO] [1746257762.915281065] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1746257762.917362628] [bt_navigator]: Configuring
+[INFO] [1746257766.474507576] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1746257766.476137387] [waypoint_follower]: Configuring
+[INFO] [1746257766.921160405] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1746257766.961081233] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1746257766.963813469] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1746257767.205312257] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1746257767.207007240] [controller_server]: Activating
+[INFO] [1746257767.208595434] [local_costmap.local_costmap]: Activating
+[INFO] [1746257767.208855201] [local_costmap.local_costmap]: Checking transform
+[INFO] [1746257767.209582347] [local_costmap.local_costmap]: start
+[INFO] [1746257767.564254161] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1746257767.865471394] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1746257767.865766590] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1746257767.867307076] [smoother_server]: Activating
+[INFO] [1746257767.867810978] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1746257768.424593078] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1746257768.424903775] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1746257768.426209793] [planner_server]: Activating
+[INFO] [1746257768.426624019] [global_costmap.global_costmap]: Activating
+[INFO] [1746257768.434989938] [global_costmap.global_costmap]: Checking transform
+[INFO] [1746257768.435711436] [global_costmap.global_costmap]: start
+[INFO] [1746257770.538520604] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1746257770.612121076] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1746257771.475412393] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1746257771.475687642] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1746257771.477307301] [behavior_server]: Activating
+[INFO] [1746257771.480062181] [behavior_server]: Activating spin
+[INFO] [1746257771.480278850] [behavior_server]: Activating backup
+[INFO] [1746257771.480430365] [behavior_server]: Activating drive_on_heading
+[INFO] [1746257771.480558451] [behavior_server]: Activating assisted_teleop
+[INFO] [1746257771.480669684] [behavior_server]: Activating wait
+[INFO] [1746257771.480800975] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1746257773.043346989] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1746257773.043723877] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1746257773.047733062] [bt_navigator]: Activating
+[INFO] [1746257790.621540080] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1746257790.990828859] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1746257790.991230469] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1746257790.992836857] [waypoint_follower]: Activating
+[INFO] [1746257790.993196204] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[INFO] [1746257791.398082135] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1746257791.398403868] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1746257791.399935026] [velocity_smoother]: Activating
+[INFO] [1746257791.400351156] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[INFO] [1746257792.542198669] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1746257792.543101862] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746257792.543307566] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746258206.952349844] [waypoint_follower]: Received follow waypoint request with 1 waypoints.
+[INFO] [1746258206.959337242] [bt_navigator]: Begin navigating from current location (0.00, 0.00) to (1.00, -0.00)
+[INFO] [1746258207.114018082] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258207.120962441] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[INFO] [1746258208.422317376] [controller_server]: Passing new path to controller.
+[INFO] [1746258209.623186407] [controller_server]: Passing new path to controller.
+[INFO] [1746258210.053459870] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.153480315] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.253687736] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.353278853] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.461291825] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.553327410] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.653259866] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.753345853] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.865337708] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258210.922474172] [controller_server]: Passing new path to controller.
+[INFO] [1746258210.956329549] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258212.122316627] [controller_server]: Passing new path to controller.
+[INFO] [1746258213.322283645] [controller_server]: Passing new path to controller.
+[INFO] [1746258214.622275220] [controller_server]: Passing new path to controller.
+[INFO] [1746258215.822322743] [controller_server]: Passing new path to controller.
+[INFO] [1746258217.025850557] [controller_server]: Passing new path to controller.
+[ERROR] [1746258217.223386893] [controller_server]: Failed to make progress
+[WARN] [1746258217.224045348] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258217.311473003] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258217.322534199] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258217.605045789] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1746258218.197840736] [controller_server]: Passing new path to controller.
+[INFO] [1746258219.405213737] [controller_server]: Passing new path to controller.
+[WARN] [1746258220.320891459] [controller_server]: No valid trajectories out of 110! 
+[INFO] [1746258220.321987668] [controller_server]: Reached the goal!
+[INFO] [1746258220.510712991] [bt_navigator]: Goal succeeded
+[INFO] [1746258221.855529795] [waypoint_follower]: Succeeded processing waypoint 0, processing waypoint task execution
+[INFO] [1746258221.855825372] [waypoint_follower]: Arrived at 0'th waypoint, sleeping for 200 milliseconds
+[INFO] [1746258222.062087455] [waypoint_follower]: Task execution at waypoint 0 succeeded
+[INFO] [1746258222.062361642] [waypoint_follower]: Handled task execution on waypoint 0, moving to next.
+[INFO] [1746258222.062475094] [waypoint_follower]: Completed all 1 waypoints requested.
+[INFO] [1746258244.505190026] [waypoint_follower]: Received follow waypoint request with 1 waypoints.
+[INFO] [1746258244.547622806] [bt_navigator]: Begin navigating from current location (0.77, -0.03) to (22.00, 0.00)
+[INFO] [1746258244.733074148] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1746258245.937918881] [controller_server]: Passing new path to controller.
+[INFO] [1746258247.140970465] [controller_server]: Passing new path to controller.
+[WARN] [1746258248.378866479] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 4.9522 Hz
+[INFO] [1746258248.538242789] [controller_server]: Passing new path to controller.
+[INFO] [1746258249.737888476] [controller_server]: Passing new path to controller.
+[INFO] [1746258250.937894225] [controller_server]: Passing new path to controller.
+[INFO] [1746258252.137901530] [controller_server]: Passing new path to controller.
+[WARN] [1746258253.421715707] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.8263 Hz
+[INFO] [1746258253.537926053] [controller_server]: Passing new path to controller.
+[INFO] [1746258254.838696725] [controller_server]: Passing new path to controller.
+[INFO] [1746258256.145233781] [controller_server]: Passing new path to controller.
+[INFO] [1746258257.338896937] [controller_server]: Passing new path to controller.
+[WARN] [1746258258.147856903] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258258.314639420] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258258.381013724] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258258.480334727] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258258.555862347] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1746258258.556156887] [controller_server]: Passing new path to controller.
+[WARN] [1746258258.968592673] [BehaviorTreeEngine]: Behavior Tree tick rate 20.00 was exceeded!
+[INFO] [1746258259.737892358] [controller_server]: Passing new path to controller.
+[WARN] [1746258261.021103266] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 3.9614 Hz
+[INFO] [1746258261.238030885] [controller_server]: Passing new path to controller.
+[INFO] [1746258262.437905066] [controller_server]: Passing new path to controller.
+[INFO] [1746258263.637886348] [controller_server]: Passing new path to controller.
+[WARN] [1746258263.891727511] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1746258264.940776432] [controller_server]: Passing new path to controller.
+[INFO] [1746258266.237901002] [controller_server]: Passing new path to controller.
+[INFO] [1746258267.438215067] [controller_server]: Passing new path to controller.
+[INFO] [1746258268.737892860] [controller_server]: Passing new path to controller.
+[WARN] [1746258269.267342365] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258269.694091657] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258269.825117084] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258270.012022660] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258270.012435487] [controller_server]: Controller patience exceeded
+[WARN] [1746258270.012830701] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258270.013739656] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1746258270.029913613] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258270.132622327] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1746258270.156082001] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1746258270.233986905] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1746258270.268954585] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1746258270.329930347] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1746258270.388110238] [controller_server]: No valid trajectories out of 110! 
+[INFO] [1746258270.429984163] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258270.531345982] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1746258270.548000178] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258270.552042973] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258270.624404417] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258270.628821461] [controller_server]: Controller patience exceeded
+[INFO] [1746258270.633785064] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258270.730187818] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1746258270.744956339] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258270.799881882] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258270.812562603] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1746258270.830042119] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258270.929954573] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1746258270.931227055] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258271.017027646] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258271.024709410] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258271.051302627] [controller_server]: No valid trajectories out of 110! 
+[INFO] [1746258271.113531851] [controller_server]: Passing new path to controller.
+[WARN] [1746258271.346870296] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258271.431280785] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258271.544268804] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258271.553268109] [controller_server]: Controller patience exceeded
+[WARN] [1746258271.566335228] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258271.649337319] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258271.654598851] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1746258272.587408997] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 1.0850 Hz
+[INFO] [1746258272.657144305] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258272.812776730] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258272.934256591] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258273.042439629] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258273.047117081] [controller_server]: Controller patience exceeded
+[WARN] [1746258273.056702873] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258273.151646446] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258273.164808776] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258273.290301077] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258273.291309503] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258273.317308436] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258273.455740588] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258273.519017481] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258273.530057249] [controller_server]: Controller patience exceeded
+[WARN] [1746258273.541229953] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258273.617692659] [behavior_server]: Running spin
+[INFO] [1746258273.633263425] [behavior_server]: Turning 1.57 for spin behavior.
+[WARN] [1746258276.246372382] [behavior_server]: Collision Ahead - Exiting Spin
+[WARN] [1746258276.246600343] [behavior_server]: spin failed
+[WARN] [1746258276.246732037] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[INFO] [1746258276.367866595] [behavior_server]: Running wait
+[INFO] [1746258281.368785389] [behavior_server]: wait completed successfully
+[INFO] [1746258281.817553656] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258281.858879244] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258281.952884452] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258282.053176786] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258282.168733158] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258282.173219745] [controller_server]: Controller patience exceeded
+[WARN] [1746258282.176142087] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258282.249856612] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258282.269114313] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258282.626147130] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258282.631607954] [controller_server]: Controller patience exceeded
+[WARN] [1746258282.635982218] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258282.674959838] [behavior_server]: Running backup
+[INFO] [1746258282.682947976] [behavior_server]: DriveOnHeading: no acceleration or deceleration limits set
+[WARN] [1746258282.689329257] [behavior_server]: Collision Ahead - Exiting DriveOnHeading
+[WARN] [1746258282.690578496] [behavior_server]: backup failed
+[WARN] [1746258282.691140759] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[INFO] [1746258282.799174676] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258282.800746216] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1746258284.596880474] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 0.5645 Hz
+[INFO] [1746258284.704774732] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258285.489694479] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258286.016137967] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258286.017248326] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1746258286.017510049] [controller_server]: Passing new path to controller.
+[WARN] [1746258286.077091635] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258286.088681702] [controller_server]: Controller patience exceeded
+[WARN] [1746258286.089134754] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258286.199686928] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258286.211145412] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258286.377403112] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258286.384909418] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258286.517215049] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258286.594972128] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258286.716675874] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258286.834398164] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258286.840805113] [controller_server]: Controller patience exceeded
+[WARN] [1746258286.859645524] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258286.950580471] [behavior_server]: Running spin
+[INFO] [1746258286.951023003] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1746258290.014918648] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746258289.631 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARN] [1746258293.953775901] [behavior_server]: Collision Ahead - Exiting Spin
+[WARN] [1746258293.954039994] [behavior_server]: spin failed
+[WARN] [1746258293.954186579] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[WARN] [1746258294.120527896] [bt_navigator_navigate_to_pose_rclcpp_node]: Timed out while waiting for action server to acknowledge goal request for wait
+[INFO] [1746258294.136792305] [behavior_server]: Running wait
+[INFO] [1746258294.162115151] [behavior_server]: Running backup
+[WARN] [1746258294.163415839] [behavior_server]: Collision Ahead - Exiting DriveOnHeading
+[WARN] [1746258294.163637799] [behavior_server]: backup failed
+[WARN] [1746258294.163753715] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[INFO] [1746258294.299228985] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258294.300762763] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1746258294.522581867] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 4.6377 Hz
+[INFO] [1746258294.653243934] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258295.066683439] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258295.085622894] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258295.166557982] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258295.206104199] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258295.308437163] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258295.393389099] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258295.502660050] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258295.503103564] [controller_server]: Controller patience exceeded
+[WARN] [1746258295.511222212] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258295.599229723] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258295.608900706] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1746258295.903444003] [controller_server]: Passing new path to controller.
+[WARN] [1746258296.033232876] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258296.368756050] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258296.451963470] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258296.603994466] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258296.608427530] [controller_server]: Controller patience exceeded
+[WARN] [1746258296.608778611] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258296.706723051] [behavior_server]: Running spin
+[INFO] [1746258296.707422935] [behavior_server]: Turning 1.57 for spin behavior.
+[INFO] [1746258299.140833668] [behavior_server]: wait completed successfully
+[INFO] [1746258300.032927545] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.129972308] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.229861074] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.330023509] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.429992170] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.530292300] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.629994053] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.730093205] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.829998732] [waypoint_follower]: Processing waypoint 0...
+[INFO] [1746258300.930399018] [waypoint_follower]: Processing waypoint 0...
+[WARN] [1746258306.708107136] [behavior_server]: Exceeded time allowance before reaching the Spin goal - Exiting Spin
+[WARN] [1746258306.708395361] [behavior_server]: spin failed
+[WARN] [1746258306.708539538] [behavior_server]: [spin] [ActionServer] Aborting handle.
+[INFO] [1746258306.805187476] [behavior_server]: Running wait
+[INFO] [1746258311.806325918] [behavior_server]: wait completed successfully
+[INFO] [1746258312.084227574] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258312.346098803] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258312.434872036] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258312.547272826] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258312.549556196] [controller_server]: Controller patience exceeded
+[WARN] [1746258312.566713966] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258312.649907849] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258312.659603445] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258312.945098081] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258312.951238899] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[INFO] [1746258313.326484025] [controller_server]: Passing new path to controller.
+[WARN] [1746258313.526272763] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258313.693981142] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258313.846097365] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258313.860468099] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258313.976459317] [controller_server]: Control loop missed its desired rate of 10.0000Hz
+[WARN] [1746258314.177266722] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258314.281378389] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258314.396231098] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258314.396637072] [controller_server]: Controller patience exceeded
+[WARN] [1746258314.397119070] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258314.456081519] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258314.491527085] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258314.625116550] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258314.724833730] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258314.784839366] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258314.790032930] [controller_server]: Controller patience exceeded
+[WARN] [1746258314.796856946] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258314.875214420] [behavior_server]: Running backup
+[WARN] [1746258314.876914358] [behavior_server]: Collision Ahead - Exiting DriveOnHeading
+[WARN] [1746258314.877120596] [behavior_server]: backup failed
+[WARN] [1746258314.877247309] [behavior_server]: [backup] [ActionServer] Aborting handle.
+[INFO] [1746258314.999818266] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258315.001691070] [global_costmap.global_costmap]: Received request to clear entirely the global_costmap
+[WARN] [1746258316.555237611] [planner_server]: Planner loop missed its desired rate of 5.0000 Hz. Current loop rate is 0.6473 Hz
+[INFO] [1746258316.654415141] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258316.880950033] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258316.978424512] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258317.132775824] [controller_server]: No valid trajectories out of 110! 
+[ERROR] [1746258317.138944200] [controller_server]: Controller patience exceeded
+[WARN] [1746258317.143233920] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[INFO] [1746258317.200281766] [local_costmap.local_costmap]: Received request to clear entirely the local_costmap
+[INFO] [1746258317.224381098] [controller_server]: Received a goal, begin computing control effort.
+[WARN] [1746258317.353516460] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258317.455740415] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258317.674458441] [controller_server]: No valid trajectories out of 110! 
+[WARN] [1746258317.906422969] [controller_server]: No valid trajectories out of 110! 
+[INFO] [1746258317.931524392] [controller_server]: Pa

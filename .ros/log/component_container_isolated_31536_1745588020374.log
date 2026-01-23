@@ -1,0 +1,863 @@
+[INFO] [1745588022.970630949] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1745588023.072164622] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1745588023.072448607] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1745588023.072554472] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745588023.072693131] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1745588023.346595737] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588023.346919293] [map_server]: Creating
+[INFO] [1745588023.356246471] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1745588023.392350857] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745588023.392588770] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1745588024.194772591] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588024.306566864] [controller_server]: Creating controller server
+[INFO] [1745588024.632912804] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588024.642894243] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1745588024.712593027] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1745588024.731162907] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745588024.731394616] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1745588025.106981016] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588025.114965638] [amcl]: Creating
+[INFO] [1745588025.251730507] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1745588025.267326901] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745588025.267612552] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1745588025.594676513] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588025.635767559] [smoother_server]: Creating smoother server
+[INFO] [1745588025.657591133] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1745588025.663029967] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745588025.663264917] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745588025.924963558] [lifecycle_manager_localization]: Creating
+[INFO] [1745588026.008679771] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1745588026.009504578] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1745588026.016170643] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745588026.016400167] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1745588026.199271175] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745588026.199659857] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1745588026.212616025] [map_server]: Configuring
+[INFO] [1745588026.213178643] [map_io]: Loading yaml file: /home/amr/maps/IA/amr_map.yaml
+[INFO] [1745588026.215226050] [map_io]: resolution: 0.05
+[INFO] [1745588026.216384246] [map_io]: origin[0]: -1.59
+[INFO] [1745588026.216473519] [map_io]: origin[1]: -7.91
+[INFO] [1745588026.216540905] [map_io]: origin[2]: 0
+[INFO] [1745588026.216611605] [map_io]: free_thresh: 0.25
+[INFO] [1745588026.216679990] [map_io]: occupied_thresh: 0.65
+[INFO] [1745588026.216775836] [map_io]: mode: trinary
+[INFO] [1745588026.216853591] [map_io]: negate: 0
+[INFO] [1745588026.219658143] [map_io]: Loading image_file: /home/amr/maps/IA/amr_map.pgm
+[INFO] [1745588026.281189806] [map_io]: Read map /home/amr/maps/IA/amr_map.pgm: 199 X 178 map @ 0.05 m/cell
+[INFO] [1745588026.442695046] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1745588026.443982439] [amcl]: Configuring
+[INFO] [1745588026.444777396] [amcl]: initTransforms
+[INFO] [1745588026.698967776] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588026.765322011] [amcl]: initPubSub
+[INFO] [1745588026.796360827] [planner_server]: Creating
+[INFO] [1745588026.883827324] [amcl]: Subscribed to map topic.
+[INFO] [1745588026.985057797] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1745588026.987926104] [map_server]: Activating
+[INFO] [1745588026.989107614] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1745588026.989983807] [amcl]: Received a 199 X 178 map @ 0.050 m/pix
+[INFO] [1745588027.236973242] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1745588027.240814627] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1745588027.248652498] [amcl]: Activating
+[INFO] [1745588027.249025941] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1745588027.334846829] [amcl]: createLaserObject
+[INFO] [1745588027.516504341] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588027.531440051] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1745588027.553363918] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1745588027.553616442] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745588027.553760693] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1745588027.692529547] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1745588027.729373847] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745588027.729616075] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1745588028.162140953] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588028.248933276] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1745588028.265918579] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1745588028.266164770] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[WARN] [1745588028.511545606] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588028.706777840] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588028.707658107] [bt_navigator]: Creating
+[INFO] [1745588028.747970204] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1745588028.760305444] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745588028.760539505] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1745588029.228493649] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588029.246091087] [waypoint_follower]: Creating
+[INFO] [1745588029.291983533] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1745588029.297749573] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745588029.298006782] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1745588029.718845728] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1745588029.738142074] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745588029.738465557] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1745588030.099941625] [lifecycle_manager_navigation]: Creating
+[INFO] [1745588030.226621955] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[WARN] [1745588030.593533785] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588030.682978514] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1745588030.683369326] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1745588030.685364367] [controller_server]: Configuring controller interface
+[INFO] [1745588030.689016762] [controller_server]: getting goal checker plugins..
+[INFO] [1745588030.698943541] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1745588030.699405072] [local_costmap.local_costmap]: Configuring
+[INFO] [1745588030.846153708] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1745588030.892627349] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1745588031.048043891] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1745588031.048342152] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1745588031.098554298] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745588031.304921991] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1745588031.356326090] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1745588031.402384145] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1745588031.429210625] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1745588031.484170885] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1745588031.896015707] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1745588031.934725028] [controller_server]: Critic plugin initialized
+[INFO] [1745588031.945977403] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1745588031.976895589] [controller_server]: Critic plugin initialized
+[INFO] [1745588031.984603692] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1745588031.999683101] [controller_server]: Critic plugin initialized
+[INFO] [1745588032.007916769] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1745588032.030876478] [controller_server]: Critic plugin initialized
+[INFO] [1745588032.041582753] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1745588032.061286767] [controller_server]: Critic plugin initialized
+[INFO] [1745588032.073582716] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1745588032.086247793] [controller_server]: Critic plugin initialized
+[INFO] [1745588032.094478850] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1745588032.109440804] [controller_server]: Critic plugin initialized
+[INFO] [1745588032.109753380] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1745588032.358696813] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1745588032.360251915] [smoother_server]: Configuring smoother server
+[INFO] [1745588032.528801749] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1745588032.548436859] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[WARN] [1745588032.638349482] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588032.770838610] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1745588032.772435820] [planner_server]: Configuring
+[INFO] [1745588032.772894610] [global_costmap.global_costmap]: Configuring
+[INFO] [1745588032.943453985] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1745588033.016590827] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1745588033.051691533] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1745588033.051968388] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1745588033.099539016] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1745588033.259226950] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1745588033.259487880] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1745588033.303901678] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1745588033.635614493] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 199 X 178 at 0.050000 m/pix
+[INFO] [1745588033.636662881] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1745588033.639531856] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1745588033.724434551] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1745588034.043296838] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1745588034.045988249] [behavior_server]: Configuring
+[INFO] [1745588034.235632918] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1745588034.251495492] [behavior_server]: Configuring spin
+[INFO] [1745588034.448914281] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1745588034.458082382] [behavior_server]: Configuring backup
+[INFO] [1745588034.603894664] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1745588034.620819699] [behavior_server]: Configuring drive_on_heading
+[WARN] [1745588034.680140366] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588034.810156774] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1745588034.829518549] [behavior_server]: Configuring assisted_teleop
+[INFO] [1745588035.106484296] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1745588035.114606324] [behavior_server]: Configuring wait
+[INFO] [1745588035.309644809] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1745588035.312282427] [bt_navigator]: Configuring
+[WARN] [1745588036.741869463] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588037.228379107] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1745588037.234950774] [waypoint_follower]: Configuring
+[INFO] [1745588037.536898975] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1745588037.557731471] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1745588037.559560133] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1745588037.645477630] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1745588037.648162338] [controller_server]: Activating
+[INFO] [1745588037.649222337] [local_costmap.local_costmap]: Activating
+[INFO] [1745588037.649447028] [local_costmap.local_costmap]: Checking transform
+[INFO] [1745588037.650074384] [local_costmap.local_costmap]: start
+[INFO] [1745588038.036981301] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1745588038.183642911] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1745588038.183955153] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1745588038.185472294] [smoother_server]: Activating
+[INFO] [1745588038.185779148] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[WARN] [1745588038.325519312] [local_costmap.local_costmap]: Sensor origin at (2.77, 6.43 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588038.369587736] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1745588038.369869665] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1745588038.371796174] [planner_server]: Activating
+[INFO] [1745588038.372162506] [global_costmap.global_costmap]: Activating
+[INFO] [1745588038.372296276] [global_costmap.global_costmap]: Checking transform
+[INFO] [1745588038.372424177] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588038.658756232] [local_costmap.local_costmap]: Sensor origin at (-0.00, 0.09 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588038.797438749] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588038.872550403] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588038.991994540] [local_costmap.local_costmap]: Sensor origin at (4.33, 9.73 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588039.372532680] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588039.658708818] [local_costmap.local_costmap]: Sensor origin at (0.59, -0.68 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588039.872574314] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588040.325365565] [local_costmap.local_costmap]: Sensor origin at (2.23, 5.17 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588040.372544921] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588040.853720780] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588040.872551498] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588040.992010114] [local_costmap.local_costmap]: Sensor origin at (2.48, 5.74 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588041.372567692] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588041.658734924] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588041.872550396] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588041.992103459] [local_costmap.local_costmap]: Sensor origin at (1.48, 3.50 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588042.372539588] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588042.872566008] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588042.918913859] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588043.325445956] [local_costmap.local_costmap]: Sensor origin at (1.53, 3.61 0.05) is out of map bounds (-1.40, -1.60, 0.00) to (1.55, 1.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588043.372580694] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588043.658703504] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.10 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588043.872788805] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588043.991991439] [local_costmap.local_costmap]: Sensor origin at (0.88, 2.13 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588044.325357484] [local_costmap.local_costmap]: Sensor origin at (0.83, 2.02 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588044.372555167] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588044.658678403] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.10 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588044.872563766] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588044.983108034] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588044.992085743] [local_costmap.local_costmap]: Sensor origin at (2.98, 6.90 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588045.372557445] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588045.872543189] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588046.325399321] [local_costmap.local_costmap]: Sensor origin at (4.08, 9.00 0.05) is out of map bounds (-1.40, -1.60, 0.00) to (1.55, 1.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588046.372570530] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588046.872543030] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588046.992006970] [local_costmap.local_costmap]: Sensor origin at (4.03, 9.28 0.05) is out of map bounds (-1.50, -1.60, 0.00) to (1.45, 1.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588047.043960429] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588047.372569551] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588047.658796820] [local_costmap.local_costmap]: Sensor origin at (2.70, 6.25 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588047.872553010] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588048.372601433] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588048.658752410] [local_costmap.local_costmap]: Sensor origin at (3.66, 8.44 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588048.872594794] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588049.075944830] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588049.325404425] [local_costmap.local_costmap]: Sensor origin at (2.21, 5.15 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588049.372557255] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588049.658677678] [local_costmap.local_costmap]: Sensor origin at (-0.00, 0.09 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588049.872560982] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588049.991999466] [local_costmap.local_costmap]: Sensor origin at (4.37, 9.83 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588050.372575084] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588050.872545178] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588050.992036334] [local_costmap.local_costmap]: Sensor origin at (0.96, 2.31 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588051.085192307] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588051.372553573] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588051.658682014] [local_costmap.local_costmap]: Sensor origin at (2.70, 6.28 0.05) is out of map bounds (3.20, 9.20, 0.00) to (6.15, 12.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588051.872551291] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588051.992034085] [local_costmap.local_costmap]: Sensor origin at (2.63, 6.40 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588052.325353363] [local_costmap.local_costmap]: Sensor origin at (0.69, -0.82 0.05) is out of map bounds (-1.20, -0.70, 0.00) to (1.75, 2.25, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588052.372562347] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588052.658680067] [local_costmap.local_costmap]: Sensor origin at (1.02, 2.72 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588052.872595263] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588052.992029030] [local_costmap.local_costmap]: Sensor origin at (4.05, 9.64 0.05) is out of map bounds (-1.40, -2.20, 0.00) to (1.55, 0.75, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588053.144974214] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588053.372539763] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588053.872562101] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588053.992043040] [local_costmap.local_costmap]: Sensor origin at (0.59, 0.80 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588054.325345862] [local_costmap.local_costmap]: Sensor origin at (2.78, 6.63 0.05) is out of map bounds (-1.50, -1.60, 0.00) to (1.45, 1.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588054.372556242] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588054.658765365] [local_costmap.local_costmap]: Sensor origin at (0.32, 1.22 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588054.872586630] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588054.992006488] [local_costmap.local_costmap]: Sensor origin at (2.07, 4.97 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588055.218637392] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588055.325462712] [local_costmap.local_costmap]: Sensor origin at (0.67, -0.53 0.05) is out of map bounds (-1.00, 0.20, 0.00) to (1.95, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588055.372545268] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588055.658685599] [local_costmap.local_costmap]: Sensor origin at (0.63, 0.06 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588055.872547006] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588055.992239245] [local_costmap.local_costmap]: Sensor origin at (3.04, 6.07 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588056.375156686] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588056.872554869] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588057.270302442] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588057.325532653] [local_costmap.local_costmap]: Sensor origin at (4.34, 10.34 0.05) is out of map bounds (-1.00, 0.20, 0.00) to (1.95, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588057.372650620] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588057.872545743] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588058.325395821] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (-1.00, 0.20, 0.00) to (1.95, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588058.372559271] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588058.659206945] [local_costmap.local_costmap]: Sensor origin at (3.12, 7.64 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588058.873849205] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588059.325368419] [local_costmap.local_costmap]: Sensor origin at (0.96, 2.37 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588059.336647054] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588059.372535631] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588059.658701978] [local_costmap.local_costmap]: Sensor origin at (0.00, 0.16 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588059.872550052] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588059.991928728] [local_costmap.local_costmap]: Sensor origin at (0.46, 1.69 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588060.325360951] [local_costmap.local_costmap]: Sensor origin at (0.75, 1.88 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588060.372954180] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588060.658720937] [local_costmap.local_costmap]: Sensor origin at (0.56, 1.26 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588060.872566951] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588060.992007742] [local_costmap.local_costmap]: Sensor origin at (4.19, 9.46 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588061.372548966] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588061.413603372] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588061.658652576] [local_costmap.local_costmap]: Sensor origin at (4.22, 10.07 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588061.872550656] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588061.992016398] [local_costmap.local_costmap]: Sensor origin at (0.81, 2.04 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588062.372560128] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588062.658673552] [local_costmap.local_costmap]: Sensor origin at (3.12, 7.65 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588062.872543758] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588063.325378168] [local_costmap.local_costmap]: Sensor origin at (2.64, 6.31 0.05) is out of map bounds (-1.00, 0.20, 0.00) to (1.95, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588063.372557021] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588063.485842099] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588063.658695258] [local_costmap.local_costmap]: Sensor origin at (0.38, 1.42 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588063.873309162] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588064.373363936] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588064.658702381] [local_costmap.local_costmap]: Sensor origin at (4.34, 10.28 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588064.872642981] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588064.992039732] [local_costmap.local_costmap]: Sensor origin at (0.57, 1.04 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588065.325286867] [local_costmap.local_costmap]: Sensor origin at (3.55, 7.58 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588065.372555684] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588065.520551594] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588065.658701790] [local_costmap.local_costmap]: Sensor origin at (0.57, 1.09 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588065.872551742] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588065.992021811] [local_costmap.local_costmap]: Sensor origin at (3.87, 9.31 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588066.372600377] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588066.659283288] [local_costmap.local_costmap]: Sensor origin at (0.26, 0.75 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588066.872560413] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588066.992027267] [local_costmap.local_costmap]: Sensor origin at (3.40, 8.27 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588067.325371606] [local_costmap.local_costmap]: Sensor origin at (1.20, 3.40 0.05) is out of map bounds (-0.90, 0.30, 0.00) to (2.05, 3.25, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588067.372563637] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588067.585872922] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588067.873168654] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588067.991965013] [local_costmap.local_costmap]: Sensor origin at (0.98, 2.91 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588068.325390424] [local_costmap.local_costmap]: Sensor origin at (3.69, 8.75 0.05) is out of map bounds (-1.00, 0.20, 0.00) to (1.95, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588068.372558311] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588068.659484043] [local_costmap.local_costmap]: Sensor origin at (0.34, 1.29 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588068.872598870] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588068.992017927] [local_costmap.local_costmap]: Sensor origin at (2.55, 6.08 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588069.325339661] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (-0.90, 0.30, 0.00) to (2.05, 3.25, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588069.372508181] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588069.655725380] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588069.659090855] [local_costmap.local_costmap]: Sensor origin at (3.44, 8.35 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588069.873405560] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588070.325348106] [local_costmap.local_costmap]: Sensor origin at (1.96, 5.08 0.05) is out of map bounds (-1.00, 0.20, 0.00) to (1.95, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588070.372540923] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588070.659015029] [local_costmap.local_costmap]: Sensor origin at (0.07, 0.38 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588070.872565824] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588071.372572766] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588071.658704519] [local_costmap.local_costmap]: Sensor origin at (0.59, 0.81 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588071.708892519] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588071.872550015] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588071.992008611] [local_costmap.local_costmap]: Sensor origin at (3.79, 8.28 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588072.325351277] [local_costmap.local_costmap]: Sensor origin at (0.56, 1.18 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588072.372540397] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588072.659853644] [local_costmap.local_costmap]: Sensor origin at (3.75, 8.16 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588072.872589452] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588073.325676672] [local_costmap.local_costmap]: Sensor origin at (0.69, -0.75 0.05) is out of map bounds (-0.90, 0.20, 0.00) to (2.05, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588073.372559163] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588073.659700492] [local_costmap.local_costmap]: Sensor origin at (1.90, 2.72 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588073.774633501] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588073.872625988] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588074.325349626] [local_costmap.local_costmap]: Sensor origin at (2.96, 7.28 0.05) is out of map bounds (-0.90, 0.20, 0.00) to (2.05, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588074.372655116] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588074.658844883] [local_costmap.local_costmap]: Sensor origin at (0.58, 0.94 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588074.872578666] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588074.992040303] [local_costmap.local_costmap]: Sensor origin at (4.11, 9.22 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588075.372557735] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588075.658978211] [local_costmap.local_costmap]: Sensor origin at (3.37, 7.05 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588075.833736811] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588075.872549071] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588076.325368168] [local_costmap.local_costmap]: Sensor origin at (3.86, 9.29 0.05) is out of map bounds (-0.90, 0.20, 0.00) to (2.05, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588076.372577466] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588076.659949818] [local_costmap.local_costmap]: Sensor origin at (1.38, 3.79 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588076.872554852] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588076.991993913] [local_costmap.local_costmap]: Sensor origin at (3.95, 8.73 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588077.372555057] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588077.659187743] [local_costmap.local_costmap]: Sensor origin at (2.18, 3.56 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588077.872615655] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588077.899213987] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588078.376024977] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588078.662356640] [local_costmap.local_costmap]: Sensor origin at (3.15, 7.49 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588078.884779146] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588078.992250311] [local_costmap.local_costmap]: Sensor origin at (0.54, 1.52 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588079.325366949] [local_costmap.local_costmap]: Sensor origin at (3.30, 6.85 0.05) is out of map bounds (-0.90, 0.20, 0.00) to (2.05, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588079.372558349] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588079.658680041] [local_costmap.local_costmap]: Sensor origin at (0.54, 1.62 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588079.874509080] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588079.980704780] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588079.992123366] [local_costmap.local_costmap]: Sensor origin at (4.25, 10.05 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588080.325305022] [local_costmap.local_costmap]: Sensor origin at (0.00, 0.17 0.05) is out of map bounds (-1.00, 0.20, 0.00) to (1.95, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588080.372544607] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588080.658721443] [local_costmap.local_costmap]: Sensor origin at (0.08, 0.43 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588080.872532321] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588080.992082738] [local_costmap.local_costmap]: Sensor origin at (2.58, 6.45 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588081.372556870] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588081.872538170] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588081.992623642] [local_costmap.local_costmap]: Sensor origin at (2.50, 6.26 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588082.026808671] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588082.372537233] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588082.872629114] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588082.992005482] [local_costmap.local_costmap]: Sensor origin at (2.22, 3.67 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588083.325515533] [local_costmap.local_costmap]: Sensor origin at (0.43, 1.60 0.05) is out of map bounds (-1.50, -1.60, 0.00) to (1.45, 1.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588083.372568248] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588083.659159190] [local_costmap.local_costmap]: Sensor origin at (4.21, 9.97 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588083.872561091] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588084.088828259] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588084.325319841] [local_costmap.local_costmap]: Sensor origin at (3.09, 7.58 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588084.374105915] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588084.658728326] [local_costmap.local_costmap]: Sensor origin at (1.01, 0.12 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588084.872563662] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588084.992137442] [local_costmap.local_costmap]: Sensor origin at (1.58, 1.78 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588085.372545781] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588085.658667097] [local_costmap.local_costmap]: Sensor origin at (0.26, 1.03 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588085.872580739] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588085.991997811] [local_costmap.local_costmap]: Sensor origin at (3.40, 8.08 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588086.150353985] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588086.376602148] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588086.658682203] [local_costmap.local_costmap]: Sensor origin at (3.43, 7.22 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588086.872548712] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588087.325360338] [local_costmap.local_costmap]: Sensor origin at (0.64, -0.09 0.05) is out of map bounds (-0.90, 0.20, 0.00) to (2.05, 3.15, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588087.372538299] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588087.872557318] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588087.992284260] [local_costmap.local_costmap]: Sensor origin at (3.96, 9.50 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588088.212876845] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588088.375229931] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588088.658747300] [local_costmap.local_costmap]: Sensor origin at (4.07, 9.08 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588088.872565911] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588088.992007597] [local_costmap.local_costmap]: Sensor origin at (3.60, 8.70 0.05) is out of map bounds (-0.90, 0.30, 0.00) to (2.05, 3.25, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588089.325508734] [local_costmap.local_costmap]: Sensor origin at (3.60, 8.70 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588089.373535121] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588089.658718720] [local_costmap.local_costmap]: Sensor origin at (4.97, 11.75 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588089.872561881] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588089.992039201] [local_costmap.local_costmap]: Sensor origin at (2.40, 4.21 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588090.372711217] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588090.486263268] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588090.872542115] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588090.941113382] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745588089.724 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARN] [1745588091.325394534] [local_costmap.local_costmap]: Sensor origin at (3.66, 8.84 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588091.372555155] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588091.666722710] [local_costmap.local_costmap]: Sensor origin at (0.95, 2.83 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588091.873278075] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588091.992053927] [local_costmap.local_costmap]: Sensor origin at (3.59, 7.68 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588092.325431965] [local_costmap.local_costmap]: Sensor origin at (0.69, -0.82 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588092.372567775] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588092.512344158] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588092.872821193] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588092.992054140] [local_costmap.local_costmap]: Sensor origin at (3.15, 7.50 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588093.325368960] [local_costmap.local_costmap]: Sensor origin at (1.38, 3.36 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588093.372536827] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588093.872562750] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588093.992002527] [local_costmap.local_costmap]: Sensor origin at (3.04, 6.09 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588094.372559567] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588094.670527856] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745588094.279 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1745588094.762890842] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1745588094.365 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARN] [1745588094.815590807] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588094.872561706] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588094.992099560] [local_costmap.local_costmap]: Sensor origin at (4.74, 11.22 0.05) is out of map bounds (-1.50, -1.60, 0.00) to (1.45, 1.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588095.325358145] [local_costmap.local_costmap]: Sensor origin at (1.14, 0.50 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588095.372560423] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588095.872556297] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588095.992033105] [local_costmap.local_costmap]: Sensor origin at (1.89, 7.99 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588096.372586283] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588096.872556335] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588096.937586637] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588096.992456445] [local_costmap.local_costmap]: Sensor origin at (-1.66, 3.67 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588097.303287406] [amcl]: New subscription discovered on topic '/particle_cloud', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[WARN] [1745588097.325330144] [local_costmap.local_costmap]: Sensor origin at (2.52, 8.76 0.05) is out of map bounds (-1.50, -1.60, 0.00) to (1.45, 1.35, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588097.372633572] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588097.876992917] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588097.992093920] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588098.325353621] [local_costmap.local_costmap]: Sensor origin at (3.62, 10.10 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588098.374540698] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588098.658668560] [local_costmap.local_costmap]: Sensor origin at (-0.82, 2.06 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588098.874412185] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588098.971033279] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588098.992103974] [local_costmap.local_costmap]: Sensor origin at (2.77, 9.06 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588099.325381934] [local_costmap.local_costmap]: Sensor origin at (0.69, -0.82 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588099.372547929] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588099.658702393] [local_costmap.local_costmap]: Sensor origin at (0.61, 6.44 0.05) is out of map bounds (-1.60, -1.50, 0.00) to (1.35, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588099.872534608] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1745588100.372569639] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588100.658708898] [local_costmap.local_costmap]: Sensor origin at (2.33, 5.58 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588100.872551569] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588100.991982156] [local_costmap.local_costmap]: Sensor origin at (-1.36, 3.03 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588101.021603820] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[WARN] [1745588101.325372021] [local_costmap.local_costmap]: Sensor origin at (3.94, 9.34 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588101.372542151] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588101.658670001] [local_costmap.local_costmap]: Sensor origin at (-1.34, 2.98 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588101.872581627] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588101.992009221] [local_costmap.local_costmap]: Sensor origin at (3.80, 9.02 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588102.372621939] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588102.658671699] [local_costmap.local_costmap]: Sensor origin at (0.36, 0.97 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588102.872558116] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588102.992022604] [local_costmap.local_costmap]: Sensor origin at (2.04, 8.18 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588103.074155533] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[INFO] [1745588103.374383888] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588103.660651747] [local_costmap.local_costmap]: Sensor origin at (2.76, 6.59 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588103.872546368] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1745588103.991999827] [local_costmap.local_costmap]: Sensor origin at (-1.30, 2.90 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588104.060643703] [amcl]: initialPoseReceived
+[WARN] [1745588104.061391370] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1745588104.061021 but the latest data is at time 1745588104.042642, when looking up transform from frame [base_footprint] to frame [odom])
+[INFO] [1745588104.061621747] [amcl]: Setting pose (1745588104.061616): -0.023 0.009 0.000
+[WARN] [1745588104.325462154] [local_costmap.local_costmap]: Sensor origin at (3.34, 7.93 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588104.372644236] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1745588104.347160 but the earliest data is at time 1745588104.984521, when looking up transform from frame [base_footprint] to frame [map]
+[WARN] [1745588104.658751583] [local_costmap.local_costmap]: Sensor origin at (-1.61, 3.57 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588104.875018538] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1745588104.846569 but the earliest data is at time 1745588104.984521, when looking up transform from frame [base_footprint] to frame [map]
+[WARN] [1745588105.325353200] [local_costmap.local_costmap]: Sensor origin at (1.47, 1.46 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588105.372947450] [global_costmap.global_costmap]: start
+[WARN] [1745588105.658706016] [local_costmap.local_costmap]: Sensor origin at (2.54, 8.78 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588106.325366817] [local_costmap.local_costmap]: Sensor origin at (1.09, 7.02 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588106.658710301] [local_costmap.local_costmap]: Sensor origin at (-0.15, 0.41 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588106.992027249] [local_costmap.local_costmap]: Sensor origin at (1.49, 3.61 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588107.407415502] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1745588107.444776149] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1745588107.617955591] [lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1745588107.618366293] [lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1745588107.622579901] [behavior_server]: Activating
+[INFO] [1745588107.622831314] [behavior_server]: Activating spin
+[INFO] [1745588107.623009028] [behavior_server]: Activating backup
+[INFO] [1745588107.623144058] [behavior_server]: Activating drive_on_heading
+[INFO] [1745588107.623257293] [behavior_server]: Activating assisted_teleop
+[INFO] [1745588107.623365547] [behavior_server]: Activating wait
+[INFO] [1745588107.623495245] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[WARN] [1745588107.659202399] [local_costmap.local_costmap]: Sensor origin at (-0.67, 1.52 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588107.878625237] [lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1745588107.878878557] [lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1745588107.885624578] [bt_navigator]: Activating
+[WARN] [1745588107.992051390] [local_costmap.local_costmap]: Sensor origin at (3.66, 8.69 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588108.992096032] [local_costmap.local_costmap]: Sensor origin at (1.47, 3.57 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588109.373480350] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588109.373843444] [global_costmap.global_costmap]: Sensor origin at (3.35, 10.71) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588109.658704157] [local_costmap.local_costmap]: Sensor origin at (-0.68, 1.56 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588109.992095698] [local_costmap.local_costmap]: Sensor origin at (1.25, 3.05 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588110.658616644] [local_costmap.local_costmap]: Sensor origin at (0.90, 2.24 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588110.992119124] [local_costmap.local_costmap]: Sensor origin at (2.10, 3.32 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588111.018774803] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1745588111.241080347] [lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1745588111.241856365] [lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1745588111.244828071] [waypoint_follower]: Activating
+[INFO] [1745588111.245164203] [waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[WARN] [1745588111.326374253] [local_costmap.local_costmap]: Sensor origin at (-1.65, 3.66 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588111.373487784] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588111.658722865] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588111.722214521] [lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1745588111.722479342] [lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1745588111.724240830] [velocity_smoother]: Activating
+[INFO] [1745588111.724708714] [velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[WARN] [1745588111.992075483] [local_costmap.local_costmap]: Sensor origin at (-0.95, 2.14 0.05) is out of map bounds (-1.60, -1.50, 0.00) to (1.35, 1.45, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588112.158921302] [lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1745588112.159253452] [lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1745588112.159369983] [lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[WARN] [1745588112.325456433] [local_costmap.local_costmap]: Sensor origin at (4.77, 11.26 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588112.658733092] [local_costmap.local_costmap]: Sensor origin at (0.75, 1.89 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588113.325356297] [local_costmap.local_costmap]: Sensor origin at (1.06, 6.99 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588113.373643054] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588113.373860914] [global_costmap.global_costmap]: Sensor origin at (2.78, -12.19) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588113.658697158] [local_costmap.local_costmap]: Sensor origin at (-0.21, 0.53 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588113.992118145] [local_costmap.local_costmap]: Sensor origin at (2.90, 6.91 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588114.325418286] [local_costmap.local_costmap]: Sensor origin at (-0.47, 5.12 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588114.662087874] [local_costmap.local_costmap]: Sensor origin at (0.69, -0.82 0.05) is out of map bounds (-3.10, 2.00, 0.00) to (-0.15, 4.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588114.992030068] [local_costmap.local_costmap]: Sensor origin at (-1.23, 2.86 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588115.327095457] [local_costmap.local_costmap]: Sensor origin at (4.60, 10.64 0.05) is out of map bounds (-3.10, 2.10, 0.00) to (-0.15, 5.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588115.379839170] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588115.658724995] [local_costmap.local_costmap]: Sensor origin at (1.87, 8.02 0.05) is out of map bounds (-3.10, 2.20, 0.00) to (-0.15, 5.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588115.992034304] [local_costmap.local_costmap]: Sensor origin at (4.39, 10.05 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588116.658758694] [local_costmap.local_costmap]: Sensor origin at (2.33, 8.56 0.05) is out of map bounds (-3.00, 2.20, 0.00) to (-0.05, 5.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588117.325387496] [local_costmap.local_costmap]: Sensor origin at (0.74, 1.86 0.05) is out of map bounds (-3.00, 2.20, 0.00) to (-0.05, 5.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588117.373446739] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588117.373671246] [global_costmap.global_costmap]: Sensor origin at (-16.20, -13.82) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588117.658872742] [local_costmap.local_costmap]: Sensor origin at (4.08, 9.13 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588117.992000024] [local_costmap.local_costmap]: Sensor origin at (-0.94, 2.41 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588118.325432661] [local_costmap.local_costmap]: Sensor origin at (1.72, 4.14 0.05) is out of map bounds (-3.00, 2.20, 0.00) to (-0.05, 5.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588118.658745897] [local_costmap.local_costmap]: Sensor origin at (-1.52, 3.85 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588118.992004765] [local_costmap.local_costmap]: Sensor origin at (4.70, 11.10 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588119.325373739] [local_costmap.local_costmap]: Sensor origin at (-0.79, 2.03 0.05) is out of map bounds (-3.00, 2.20, 0.00) to (-0.05, 5.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588119.374734516] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588119.374938266] [global_costmap.global_costmap]: Sensor origin at (-3.42, 5.34) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588119.658713048] [local_costmap.local_costmap]: Sensor origin at (0.38, 1.03 0.05) is out of map bounds (3.40, 10.10, 0.00) to (6.35, 13.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588119.992029711] [local_costmap.local_costmap]: Sensor origin at (1.39, 3.05 0.05) is out of map bounds (3.20, 10.70, 0.00) to (6.15, 13.65, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588120.325425332] [local_costmap.local_costmap]: Sensor origin at (0.52, 6.97 0.05) is out of map bounds (-2.70, 3.20, 0.00) to (0.25, 6.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588120.658696645] [local_costmap.local_costmap]: Sensor origin at (-0.67, 2.55 0.05) is out of map bounds (-1.60, -1.50, 0.00) to (1.35, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588120.992534653] [local_costmap.local_costmap]: Sensor origin at (-0.77, 2.89 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588121.325512036] [local_costmap.local_costmap]: Sensor origin at (3.03, 9.99 0.05) is out of map bounds (-2.70, 3.20, 0.00) to (0.25, 6.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588121.374564038] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588121.374788268] [global_costmap.global_costmap]: Sensor origin at (-3.89, -8.27) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588121.658716464] [local_costmap.local_costmap]: Sensor origin at (-0.18, 1.67 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588121.991985982] [local_costmap.local_costmap]: Sensor origin at (4.30, 9.89 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588122.659047381] [local_costmap.local_costmap]: Sensor origin at (4.23, 9.68 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588122.992036060] [local_costmap.local_costmap]: Sensor origin at (-0.07, 1.36 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588123.325373390] [local_costmap.local_costmap]: Sensor origin at (2.15, 3.51 0.05) is out of map bounds (-2.70, 3.10, 0.00) to (0.25, 6.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588123.373451092] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588123.373665711] [global_costmap.global_costmap]: Sensor origin at (-20.14, -39.04) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588123.662590347] [local_costmap.local_costmap]: Sensor origin at (0.41, -0.01 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588123.992015718] [local_costmap.local_costmap]: Sensor origin at (2.11, 3.39 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588124.658826945] [local_costmap.local_costmap]: Sensor origin at (-0.48, 2.51 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588124.992069317] [local_costmap.local_costmap]: Sensor origin at (3.84, 8.51 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588125.375158885] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588125.375409040] [global_costmap.global_costmap]: Sensor origin at (23.25, 10.06) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588125.658831010] [local_costmap.local_costmap]: Sensor origin at (4.44, 10.28 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588125.992020422] [local_costmap.local_costmap]: Sensor origin at (-1.11, 4.29 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588126.325368548] [local_costmap.local_costmap]: Sensor origin at (0.04, 1.04 0.05) is out of map bounds (-2.70, 3.20, 0.00) to (0.25, 6.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588126.658870020] [local_costmap.local_costmap]: Sensor origin at (0.69, -0.82 0.05) is out of map bounds (-2.70, 3.20, 0.00) to (0.25, 6.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588126.992053617] [local_costmap.local_costmap]: Sensor origin at (2.44, 4.37 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588127.325342598] [local_costmap.local_costmap]: Sensor origin at (-0.20, 1.73 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588127.373471920] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588127.373697520] [global_costmap.global_costmap]: Sensor origin at (12.77, -13.96) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588127.662577372] [local_costmap.local_costmap]: Sensor origin at (1.55, 1.74 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588127.992065036] [local_costmap.local_costmap]: Sensor origin at (1.79, 2.44 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588128.325391071] [local_costmap.local_costmap]: Sensor origin at (-0.69, 3.12 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588128.658748494] [local_costmap.local_costmap]: Sensor origin at (4.18, 9.52 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588128.992646113] [local_costmap.local_costmap]: Sensor origin at (-0.61, 2.89 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588129.325805230] [local_costmap.local_costmap]: Sensor origin at (3.71, 8.12 0.05) is out of map bounds (-2.70, 3.10, 0.00) to (0.25, 6.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588129.373476654] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588129.373708772] [global_costmap.global_costmap]: Sensor origin at (-11.12, -2.76) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588129.658694565] [local_costmap.local_costmap]: Sensor origin at (-0.82, 3.49 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588129.992016379] [local_costmap.local_costmap]: Sensor origin at (4.35, 10.02 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588130.325428688] [local_costmap.local_costmap]: Sensor origin at (-0.12, 1.48 0.05) is out of map bounds (-2.70, 3.20, 0.00) to (0.25, 6.15, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588130.658712707] [local_costmap.local_costmap]: Sensor origin at (1.95, 8.69 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588130.992093352] [local_costmap.local_costmap]: Sensor origin at (2.42, 9.25 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588131.374592966] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588131.658726868] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588131.993442042] [local_costmap.local_costmap]: Sensor origin at (-0.80, 3.00 0.05) is out of map bounds (3.70, 11.00, 0.00) to (6.65, 13.95, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588132.325414994] [local_costmap.local_costmap]: Sensor origin at (1.00, -1.02 0.05) is out of map bounds (-2.40, 2.60, 0.00) to (0.55, 5.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588132.658705309] [local_costmap.local_costmap]: Sensor origin at (-1.35, 3.33 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588132.992063270] [local_costmap.local_costmap]: Sensor origin at (4.59, 10.63 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588133.373451758] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588133.373688339] [global_costmap.global_costmap]: Sensor origin at (14.06, -14.45) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588133.658817374] [local_costmap.local_costmap]: Sensor origin at (3.09, 9.28 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588134.325663770] [local_costmap.local_costmap]: Sensor origin at (1.59, 3.78 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588134.658794093] [local_costmap.local_costmap]: Sensor origin at (-0.24, 0.67 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588134.992114796] [local_costmap.local_costmap]: Sensor origin at (1.41, 3.38 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588135.373499030] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588135.373736834] [global_costmap.global_costmap]: Sensor origin at (0.72, 6.63) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588135.658720296] [local_costmap.local_costmap]: Sensor origin at (-1.22, 3.03 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588135.992057943] [local_costmap.local_costmap]: Sensor origin at (4.93, 11.42 0.05) is out of map bounds (-1.50, -1.50, 0.00) to (1.45, 1.45, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588136.658699478] [local_costmap.local_costmap]: Sensor origin at (3.74, 8.68 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588136.992003534] [local_costmap.local_costmap]: Sensor origin at (1.67, 2.01 0.05) is out of map bounds (-0.80, -2.40, 0.00) to (2.15, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588137.326625211] [local_costmap.local_costmap]: Sensor origin at (1.27, 0.84 0.05) is out of map bounds (-2.90, 2.10, 0.00) to (0.05, 5.05, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588137.374482814] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588137.674077467] [local_costmap.local_costmap]: Sensor origin at (0.61, 6.29 0.05) is out of map bounds (-0.90, -2.40, 0.00) to (2.05, 0.55, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588138.002043275] [local_costmap.local_costmap]: Sensor origin at (2.18, 8.18 0.05) is out of map bounds (-1.50, -1.60, 0.00) to (1.45, 1.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588138.658728578] [local_costmap.local_costmap]: Sensor origin at (-0.99, 2.47 0.05) is out of map bounds (-1.50, -1.60, 0.00) to (1.45, 1.35, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588138.992060743] [local_costmap.local_costmap]: Sensor origin at (-0.09, 0.29 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588139.373881208] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588139.374116789] [global_costmap.global_costmap]: Sensor origin at (5.85, 1.00) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588139.658729573] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588139.992449775] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588140.325493342] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588140.659734593] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588140.992105896] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588141.374501283] [nav2_costmap_2d]: Robot is out of bounds of the costmap!
+[WARN] [1745588141.374765752] [global_costmap.global_costmap]: Sensor origin at (5.85, 1.00) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588141.992131221] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588142.325487180] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588143.373555577] [global_costmap.global_costmap]: Sensor origin at (5.85, 1.00) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588143.658792875] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588144.658772459] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588145.374115981] [global_costmap.global_costmap]: Sensor origin at (5.85, 1.00) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588146.659017666] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588147.373815421] [global_costmap.global_costmap]: Sensor origin at (5.85, 1.00) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588148.659401213] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588149.373614350] [global_costmap.global_costmap]: Sensor origin at (5.85, 1.00) is out of map bounds (-1.59, -7.91) to (8.34, 0.97). The costmap cannot raytrace for it.
+[WARN] [1745588149.658765097] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588151.679936147] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588141.650746, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588152.658795389] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588153.658879659] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588153.675833814] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588143.694495, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588154.658767898] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588155.659104707] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588155.675338009] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588145.641882, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588156.658763915] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588157.675251083] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588147.658714, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588158.658809402] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588159.658808680] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588159.679770470] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588149.632155, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588160.658805288] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588160.992153108] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588161.658773451] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588161.680166668] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588151.649579, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588161.992167767] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588163.658783597] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588163.677521180] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588153.665318, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588164.658790656] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588165.658829100] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588165.682422036] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588155.642614, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588166.658891983] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588167.659157188] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588167.678755791] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588157.644909, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588169.658739259] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588169.679750114] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588159.642004, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588170.658784592] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588171.659011358] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588171.678676925] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588161.641977, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588173.658783446] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588173.684211215] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588163.653646, when looking up transform from frame [base_footprint] to frame [map]
+
+[ERROR] [1745588175.678937462] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588165.666127, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588176.658798742] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588177.658858472] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588177.679931611] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588167.656409, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588178.658784759] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588178.993855756] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588179.677414974] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588169.659736, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588181.658812099] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588181.681931668] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588171.675914, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588182.658815419] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588183.658798901] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588183.680275399] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588173.643874, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588183.992182355] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588184.662650334] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588184.992146887] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588185.658751518] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588185.680062043] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588175.643168, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588185.992186318] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588187.658781573] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588187.682481512] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588177.574302, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588188.661069667] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588189.658753794] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588189.679431426] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588179.644081, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588190.658853974] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588190.992195769] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588191.658787822] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588191.674521084] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588181.606755, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588192.658797421] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588192.992211764] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588193.658839049] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588193.674117629] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588183.675722, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588194.658814415] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588194.992203237] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588195.659478003] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588195.675279672] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588185.635729, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588196.658800237] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588196.992180500] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588197.334510938] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588197.688789459] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588187.569805, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588197.992158585] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588199.677211349] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588189.669049, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588200.658971017] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588200.992218759] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588201.658853379] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588201.689143248] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588191.589806, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588201.992227113] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588202.658914189] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588203.660002594] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588203.682543640] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588193.641656, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588203.992854569] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588204.659005677] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588204.992698520] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588205.325989025] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588205.659130019] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588205.685500899] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588195.614608, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588205.992364305] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588206.326258929] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588206.994977176] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588207.677869667] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588197.671488, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588208.325674728] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588209.658746128] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588209.675930247] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588199.655376, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588210.658939577] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588210.992217775] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588211.679568665] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588201.641902, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588211.992209667] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588212.897667964] [rclcpp]: signal_handler(signum=2)
+[INFO] [1745588212.898430968] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1745588212.899049163] [lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[WARN] [1745588213.325885834] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588213.658882795] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588213.676947047] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588203.565049, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588213.992189577] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588214.992150335] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588215.658764923] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588215.679444137] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588205.613058, when looking up transform from frame [base_footprint] to frame [map]
+
+[INFO] [1745588215.850594561] [waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[INFO] [1745588215.853117896] [waypoint_follower]: Deactivating
+[INFO] [1745588215.853339238] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745588215.864130159] [waypoint_follower]: Cleaning up
+[WARN] [1745588215.992760688] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588216.253029923] [waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[INFO] [1745588216.257111875] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1745588216.261857984] [bt_navigator]: Deactivating
+[INFO] [1745588216.265717706] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745588216.319523188] [bt_navigator]: Cleaning up
+[WARN] [1745588217.659113757] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588217.674475610] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588207.626806, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588218.658818571] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588219.094904415] [rclcpp]: signal_handler(signum=15)
+[WARN] [1745588219.658806030] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[ERROR] [1745588219.683806506] [transformPoseInTargetFrame]: Extrapolation Error looking up target frame: Lookup would require extrapolation into the past.  Requested time 1745588140.285629 but the earliest data is at time 1745588209.642025, when looking up transform from frame [base_footprint] to frame [map]
+
+[WARN] [1745588219.992180625] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588220.304801465] [bt_navigator]: Completed Cleaning up
+[INFO] [1745588220.310339929] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [1745588220.323156246] [behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1745588220.336030672] [behavior_server]: Deactivating
+[INFO] [1745588220.336268125] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745588220.351533781] [behavior_server]: Cleaning up
+[INFO] [1745588221.012606525] [behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1745588221.043868344] [velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[INFO] [1745588221.044155313] [velocity_smoother]: Deactivating
+[INFO] [1745588221.061817237] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745588221.076679670] [velocity_smoother]: Cleaning up
+[INFO] [1745588221.077010119] [velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[INFO] [1745588221.077127466] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1745588221.077276070] [planner_server]: Deactivating
+[INFO] [1745588221.077513245] [global_costmap.global_costmap]: Deactivating
+[WARN] [1745588221.325478721] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588221.374525439] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1745588221.374860295] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745588221.385587110] [planner_server]: Cleaning up
+[WARN] [1745588221.658839514] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[WARN] [1745588221.992182383] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588222.140438811] [global_costmap.global_costmap]: Cleaning up
+[INFO] [1745588222.398601322] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1745588222.399734625] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[WARN] [1745588222.658821337] [local_costmap.local_costmap]: Sensor origin at (-0.01, 0.11 0.05) is out of map bounds (3.50, 9.90, 0.00) to (6.45, 12.85, 0.75). The costmap cannot raytrace for it.
+[INFO] [1745588222.939715276] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1745588222.939945729] [lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1745588222.940105685] [lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1745588223.211183427] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [174

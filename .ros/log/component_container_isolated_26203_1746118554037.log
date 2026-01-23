@@ -1,0 +1,556 @@
+[INFO] [1746118557.493988222] [nav2_container]: Load Library: /opt/ros/humble/lib/libmap_server_core.so
+[INFO] [1746118557.678426735] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::CostmapFilterInfoServer>
+[INFO] [1746118557.684828710] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapSaver>
+[INFO] [1746118557.688973631] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746118557.689170577] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_map_server::MapServer>
+[INFO] [1746118558.184323442] [map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118558.198598756] [map_server]: Creating
+[INFO] [1746118558.218677521] [nav2_container]: Load Library: /opt/ros/humble/lib/libcontroller_server_core.so
+[INFO] [1746118558.333077474] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746118558.333426180] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_controller::ControllerServer>
+[INFO] [1746118558.855823082] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118558.988095913] [controller_server]: Creating controller server
+[INFO] [1746118559.330896224] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118559.348160838] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1746118559.384154707] [nav2_container]: Load Library: /opt/ros/humble/lib/libamcl_core.so
+[INFO] [1746118559.408768414] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746118559.409058175] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_amcl::AmclNode>
+[INFO] [1746118559.691880471] [amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118559.708578896] [amcl]: Creating
+[INFO] [1746118559.762744959] [nav2_container]: Load Library: /opt/ros/humble/lib/libsmoother_server_core.so
+[INFO] [1746118559.812100133] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746118559.812598693] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_smoother::SmootherServer>
+[INFO] [1746118560.160304872] [smoother_server]: 
+	smoother_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118560.200937793] [smoother_server]: Creating smoother server
+[INFO] [1746118560.209460895] [nav2_container]: Load Library: /opt/ros/humble/lib/libnav2_lifecycle_manager_core.so
+[INFO] [1746118560.218340834] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746118560.218576910] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746118561.875415440] [lifecycle_manager_localization]: Creating
+[INFO] [1746118565.762259450] [nav2_container]: Load Library: /opt/ros/humble/lib/libplanner_server_core.so
+[INFO] [1746118565.781573540] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746118565.781824653] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_planner::PlannerServer>
+[INFO] [1746118565.801331967] [lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746118567.399751371] [lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746118567.405901806] [lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1746118567.413347936] [map_server]: Configuring
+[INFO] [1746118567.413964608] [map_io]: Loading yaml file: /home/amr/amr_map.yaml
+[INFO] [1746118567.415964011] [map_io]: resolution: 0.05
+[INFO] [1746118567.416164606] [map_io]: origin[0]: -5.72
+[INFO] [1746118567.416242291] [map_io]: origin[1]: -8.08
+[INFO] [1746118567.416310273] [map_io]: origin[2]: 0
+[INFO] [1746118567.416377552] [map_io]: free_thresh: 0.25
+[INFO] [1746118567.416444293] [map_io]: occupied_thresh: 0.65
+[INFO] [1746118567.416528053] [map_io]: mode: trinary
+[INFO] [1746118567.416603146] [map_io]: negate: 0
+[INFO] [1746118567.441232368] [map_io]: Loading image_file: /home/amr/amr_map.pgm
+[INFO] [1746118567.838061918] [planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118567.886068204] [planner_server]: Creating
+[INFO] [1746118568.074229095] [map_io]: Read map /home/amr/amr_map.pgm: 775 X 349 map @ 0.05 m/cell
+[INFO] [1746118568.975919394] [global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118568.983948843] [global_costmap.global_costmap]: Creating Costmap
+[INFO] [1746118569.046889406] [lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1746118569.047951710] [amcl]: Configuring
+[INFO] [1746118569.048642308] [amcl]: initTransforms
+[INFO] [1746118569.382391482] [nav2_container]: Load Library: /opt/ros/humble/lib/libbehavior_server_core.so
+[INFO] [1746118569.417565226] [amcl]: initPubSub
+[INFO] [1746118569.445001635] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746118569.445272488] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<behavior_server::BehaviorServer>
+[INFO] [1746118569.569916992] [amcl]: Subscribed to map topic.
+[INFO] [1746118569.832355172] [amcl]: initialPoseReceived
+[WARN] [1746118569.832651822] [amcl]: Received initial pose request, but AMCL is not yet in the active state
+[INFO] [1746118569.836693241] [lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1746118569.838236068] [map_server]: Activating
+[INFO] [1746118569.847635619] [amcl]: Received a 775 X 349 map @ 0.050 m/pix
+[INFO] [1746118569.929651546] [amcl]: initialPoseReceived
+[WARN] [1746118569.929966289] [amcl]: Received initial pose request, but AMCL is not yet in the active state
+[INFO] [1746118570.081280194] [amcl]: initialPoseReceived
+[WARN] [1746118570.081590085] [amcl]: Received initial pose request, but AMCL is not yet in the active state
+[INFO] [1746118570.311306165] [map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1746118570.644609588] [lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1746118570.644883739] [lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1746118570.646074007] [amcl]: Activating
+[INFO] [1746118570.646791290] [amcl]: Setting pose (1746118570.646787): 0.003 0.001 0.000
+[INFO] [1746118570.669844332] [amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1746118570.679161271] [amcl]: createLaserObject
+[INFO] [1746118571.419736402] [lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1746118571.420012052] [lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1746118571.420151702] [lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1746118571.481903604] [behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118571.863977235] [nav2_container]: Load Library: /opt/ros/humble/lib/libbt_navigator_core.so
+[INFO] [1746118571.888340916] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746118571.888714548] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_bt_navigator::BtNavigator>
+[INFO] [1746118573.883214180] [bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118573.883732147] [bt_navigator]: Creating
+[INFO] [1746118575.852671216] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118573.329 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118576.036382101] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118573.663 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118576.149577634] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118573.745 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118576.448193394] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118574.245 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118577.298175184] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118574.911 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118577.943708656] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118575.495 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118578.040430769] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118575.745 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118579.356778883] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118576.078 for reason 'discarding message because the queue is full'
+[INFO] [1746118580.241581618] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118578.662 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118580.283806424] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118578.899 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118580.356954861] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118578.957 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118580.379791897] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118578.995 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118581.092611706] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118579.328 for reason 'discarding message because the queue is full'
+[INFO] [1746118581.096621586] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118579.661 for reason 'discarding message because the queue is full'
+[INFO] [1746118581.165395027] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118579.744 for reason 'discarding message because the queue is full'
+[INFO] [1746118581.298834102] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118579.828 for reason 'discarding message because the queue is full'
+[INFO] [1746118581.737153342] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118579.912 for reason 'discarding message because the queue is full'
+[INFO] [1746118581.750449253] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118580.078 for reason 'discarding message because the queue is full'
+[INFO] [1746118581.809906571] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118580.579 for reason 'discarding message because the queue is full'
+[INFO] [1746118581.972529042] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118580.661 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118581.976969870] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118580.746 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.019683271] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118580.845 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.093505118] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118580.912 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.097377905] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118580.995 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.166301568] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.078 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.299832030] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.161 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.737990778] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.244 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.751736636] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.328 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.810708135] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.411 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118582.985556895] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.494 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118583.008527486] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.578 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118583.224313517] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.662 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118583.252578109] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.745 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118583.567377834] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118581.911 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118583.577208719] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118582.009 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118583.793150918] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118582.170 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118584.083654892] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118582.336 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118584.238594651] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118582.494 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118584.474084467] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118582.580 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118584.540665129] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118582.661 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118585.138449409] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118583.578 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118585.501718190] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118583.911 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118585.801272182] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118583.994 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118586.394018853] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118584.411 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118586.434541735] [nav2_container]: Load Library: /opt/ros/humble/lib/libwaypoint_follower_core.so
+[INFO] [1746118586.446500820] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746118586.446721988] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_waypoint_follower::WaypointFollower>
+[INFO] [1746118586.844415155] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118584.828 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118586.955800671] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118584.918 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118587.595937869] [waypoint_follower]: 
+	waypoint_follower lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118587.604151409] [waypoint_follower]: Creating
+[INFO] [1746118587.827846702] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118585.494 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118588.806373065] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118586.077 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118589.358790066] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118586.994 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118589.374690956] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118587.161 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118589.793076061] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118587.661 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118590.134029357] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118588.494 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118590.353245513] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118589.084 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118590.601133279] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118589.244 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118592.402470070] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118590.993 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118593.075932456] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118591.243 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118593.255802065] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118591.577 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118593.672730850] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118592.161 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118594.118132869] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118592.577 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118595.146581314] [nav2_container]: Load Library: /opt/ros/humble/lib/libvelocity_smoother_core.so
+[INFO] [1746118595.160999692] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746118595.179836360] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_velocity_smoother::VelocitySmoother>
+[INFO] [1746118596.287248924] [velocity_smoother]: 
+	velocity_smoother lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1746118596.350570641] [nav2_container]: Found class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746118596.354373297] [nav2_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<nav2_lifecycle_manager::LifecycleManager>
+[INFO] [1746118596.931339520] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118594.828 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118597.348909335] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.161 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118597.349495154] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.244 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118597.416274912] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.328 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118597.483524099] [lifecycle_manager_navigation]: Creating
+[INFO] [1746118597.580527029] [lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1746118597.680419608] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.411 for reason 'discarding message because the queue is full'
+[INFO] [1746118598.104203129] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.661 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.133795000] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.745 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.170912923] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.912 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.189148808] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118596.995 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.432141428] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.078 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.479378920] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.161 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.479952795] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.245 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.560659999] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.330 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.570166287] [lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1746118598.570619309] [lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1746118598.572203653] [controller_server]: Configuring controller interface
+[INFO] [1746118598.574419039] [controller_server]: getting goal checker plugins..
+[INFO] [1746118598.579716853] [controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1746118598.580131633] [local_costmap.local_costmap]: Configuring
+[INFO] [1746118598.646152348] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.416 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.681237849] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.496 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118598.730109631] [local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1746118598.790942846] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1746118599.123160265] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.578 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118599.244951362] [local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1746118599.245212456] [local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1746118599.270924725] [local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746118599.555784388] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.662 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118599.637954897] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118597.995 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118599.763565761] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118598.162 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118599.989098257] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1746118600.057177242] [controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1746118600.067775185] [controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1746118600.132657186] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1746118600.167635981] [controller_server]: Setting transform_tolerance to 0.200000
+[INFO] [1746118600.235274890] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118598.495 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118600.384138855] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118598.579 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118600.407866740] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118598.662 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118600.546554321] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118599.162 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118600.860301954] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1746118600.900318710] [controller_server]: Critic plugin initialized
+[INFO] [1746118600.921376576] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1746118600.951571006] [controller_server]: Critic plugin initialized
+[INFO] [1746118600.957268230] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1746118600.984935753] [controller_server]: Critic plugin initialized
+[INFO] [1746118600.991492372] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1746118601.010876635] [controller_server]: Critic plugin initialized
+[INFO] [1746118601.014855236] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1746118601.027102375] [controller_server]: Critic plugin initialized
+[INFO] [1746118601.033716550] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1746118601.043712822] [controller_server]: Critic plugin initialized
+[INFO] [1746118601.050181792] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1746118601.062014725] [controller_server]: Critic plugin initialized
+[INFO] [1746118601.062315820] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1746118601.326503867] [lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1746118601.329359905] [smoother_server]: Configuring smoother server
+[INFO] [1746118601.815382229] [smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[INFO] [1746118601.842550434] [smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[INFO] [1746118602.117635017] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118599.412 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118602.170221727] [lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1746118602.175719894] [planner_server]: Configuring
+[INFO] [1746118602.176172157] [global_costmap.global_costmap]: Configuring
+[INFO] [1746118602.496429767] [global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1746118602.556573992] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[INFO] [1746118602.642070871] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118599.830 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118602.680370336] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1746118602.716992531] [global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1746118602.760650921] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1746118602.888352329] [global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1746118602.888604460] [global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1746118602.961614606] [global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1746118603.613005001] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 775 X 349 at 0.050000 m/pix
+[INFO] [1746118603.627805157] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner/NavfnPlanner
+[INFO] [1746118603.628073159] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1746118603.663803606] [planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1746118603.830755556] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118600.329 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118603.959779859] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118600.587 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118604.235673269] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118600.847 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118604.446540347] [lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1746118604.449262292] [behavior_server]: Configuring
+[INFO] [1746118604.839414845] [behavior_server]: Creating behavior plugin spin of type nav2_behaviors/Spin
+[INFO] [1746118604.848158683] [behavior_server]: Configuring spin
+[INFO] [1746118605.251317468] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118601.663 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118605.482104289] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118601.913 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118605.727435448] [behavior_server]: Creating behavior plugin backup of type nav2_behaviors/BackUp
+[INFO] [1746118605.749845674] [behavior_server]: Configuring backup
+[INFO] [1746118606.135659355] [behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors/DriveOnHeading
+[INFO] [1746118606.145817720] [behavior_server]: Configuring drive_on_heading
+[INFO] [1746118606.465119467] [behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors/AssistedTeleop
+[INFO] [1746118606.490775992] [behavior_server]: Configuring assisted_teleop
+[INFO] [1746118606.832412944] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors/Wait
+[INFO] [1746118606.838844765] [behavior_server]: Configuring wait
+[INFO] [1746118607.229524323] [lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1746118607.231136852] [bt_navigator]: Configuring
+[INFO] [1746118608.023612238] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118604.750 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118608.154777970] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118604.831 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118608.209654709] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118604.997 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118608.231847024] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118605.247 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118609.059393964] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118606.749 for reason 'discarding message because the queue is full'
+[INFO] [1746118609.201144838] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118607.082 for reason 'discarding message because the queue is full'
+[INFO] [1746118609.281857934] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118607.166 for reason 'discarding message because the queue is full'
+[INFO] [1746118609.348181507] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118607.665 for reason 'discarding message because the queue is full'
+[INFO] [1746118609.352392498] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118607.749 for reason 'discarding message because the queue is full'
+[INFO] [1746118609.460459721] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118608.166 for reason 'discarding message because the queue is full'
+[INFO] [1746118609.792104792] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118608.249 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.212686676] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118608.332 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.215905734] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118608.666 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.216256255] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118608.749 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.216557868] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118608.833 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.216865407] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118608.916 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.282713606] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118609.000 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.352433275] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118609.083 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.353028131] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118609.166 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118610.461635726] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118609.252 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118611.232657032] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118609.334 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118611.507599843] [lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1746118611.512659673] [waypoint_follower]: Configuring
+[INFO] [1746118611.832799395] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118609.583 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118611.870224441] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118610.167 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118612.284344321] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118610.670 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118612.294466406] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118610.750 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118612.353292889] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118610.834 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118612.529350594] [waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[INFO] [1746118612.551264110] [lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1746118612.552776157] [velocity_smoother]: Configuring velocity smoother
+[INFO] [1746118612.768021344] [lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1746118612.771882426] [controller_server]: Activating
+[INFO] [1746118612.773564807] [local_costmap.local_costmap]: Activating
+[INFO] [1746118612.775637451] [local_costmap.local_costmap]: Checking transform
+[INFO] [1746118612.776446141] [local_costmap.local_costmap]: start
+[INFO] [1746118612.958764332] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118610.917 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118613.190868813] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1746118613.247952821] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118611.335 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118613.373526689] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118611.417 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118613.446790451] [lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1746118613.454094425] [lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1746118613.459918705] [smoother_server]: Activating
+[INFO] [1746118613.460239040] [smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[INFO] [1746118613.663911925] [lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1746118613.664963061] [lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1746118613.670279245] [planner_server]: Activating
+[INFO] [1746118613.670746303] [global_costmap.global_costmap]: Activating
+[INFO] [1746118613.670903452] [global_costmap.global_costmap]: Checking transform
+[INFO] [1746118613.671050565] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118613.728379981] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118611.252 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118613.872554879] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118611.335 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118614.073345299] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118611.417 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118614.171182260] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118614.671229263] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118614.821707719] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118613.000 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118615.171240337] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118615.184925556] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118613.252 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118615.523992935] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118613.000 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118615.671338572] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118615.885700223] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118613.252 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118615.908595429] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118613.750 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118616.171190413] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118616.265167697] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118614.417 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118616.610041478] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118613.750 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118616.671206379] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[WARN] [1746118616.873043519] [amcl]: New subscription discovered on topic '/particle_cloud', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[INFO] [1746118616.963305555] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118614.417 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118617.171284806] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118617.587209824] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118615.500 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118617.673561222] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118618.171273161] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118618.285967058] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118615.500 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118618.408353282] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118615.918 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118618.671196664] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118618.882089355] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118616.000 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118619.107153988] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118615.918 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118619.171215498] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118619.580235456] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118616.000 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118619.671167307] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118619.777639870] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118617.083 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118620.171796432] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118620.340015116] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118617.666 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118620.472269548] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118617.083 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118620.671323210] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118621.037592345] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118617.666 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118621.171199284] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118621.391913953] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118618.250 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118621.583424674] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118618.416 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118621.671246890] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118622.088844665] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118618.250 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118622.171302401] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118622.283258623] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118618.416 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118622.671209682] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118622.675886768] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118618.999 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118623.170636550] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118619.582 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118623.171357073] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118623.381414462] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118618.999 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118623.671187642] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118623.869607567] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118619.582 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118624.172091417] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118624.443146638] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118620.499 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118624.671271102] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118625.143021090] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118620.499 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118625.171213030] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118625.671191155] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118626.171182259] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118626.477927920] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118622.332 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118626.656614579] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118622.498 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118626.671247116] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118627.171241563] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118627.177106915] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118622.332 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118627.355035066] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118622.498 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118627.528896969] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118623.749 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118627.671406357] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118628.008571984] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118624.581 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118628.171198090] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118628.224360205] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118623.749 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118628.671261467] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118628.679351759] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118624.998 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118628.707843810] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118624.581 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118628.994804112] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118625.247 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118629.171187229] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118629.274797051] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118625.663 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118629.378146557] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118624.998 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118629.671198300] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118629.693973685] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118625.247 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118629.972843320] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118625.663 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118630.171229665] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118630.269047893] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118626.829 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118630.671254357] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118630.708332665] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118626.996 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118630.970244503] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118626.829 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118631.172739352] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118631.405887374] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118626.996 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118631.671186932] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118632.172185785] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118632.264427272] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118628.328 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118632.403278958] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118628.828 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118632.538767678] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118628.912 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118632.671664030] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118632.837910574] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118629.162 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118632.963198304] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118628.328 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118633.101441651] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118628.828 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118633.171699980] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118633.237386428] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118628.912 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118633.517458995] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118629.162 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118633.615641313] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118629.911 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118633.671187549] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118634.171182508] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118634.206447895] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118630.413 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118634.314284549] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118629.911 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118634.671239110] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118634.902460904] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118630.413 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118635.172686587] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118635.182489796] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118631.660 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118635.631881926] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118631.993 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118635.671301171] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118635.867658578] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118631.660 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118636.171346205] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118636.337554532] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118631.993 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118636.400572275] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118632.659 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118636.671434159] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118637.098855606] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118632.659 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118637.171198887] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118637.671185054] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118638.171572813] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118638.234794426] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118635.325 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118638.410175267] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118635.742 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118638.671208822] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118638.933382328] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118635.325 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118639.108638296] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118635.742 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118639.171222218] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118639.533483150] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118637.326 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118639.671196609] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118640.171181496] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118640.232399168] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118637.326 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118640.307084460] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118637.825 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118640.671253323] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118641.005291391] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118637.825 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118641.084461542] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118638.161 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118641.171170905] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118641.671216131] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118641.784079210] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118638.161 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118641.908033561] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118639.075 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118642.171269705] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118642.603774843] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118639.075 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118642.671249829] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118643.172182511] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118643.443897997] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118640.158 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118643.671253324] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118644.144016012] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118640.158 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118644.171195584] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118644.671197709] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118644.911934280] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118641.407 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118645.171189479] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118645.372932700] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118641.491 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118645.528060045] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118641.657 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118645.610458414] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118641.407 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118645.671198892] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118646.070109544] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118641.491 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118646.171252413] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118646.227226992] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118641.657 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118646.671409930] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118647.171200052] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118647.671755414] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118648.167179353] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118644.990 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118648.171195988] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118648.671203264] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118648.822549246] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118645.492 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118648.862548541] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118644.990 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118649.171181352] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118649.374884051] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118645.907 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118649.518775689] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118645.492 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118649.671190545] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118650.067045559] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118645.907 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118650.171195902] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118650.673647546] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118650.880896892] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118647.327 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118651.171548530] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118651.564686459] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118647.327 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118651.671221926] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118652.171183766] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118652.641113588] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118648.240 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118652.671185970] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118653.171692397] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118653.335381569] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118648.240 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118653.671177683] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118654.171197173] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118654.671586196] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118655.171175156] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118655.671200021] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118656.171173660] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118656.671210739] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118657.171704761] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118657.671488219] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118657.796779599] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118651.495 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118658.171247432] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118658.496231252] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118651.495 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118658.671200920] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118659.171729777] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118659.671637145] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118660.105907296] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118653.992 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118660.171174822] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118660.671216719] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118660.676449675] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118654.490 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118660.804308138] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118653.992 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118661.133270708] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118654.824 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118661.171213020] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118661.375113179] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118654.490 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118661.382705593] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118655.074 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118661.671175852] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118661.832851767] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118654.824 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118662.083360509] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118655.074 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118662.171233293] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118662.536592138] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118657.669 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118662.671208488] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118662.710524584] [local_costmap.local_costmap]: Message Filter dropping message: frame 'lidar_link' at time 1746118657.906 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118663.171285383] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118663.173955695] [rclcpp]: signal_handler(signum=2)
+[INFO] [1746118663.176086652] [lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1746118663.235407474] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118657.669 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118663.409989273] [amcl]: Message Filter dropping message: frame 'lidar_link' at time 1746118657.906 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1746118663.671185365] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118664.171261086] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118664.671187819] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118665.171206791] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118665.671186109] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118666.171253850] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118666.671189530] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118667.171181744] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118667.671200378] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118668.175602220] [global_costmap.global_costmap]: Timed out waiting for transform from base_footprint to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1746118668.671244841] [gl

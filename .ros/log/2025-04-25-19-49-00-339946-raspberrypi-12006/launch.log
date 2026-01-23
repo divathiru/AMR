@@ -1,0 +1,30 @@
+1745590740.3475771 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-25-19-49-00-339946-raspberrypi-12006
+1745590740.3494372 [INFO] [launch]: Default logging verbosity is set to INFO
+1745590748.9735677 [INFO] [map_server-1]: process started with pid [12046]
+1745590748.9766412 [INFO] [lifecycle_manager-2]: process started with pid [12048]
+1745590748.9940474 [INFO] [component_container_isolated-3]: process started with pid [12050]
+1745590748.9963050 [INFO] [cartographer_node-4]: process started with pid [12052]
+1745590752.4019737 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/controller_server' in container '/nav2_container'
+1745590752.6271069 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/map_server' in container '/nav2_container'
+1745590752.8322001 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/smoother_server' in container '/nav2_container'
+1745590753.0541193 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/amcl' in container '/nav2_container'
+1745590753.4209361 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/planner_server' in container '/nav2_container'
+1745590753.5812311 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_localization' in container '/nav2_container'
+1745590753.8846393 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/behavior_server' in container '/nav2_container'
+1745590754.0839882 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/bt_navigator' in container '/nav2_container'
+1745590754.2674568 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/waypoint_follower' in container '/nav2_container'
+1745590754.4153354 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/velocity_smoother' in container '/nav2_container'
+1745590754.5806191 [INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/lifecycle_manager_navigation' in container '/nav2_container'
+1745590962.8457193 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1745590963.4043014 [INFO] [lifecycle_manager-2]: process has finished cleanly [pid 12048]
+1745590963.4449487 [INFO] [map_server-1]: process has finished cleanly [pid 12046]
+1745590968.1673260 [ERROR] [cartographer_node-4]: process[cartographer_node-4] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745590968.1705227 [INFO] [cartographer_node-4]: sending signal 'SIGTERM' to process[cartographer_node-4]
+1745590968.1760385 [ERROR] [component_container_isolated-3]: process[component_container_isolated-3] failed to terminate '5' seconds after receiving 'SIGINT', escalating to 'SIGTERM'
+1745590968.1815686 [INFO] [component_container_isolated-3]: sending signal 'SIGTERM' to process[component_container_isolated-3]
+1745590973.1698537 [ERROR] [cartographer_node-4]: process[cartographer_node-4] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1745590973.1732073 [INFO] [cartographer_node-4]: sending signal 'SIGKILL' to process[cartographer_node-4]
+1745590973.1816418 [ERROR] [component_container_isolated-3]: process[component_container_isolated-3] failed to terminate '10.0' seconds after receiving 'SIGTERM', escalating to 'SIGKILL'
+1745590973.1869025 [INFO] [component_container_isolated-3]: sending signal 'SIGKILL' to process[component_container_isolated-3]
+1745590973.2396832 [ERROR] [component_container_isolated-3]: process has died [pid 12050, exit code -9, cmd '/opt/ros/humble/lib/rclcpp_components/component_container_isolated --ros-args --log-level info --ros-args -r __node:=nav2_container --params-file /tmp/launch_params_3jw2q03s --params-file /tmp/launch_params_d5pzblme -r /tf:=tf -r /tf_static:=tf_static'].
+1745590973.2590039 [ERROR] [cartographer_node-4]: process has died [pid 12052, exit code -9, cmd '/opt/ros/humble/lib/cartographer_ros/cartographer_node -configuration_directory /home/amr/amr_ws/install/amr_slam/share/amr_slam/config -configuration_basename slam.lua --ros-args -r __node:=as21_cartographer_node --params-file /tmp/launch_params_fvu9g_1t'].

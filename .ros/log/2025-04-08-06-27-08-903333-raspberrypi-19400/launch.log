@@ -1,0 +1,131 @@
+1744093628.9066327 [INFO] [launch]: All log files can be found below /home/amr/.ros/log/2025-04-08-06-27-08-903333-raspberrypi-19400
+1744093628.9072499 [INFO] [launch]: Default logging verbosity is set to INFO
+1744093629.8219674 [INFO] [robot_state_publisher-1]: process started with pid [19411]
+1744093629.8246274 [INFO] [ros2_control_node-2]: process started with pid [19413]
+1744093629.8265669 [INFO] [spawner-3]: process started with pid [19415]
+1744093629.8303990 [INFO] [spawner-4]: process started with pid [19417]
+1744093629.8333848 [INFO] [noisy_controller.py-5]: process started with pid [19419]
+1744093629.8399627 [INFO] [joy_teleop-6]: process started with pid [19422]
+1744093629.8518035 [INFO] [joy_node-7]: process started with pid [19431]
+1744093629.8587620 [INFO] [mpu6050_driver.py-8]: process started with pid [19440]
+1744093630.0216653 [robot_state_publisher-1] [INFO] [1744093630.020230379] [robot_state_publisher]: got segment base_footprint
+1744093630.0243695 [robot_state_publisher-1] [INFO] [1744093630.020721847] [robot_state_publisher]: got segment base_link
+1744093630.0262535 [robot_state_publisher-1] [INFO] [1744093630.020814567] [robot_state_publisher]: got segment front_left_caster
+1744093630.0277331 [robot_state_publisher-1] [INFO] [1744093630.020852506] [robot_state_publisher]: got segment front_right_caster
+1744093630.0313115 [robot_state_publisher-1] [INFO] [1744093630.020880673] [robot_state_publisher]: got segment lidar_link
+1744093630.0327170 [robot_state_publisher-1] [INFO] [1744093630.020907157] [robot_state_publisher]: got segment wheel_left_link
+1744093630.0339596 [robot_state_publisher-1] [INFO] [1744093630.020933066] [robot_state_publisher]: got segment wheel_right_link
+1744093630.0661347 [ros2_control_node-2] [WARN] [1744093630.064898296] [controller_manager]: [Deprecated] Passing the robot description parameter directly to the control_manager node is deprecated. Use '~/robot_description' topic from 'robot_state_publisher' instead.
+1744093630.0685642 [ros2_control_node-2] [INFO] [1744093630.066240321] [resource_manager]: Loading hardware 'RobotSystem' 
+1744093630.0743380 [ros2_control_node-2] [INFO] [1744093630.069791362] [resource_manager]: Initialize hardware 'RobotSystem' 
+1744093630.0757713 [ros2_control_node-2] [INFO] [1744093630.070806538] [resource_manager]: Successful initialization of hardware 'RobotSystem'
+1744093630.0788198 [ros2_control_node-2] [INFO] [1744093630.071440620] [resource_manager]: 'configure' hardware 'RobotSystem' 
+1744093630.0835929 [ros2_control_node-2] [INFO] [1744093630.071529508] [resource_manager]: Successful 'configure' of hardware 'RobotSystem'
+1744093630.0854883 [ros2_control_node-2] [INFO] [1744093630.071560766] [resource_manager]: 'activate' hardware 'RobotSystem' 
+1744093630.0937462 [ros2_control_node-2] [INFO] [1744093630.071649377] [BumperbotInterface]: Starting robot hardware ...
+1744093630.1038167 [ros2_control_node-2] [INFO] [1744093630.080119190] [BumperbotInterface]: Hardware started, ready to take commands
+1744093630.1126370 [ros2_control_node-2] [INFO] [1744093630.080235320] [resource_manager]: Successful 'activate' of hardware 'RobotSystem'
+1744093630.1593094 [ros2_control_node-2] [INFO] [1744093630.158323944] [controller_manager]: update rate is 100 Hz
+1744093630.1606982 [ros2_control_node-2] [INFO] [1744093630.158491190] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+1744093630.1706514 [ros2_control_node-2] [WARN] [1744093630.169724799] [controller_manager]: No real-time kernel detected on this system. See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+1744093630.5124609 [joy_node-7] [INFO] [1744093630.511429229] [joystick]: Opened joystick: Xbox 360 Controller.  deadzone: 0.500000
+1744093630.9145753 [ros2_control_node-2] terminate called after throwing an instance of 'std::invalid_argument'
+1744093630.9162381 [ros2_control_node-2]   what():  stod
+1744093630.9192407 [ros2_control_node-2] Stack trace (most recent call last) in thread 19457:
+1744093630.9234295 [ros2_control_node-2] #18   Object "/usr/lib/aarch64-linux-gnu/ld-linux-aarch64.so.1", at 0xffffffffffffffff, in 
+1744093630.9269314 [ros2_control_node-2] #17   Object "/usr/lib/aarch64-linux-gnu/libc.so.6", at 0xffff830f5edb, in 
+1744093630.9307487 [ros2_control_node-2] #16   Object "/usr/lib/aarch64-linux-gnu/libc.so.6", at 0xffff8308d5b7, in 
+1744093630.9368343 [ros2_control_node-2] #15   Object "/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30", at 0xffff832c31fb, in 
+1744093630.9417477 [ros2_control_node-2] #14   Object "/opt/ros/humble/lib/controller_manager/ros2_control_node", at 0xaaaadd1e5b33, in 
+1744093630.9460597 [ros2_control_node-2] #13   Object "/opt/ros/humble/lib/libcontroller_manager.so", at 0xffff837118cb, in controller_manager::ControllerManager::read(rclcpp::Time const&, rclcpp::Duration const&)
+1744093630.9555283 [ros2_control_node-2] #12   Object "/opt/ros/humble/lib/libhardware_interface.so", at 0xffff82ebe3a3, in hardware_interface::ResourceManager::read(rclcpp::Time const&, rclcpp::Duration const&)
+1744093630.9577045 [ros2_control_node-2] #11   Object "/opt/ros/humble/lib/libhardware_interface.so", at 0xffff82edb8f3, in hardware_interface::System::read(rclcpp::Time const&, rclcpp::Duration const&)
+1744093630.9649162 [ros2_control_node-2] #10   Object "/home/amr/kkr/install/bumperbot_firmware/lib/libbumperbot_firmware.so", at 0xffff7c6264d7, in bumperbot_firmware::BumperbotInterface::read(rclcpp::Time const&, rclcpp::Duration const&)
+1744093630.9666162 [ros2_control_node-2] #9    Object "/home/amr/kkr/install/bumperbot_firmware/lib/libbumperbot_firmware.so", at 0xffff7c6275e3, in std::__cxx11::stod(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, unsigned long*)
+1744093630.9724278 [ros2_control_node-2] #8    Object "/home/amr/kkr/install/bumperbot_firmware/lib/libbumperbot_firmware.so", at 0xffff7c6285cf, in double __gnu_cxx::__stoa<double, double, char>(double (*)(char const*, char**), char const*, char const*, unsigned long*)
+1744093630.9752972 [ros2_control_node-2] #7    Object "/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30", at 0xffff8328e2bf, in std::__throw_invalid_argument(char const*)
+1744093630.9859114 [ros2_control_node-2] #6    Object "/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30", at 0xffff83292e03, in __cxa_throw
+1744093630.9931238 [ros2_control_node-2] #5    Object "/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30", at 0xffff83292b1f, in std::terminate()
+1744093630.9998202 [ros2_control_node-2] #4    Object "/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30", at 0xffff83292abb, in 
+1744093631.0032644 [ros2_control_node-2] #3    Object "/usr/lib/aarch64-linux-gnu/libstdc++.so.6.0.30", at 0xffff832962db, in __gnu_cxx::__verbose_terminate_handler()
+1744093631.0078809 [ros2_control_node-2] #2    Object "/usr/lib/aarch64-linux-gnu/libc.so.6", at 0xffff8303712f, in abort
+1744093631.0130448 [ros2_control_node-2] #1    Object "/usr/lib/aarch64-linux-gnu/libc.so.6", at 0xffff8304a67b, in raise
+1744093631.0156314 [ros2_control_node-2] #0    Object "/usr/lib/aarch64-linux-gnu/libc.so.6", at 0xffff8308f1f0, in 
+1744093631.0223827 [ros2_control_node-2] Aborted (Signal sent by tkill() 19413 1000)
+1744093632.0793192 [mpu6050_driver.py-8] [INFO] [1744093632.078404066] [lsm6ds0_driver]: Device ID: 0x6C recognized
+1744093632.0991609 [mpu6050_driver.py-8] [INFO] [1744093632.098242769] [lsm6ds0_driver]: LSM6DS0 initialized successfully
+1744093632.6367805 [ERROR] [ros2_control_node-2]: process has died [pid 19413, exit code -6, cmd '/opt/ros/humble/lib/controller_manager/ros2_control_node --ros-args --params-file /tmp/launch_params_stmulcl4 --params-file /home/amr/kkr/install/bumperbot_controller/share/bumperbot_controller/config/bumperbot_controllers.yaml'].
+1744093633.8484824 [spawner-4] [INFO] [1744093633.846791502] [spawner_bumperbot_controller]: waiting for service /controller_manager/list_controllers to become available...
+1744093634.4299650 [spawner-3] [INFO] [1744093634.427825721] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+1744093635.0195956 [noisy_controller.py-5] [INFO] [1744093635.018204789] [noisy_controller]: Using wheel radius 0
+1744093635.0259702 [noisy_controller.py-5] [INFO] [1744093635.024576429] [noisy_controller]: Using wheel separation 0
+1744093635.0814576 [noisy_controller.py-5] [INFO] [1744093635.080036236] [noisy_controller]: The conversion matrix is [[ 0.019  0.019]
+1744093635.0832703 [noisy_controller.py-5]  [ 0.2   -0.2  ]]
+1744093643.8928947 [spawner-4] [WARN] [1744093643.891986987] [spawner_bumperbot_controller]: Could not contact service /controller_manager/list_controllers
+1744093643.8973677 [spawner-4] [INFO] [1744093643.896066366] [spawner_bumperbot_controller]: waiting for service /controller_manager/list_controllers to become available...
+1744093644.4490762 [spawner-3] [WARN] [1744093644.448330624] [spawner_joint_state_broadcaster]: Could not contact service /controller_manager/list_controllers
+1744093644.4522994 [spawner-3] [INFO] [1744093644.451645162] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+1744093653.9195025 [spawner-4] [WARN] [1744093653.918541139] [spawner_bumperbot_controller]: Could not contact service /controller_manager/list_controllers
+1744093653.9234273 [spawner-4] [INFO] [1744093653.922568561] [spawner_bumperbot_controller]: waiting for service /controller_manager/list_controllers to become available...
+1744093654.4748340 [spawner-3] [WARN] [1744093654.473792471] [spawner_joint_state_broadcaster]: Could not contact service /controller_manager/list_controllers
+1744093654.7175562 [spawner-3] [INFO] [1744093654.477945149] [spawner_joint_state_broadcaster]: waiting for service /controller_manager/list_controllers to become available...
+1744093654.7680378 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1744093654.8302808 [joy_node-7] [INFO] [1744093654.765011042] [rclcpp]: signal_handler(signum=2)
+1744093654.8321173 [robot_state_publisher-1] [INFO] [1744093654.765518570] [rclcpp]: signal_handler(signum=2)
+1744093654.8336740 [mpu6050_driver.py-8] Traceback (most recent call last):
+1744093654.8343666 [mpu6050_driver.py-8]   File "/home/amr/kkr/install/bumperbot_firmware/lib/bumperbot_firmware/mpu6050_driver.py", line 167, in <module>
+1744093654.8350155 [mpu6050_driver.py-8]     main()
+1744093654.8357353 [mpu6050_driver.py-8]   File "/home/amr/kkr/install/bumperbot_firmware/lib/bumperbot_firmware/mpu6050_driver.py", line 161, in main
+1744093654.8506398 [mpu6050_driver.py-8]     rclpy.spin(lsm6ds0_driver)
+1744093654.8514371 [mpu6050_driver.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1744093654.8520112 [mpu6050_driver.py-8]     executor.spin_once()
+1744093654.8526397 [mpu6050_driver.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1744093654.8533120 [mpu6050_driver.py-8]     self._spin_once_impl(timeout_sec)
+1744093654.8539438 [mpu6050_driver.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 728, in _spin_once_impl
+1744093654.8545370 [mpu6050_driver.py-8]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+1744093654.8551397 [mpu6050_driver.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 711, in wait_for_ready_callbacks
+1744093654.8556848 [mpu6050_driver.py-8]     return next(self._cb_iter)
+1744093654.8562713 [mpu6050_driver.py-8]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 570, in _wait_for_ready_callbacks
+1744093654.8568735 [mpu6050_driver.py-8]     context_stack.enter_context(gc.handle)
+1744093654.8736289 [mpu6050_driver.py-8]   File "/usr/lib/python3.10/contextlib.py", line 493, in enter_context
+1744093654.8763967 [mpu6050_driver.py-8]     self._push_cm_exit(cm, _exit)
+1744093654.8781443 [mpu6050_driver.py-8]   File "/usr/lib/python3.10/contextlib.py", line 511, in _push_cm_exit
+1744093654.8863382 [mpu6050_driver.py-8]     _exit_wrapper = self._create_exit_wrapper(cm, cm_exit)
+1744093654.8988857 [mpu6050_driver.py-8]   File "/usr/lib/python3.10/contextlib.py", line 442, in _create_exit_wrapper
+1744093654.9034755 [mpu6050_driver.py-8]     @staticmethod
+1744093654.9084861 [mpu6050_driver.py-8] KeyboardInterrupt
+1744093654.9115515 [noisy_controller.py-5] Traceback (most recent call last):
+1744093654.9193568 [noisy_controller.py-5]   File "/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py", line 128, in <module>
+1744093654.9202247 [noisy_controller.py-5]     main()
+1744093654.9208875 [noisy_controller.py-5]   File "/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py", line 121, in main
+1744093654.9369166 [noisy_controller.py-5]     rclpy.spin(noisy_controller)
+1744093654.9376950 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 226, in spin
+1744093654.9384296 [noisy_controller.py-5]     executor.spin_once()
+1744093654.9390044 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 739, in spin_once
+1744093654.9450560 [noisy_controller.py-5]     self._spin_once_impl(timeout_sec)
+1744093654.9462924 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 728, in _spin_once_impl
+1744093654.9473522 [noisy_controller.py-5]     handler, entity, node = self.wait_for_ready_callbacks(timeout_sec=timeout_sec)
+1744093654.9480298 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 711, in wait_for_ready_callbacks
+1744093654.9634211 [noisy_controller.py-5]     return next(self._cb_iter)
+1744093654.9642613 [noisy_controller.py-5]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/executors.py", line 608, in _wait_for_ready_callbacks
+1744093654.9651198 [noisy_controller.py-5]     wait_set.wait(timeout_nsec)
+1744093654.9657357 [noisy_controller.py-5] KeyboardInterrupt
+1744093655.1000550 [INFO] [robot_state_publisher-1]: process has finished cleanly [pid 19411]
+1744093655.1915748 [INFO] [joy_node-7]: process has finished cleanly [pid 19431]
+1744093655.4028211 [INFO] [spawner-4]: process has finished cleanly [pid 19417]
+1744093655.4515817 [joy_teleop-6] Traceback (most recent call last):
+1744093655.4573417 [joy_teleop-6]   File "/opt/ros/humble/lib/joy_teleop/joy_teleop", line 33, in <module>
+1744093655.4597468 [joy_teleop-6]     sys.exit(load_entry_point('joy-teleop==1.6.0', 'console_scripts', 'joy_teleop')())
+1744093655.4620571 [joy_teleop-6]   File "/opt/ros/humble/lib/python3.10/site-packages/joy_teleop/joy_teleop.py", line 442, in main
+1744093655.4654195 [joy_teleop-6]     rclpy.shutdown()
+1744093655.4682734 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/__init__.py", line 130, in shutdown
+1744093655.4814301 [joy_teleop-6]     _shutdown(context=context)
+1744093655.4826744 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/utilities.py", line 58, in shutdown
+1744093655.4846349 [joy_teleop-6]     return context.shutdown()
+1744093655.4866955 [ERROR] [mpu6050_driver.py-8]: process has died [pid 19440, exit code -2, cmd '/home/amr/kkr/install/bumperbot_firmware/lib/bumperbot_firmware/mpu6050_driver.py --ros-args'].
+1744093655.4899349 [joy_teleop-6]   File "/opt/ros/humble/local/lib/python3.10/dist-packages/rclpy/context.py", line 102, in shutdown
+1744093655.4914358 [joy_teleop-6]     self.__context.shutdown()
+1744093655.4928439 [joy_teleop-6] rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:241
+1744093655.5016186 [ERROR] [noisy_controller.py-5]: process has died [pid 19419, exit code -2, cmd '/home/amr/kkr/install/bumperbot_controller/lib/bumperbot_controller/noisy_controller.py --ros-args --params-file /tmp/launch_params_eoh80d89'].
+1744093655.5497239 [INFO] [spawner-3]: process has finished cleanly [pid 19415]
+1744093655.7852449 [ERROR] [joy_teleop-6]: process has died [pid 19422, exit code 1, cmd '/opt/ros/humble/lib/joy_teleop/joy_teleop --ros-args --params-file /home/amr/kkr/install/bumperbot_controller/share/bumperbot_controller/config/joy_teleop.yaml'].

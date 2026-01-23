@@ -1,0 +1,37 @@
+[WARN] [1744086139.442231213] [controller_manager]: [Deprecated] Passing the robot description parameter directly to the control_manager node is deprecated. Use '~/robot_description' topic from 'robot_state_publisher' instead.
+[INFO] [1744086139.462754924] [resource_manager]: Loading hardware 'RobotSystem' 
+[INFO] [1744086139.475474262] [resource_manager]: Initialize hardware 'RobotSystem' 
+[INFO] [1744086139.479961622] [resource_manager]: Successful initialization of hardware 'RobotSystem'
+[INFO] [1744086139.486855911] [resource_manager]: 'configure' hardware 'RobotSystem' 
+[INFO] [1744086139.496907018] [resource_manager]: Successful 'configure' of hardware 'RobotSystem'
+[INFO] [1744086139.500502202] [resource_manager]: 'activate' hardware 'RobotSystem' 
+[INFO] [1744086139.500658342] [BumperbotInterface]: Starting robot hardware ...
+[INFO] [1744086139.527472947] [BumperbotInterface]: Hardware started, ready to take commands
+[INFO] [1744086139.527705491] [resource_manager]: Successful 'activate' of hardware 'RobotSystem'
+[INFO] [1744086139.701328277] [controller_manager]: update rate is 100 Hz
+[INFO] [1744086139.705029566] [controller_manager]: Spawning controller_manager RT thread with scheduler priority: 50
+[WARN] [1744086139.712377851] [controller_manager]: No real-time kernel detected on this system. See [https://control.ros.org/master/doc/ros2_control/controller_manager/doc/userdoc.html] for details on how to enable realtime scheduling.
+[INFO] [1744086141.796565164] [controller_manager]: Loading controller 'joint_state_broadcaster'
+[ERROR] [1744086141.796860723] [controller_manager]: Loader for controller 'joint_state_broadcaster' (type 'joint_state_broadcaster/JointStateBroadcaster') not found.
+[INFO] [1744086141.796919053] [controller_manager]: Available classes:
+[INFO] [1744086141.796957051] [controller_manager]:   controller_manager/test_controller
+[INFO] [1744086141.796985605] [controller_manager]:   controller_manager/test_controller_failed_init
+[INFO] [1744086141.797012474] [controller_manager]:   controller_manager/test_controller_with_interfaces
+[INFO] [1744086141.797041751] [controller_manager]:   controller_manager/test_chainable_controller
+[INFO] [1744086142.176806160] [controller_manager]: Loading controller 'bumperbot_controller'
+[ERROR] [1744086142.177052555] [controller_manager]: Loader for controller 'bumperbot_controller' (type 'diff_drive_controller/DiffDriveController') not found.
+[INFO] [1744086142.177098645] [controller_manager]: Available classes:
+[INFO] [1744086142.177138106] [controller_manager]:   controller_manager/test_controller
+[INFO] [1744086142.177169456] [controller_manager]:   controller_manager/test_controller_failed_init
+[INFO] [1744086142.177196418] [controller_manager]:   controller_manager/test_controller_with_interfaces
+[INFO] [1744086142.177223879] [controller_manager]:   controller_manager/test_chainable_controller
+[INFO] [1744086265.777839289] [rclcpp]: signal_handler(signum=2)
+[INFO] [1744086265.778382636] [controller_manager]: Shutdown request received....
+[INFO] [1744086265.778666393] [controller_manager]: Shutting down all controllers in the controller manager.
+[INFO] [1744086265.778844892] [resource_manager]: 'deactivate' hardware 'RobotSystem' 
+[INFO] [1744086265.779057557] [BumperbotInterface]: Stopping robot hardware ...
+[INFO] [1744086265.789322623] [BumperbotInterface]: Hardware stopped
+[INFO] [1744086265.789436252] [resource_manager]: Successful 'deactivate' of hardware 'RobotSystem'
+[INFO] [1744086265.789467511] [resource_manager]: 'shutdown' hardware 'RobotSystem' 
+[INFO] [1744086265.789491252] [resource_manager]: Successful 'shutdown' of hardware 'RobotSystem'
+[INFO] [1744086265.789526677] [controller_manager]: Shutting down the controller manager.
