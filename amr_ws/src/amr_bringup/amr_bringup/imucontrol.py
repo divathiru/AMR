@@ -255,6 +255,9 @@ class RobotControllerNode(Node):
         """
         Calculate and publish odometry based on encoder counts
         """
+        # FIX: Negate left encoder (motor/encoder wired in reverse)
+        left_encoder = -left_encoder
+
         # Calculate encoder deltas
         left_delta = left_encoder - self.left_encoder_prev
         right_delta = right_encoder - self.right_encoder_prev
@@ -315,7 +318,7 @@ class RobotControllerNode(Node):
         odom = Odometry()
         odom.header.stamp = current_time.to_msg()
         odom.header.frame_id = "odom"
-        odom.child_frame_id = "base_link"
+        odom.child_frame_id = "base_footprint"
         
         # Position
         odom.pose.pose.position.x = self.x

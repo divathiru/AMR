@@ -1746,3 +1746,196 @@ git config --global user.email "vengatesanjothik@gmail.com"
 git config --global user.name "JothikrishnaaVengatesan"
 git push -u origin master
 git init
+whoami
+ip a
+systemctl list-units --type=service
+crontab -l
+ls
+cd testing
+ls
+cat cam_test.py 
+nano /etc/wpa_supplicant/wpa_supplicant.conf
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+reboot
+ip a
+ping google.com
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+ping
+ping google.com
+reboot
+ls /dev/ttyACM* /dev/ttyUSB* 2>/dev/null
+sudo usermod -aG dialout $USER
+sudo usermod -aG tty $USER
+sudo reboot
+groups
+sudo apt update
+arduino-cli board list
+ls
+cat Commands
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/enco/enco.ino
+ls /dev/ttyACM* /dev/ttyUSB*
+sudo usermod -a -G dialout $USER
+sudo apt update
+sudo apt install -y screen
+screen /dev/ttyUSB0 115200
+source /opot/ros/humble/setup.bash
+source /opt/ros/humble/setup.bash
+source ~/amr_ws/install/setup.bash
+ros2 run telop_twist_keyboard telop_twist_keyboard
+ros2 run teleop_twist_keyboard teleop_twist_keyboard
+ls
+cd amr_ws/
+ls
+source /opt/ros/humble/setup.bash
+cd install
+ls
+cd ..
+source install/setup.bash
+ros2 launch amr_bringup bringup_main.launch.py
+ros2 launch amr_bringup bringup_main2.launch.py
+ros2 launch amr_bringup bringup_main.launch.py
+source /opt/ros/humble/setup.bash
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_bringup bringup_main.launch.py
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export FASTRTPS_DEFAULT_PROFILES_FILE=$HOME/fastdds_no_shm.xml
+source /opt/ros/humble/setup.bash
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_bringup bringup_main.launch.py
+ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -r /cmd_vel:=/cmd_vel
+cd arduino_code/
+ls
+cd robot_control/
+cat robot_control.ino 
+cd ..
+ls
+cd final
+cat final.ino 
+ros2 topic hz /cmd_vel
+ros2 topic echo /cmd_vel
+ros2 topic info /cmd_vel -v
+ros2 topic info /cmd_vel 
+ros2 node list | grep -E "imu|control|robot"
+ls -l /dev/arduino
+sudo lsof /dev/arduino
+ros2 topic list | grep encoder
+ros2 topic echo /left_encoder_ticks --once
+ros2 topic echo /right_encoder_ticks --once
+ls -l /dev/arduino
+clear
+pkill -f imucontrol
+pgrep -af imucontrol
+pkill -f imucontrol
+pgrep -af imucontrol
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export FASTRTPS_DEFAULT_PROFILES_FILE=$HOME/fastdds_no_shm.xml
+cat > $HOME/fastdds_no_shm.xml << 'EOF'
+<?xml version="1.0" encoding="UTF-8" ?>
+<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+  <transport_descriptors>
+    <transport_descriptor>
+      <transport_id>udp_transport</transport_id>
+      <type>UDPv4</type>
+    </transport_descriptor>
+  </transport_descriptors>
+
+  <participant profile_name="no_shm_participant" is_default_profile="true">
+    <rtps>
+      <useBuiltinTransports>false</useBuiltinTransports>
+      <userTransports>
+        <transport_id>udp_transport</transport_id>
+      </userTransports>
+    </rtps>
+  </participant>
+</profiles>
+EOF
+
+pgrep -af imucontrol
+sudo lsof /dev/arduino
+ros2 node info /robot_controller_node
+ros2 topic info /cmd_vel -v
+sudo lsof /dev/arduino
+pkill -f "ros2 launch"
+pkill -f "amr_bringup"
+pkill -f "imucontrol"
+pkill -f "robot_controller_node"
+pkill -f "teleop"
+pkill -f "joy_node"
+pkill -f "webserver_pub"
+sudo lsof /dev/arduino
+sudo kill -9 1441 1550 2554 3009
+sudo kill -9 1441 1550 2554
+sudo lsof /dev/arduino
+pgrep -af imucontrol
+sudo kill -9 1441 1550 2554 3009
+sudo kill -9 1441 1550 2554
+sudo kill -9 1441 1550 2554 3262
+sudo kill -9 1441 1550 2554 3292
+sudo kill -9 1441 1550 2554
+sudo lsof /dev/arduino
+pgrep -af imucontrol
+export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+export FASTRTPS_DEFAULT_PROFILES_FILE=$HOME/fastdds_no_shm.xml
+source /opt/ros/humble/setup.bash
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_bringup bringup_main.launch.py
+pgrep -af imucontrol
+sudo lsof /dev/arduino
+ppppkil
+exit
+cd ~/
+ls
+cat Commands 
+arduino-cli compile --fqbn arduino:avr:uno ./arduino_code/robot_control/robot_control.ino
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/robot_control/robot_control.ino
+for i in {1..30}; do printf "<L:0.50,R:0.50>" > /dev/ttyUSB0; sleep 0.1; done
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/robot_control/robot_control.ino
+for i in {1..30}; do printf "<L:0.50,R:0.50>" > /dev/ttyUSB0; sleep 0.1; done
+printf "<L:0.00,R:0.00>" > /dev/ttyUSB0
+sudo lsof /dev/arduino
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/enco/enco.ino
+for i in {1..30}; do printf "0.2,0.0\n" > /dev/ttyUSB0; sleep 0.1; done
+sudo pkill -f imucontrol
+sudo pkill -f robot_control
+sudo pkill -f webserver_pub
+sudo pkill -f amr_camera
+sudo lsof /dev/arduino 2>/dev/null || echo "Port is free!"
+sudo lsof /dev/ttyUSB0 2>/dev/null || echo "Port is free!"
+arduino-cli compile --fqbn arduino:avr:uno ./arduino_code/robot_control/robot_control.ino
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/robot_control/robot_control.ino
+for i in {1..30}; do printf "<L:0.50,R:0.50>" > /dev/ttyUSB0; sleep 0.1; done
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/robot_control/robot_control.ino
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/enco/enco.ino
+for i in {1..50}; do printf "0.2,0.0\n" > /dev/ttyUSB0; sleep 0.1; done
+stty -F /dev/ttyUSB0 9600 cs8 -cstopb -parenb raw -echo -hupcl
+stty -F /dev/ttyUSB0 115200 cs8 -cstopb -parenb raw -echo -hupcl
+stty -F /dev/ttyUSB0 9600 cs8 -cstopb -parenb raw -echo -hupcl
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ./arduino_code/enco/enco.ino
+sleep 3
+stty -F /dev/ttyUSB0 9600 cs8 -cstopb -parenb raw -echo -hupcl
+sleep 1
+exec 3>/dev/ttyUSB0
+for i in $(seq 1 50); do     printf "0.2,0.0\n" >&3;     sleep 0.1; done
+exec 3>/dev/ttyUSB0
+for i in $(seq 1 50); do     printf "0.2,0.0\n" >&3;     sleep 0.1; done
+exec 3>&-
+exec 3>/dev/ttyUSB0
+for i in $(seq 1 50); do printf "0.2,0.0\n" >&3; sleep 0.1; done
+arduino-cli compile --fqbn arduino:avr:uno ~/arduino_code/enco/enco.ino
+arduino-cli upload -p /dev/ttyUSB0 --fqbn arduino:avr:uno ~/arduino_code/enco/enco.ino
+screen /dev/ttyUSB0 115200
+# Terminal 2: Navigation (wait 10 seconds after Terminal 1)
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_navigation amr_navigation.launch.py
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_bringup teleop.launch.py
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_slam slam.launch.py
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_navigation amr_navigation.launch.py
+source ~/amr_ws/install/setup.bash
+ros2 launch amr_navigation amr_navigation.launch.py
+source ~/amr_ws/install/setup.bash
+ros2 topic echo /cmd_vel
+cat /dev/ttyUSB0 &
+sudo reboot
